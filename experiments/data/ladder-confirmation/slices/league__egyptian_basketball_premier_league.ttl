@@ -1,0 +1,20 @@
+# DBpedia slice of base query league__egyptian_basketball_premier_league (experiments/complexity-5), fetched 2026-11-16: 8 IRIs named in 7 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:BasketballPlayer rdfs:label "basketball player"@en .
+
+dbo:award rdfs:label "award"@en .
+
+dbo:birthDate rdfs:label "birth date"@en .
+
+dbo:birthPlace rdfs:label "birth place"@en .
+
+dbo:league rdfs:label "league"@en .
+
+dbr:Alexandria rdfs:label "Alexandria"@en .
+
+dbr:Egyptian_Basketball_Premier_League rdfs:label "Egyptian Basketball Premier League"@en .
+

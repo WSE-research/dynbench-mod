@@ -1,0 +1,40 @@
+# DBpedia slice of base query knownfor__eastenders (experiments/complexity-5), fetched 2026-11-13: 13 IRIs named in 11 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbp: <http://dbpedia.org/property/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:birthDate rdfs:label "birth date"@en .
+
+dbo:birthPlace rdfs:label "birth place"@en .
+
+dbo:birthYear rdfs:label "birth year"@en ;
+    rdfs:domain dbo:Person .
+
+dbo:deathDate rdfs:label "death date"@en .
+
+dbo:knownFor rdfs:label "known for"@en .
+
+dbo:nationality rdfs:label "nationality"@en ;
+    rdfs:domain dbo:Person .
+
+dbo:occupation rdfs:label "occupation"@en .
+
+dbr:Leslie_Grantham a dbo:Person ;
+    rdfs:label "Leslie Grantham"@en ;
+    dbo:knownFor dbr:EastEnders .
+
+dbr:EastEnders rdfs:label "EastEnders"@en .
+
+dbr:London rdfs:label "London"@en ;
+    dbo:country dbr:United_Kingdom ;
+    dbp:subdivisionName dbr:United_Kingdom ;
+    rdfs:seeAlso dbr:United_Kingdom .
+
+dbo:Person rdfs:label "person"@en .
+
+dbr:United_Kingdom rdfs:label "United Kingdom"@en ;
+    dbo:capital dbr:London ;
+    dbp:capital dbr:London .
+

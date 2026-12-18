@@ -1,0 +1,34 @@
+# DBpedia slice of base query party__democratic_progressive_party (experiments/complexity-5), fetched 2026-11-16: 11 IRIs named in 10 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbp: <http://dbpedia.org/property/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:birthDate rdfs:label "birth date"@en .
+
+dbo:birthPlace rdfs:label "birth place"@en .
+
+dbo:deathDate rdfs:label "death date"@en .
+
+dbo:education rdfs:label "education"@en ;
+    rdfs:domain dbo:Person .
+
+dbo:nationality rdfs:label "nationality"@en ;
+    rdfs:domain dbo:Person .
+
+dbo:party rdfs:label "party"@en .
+
+dbr:Chang_Ching-hui a dbo:Person ;
+    rdfs:label "Chang Ching-hui"@en ;
+    dbo:party dbr:Democratic_Progressive_Party ;
+    dbp:party dbr:Democratic_Progressive_Party .
+
+dbr:Democratic_Progressive_Party rdfs:label "Democratic Progressive Party"@en ;
+    dbo:country dbr:Taiwan ;
+    dbo:headquarter dbr:Taiwan .
+
+dbr:Taiwan rdfs:label "Taiwan"@en .
+
+dbo:Person rdfs:label "person"@en .
+

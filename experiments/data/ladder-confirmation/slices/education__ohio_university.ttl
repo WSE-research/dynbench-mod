@@ -1,0 +1,27 @@
+# DBpedia slice of base query education__ohio_university (experiments/complexity-5), fetched 2026-11-16: 9 IRIs named in 8 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbp: <http://dbpedia.org/property/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:birthDate rdfs:label "birth date"@en .
+
+dbo:birthPlace rdfs:label "birth place"@en .
+
+dbo:deathDate rdfs:label "death date"@en .
+
+dbo:education rdfs:label "education"@en ;
+    rdfs:domain dbo:Person .
+
+dbr:Pinkie_C._Wilkerson a dbo:Person ;
+    rdfs:label "Pinkie C. Wilkerson"@en ;
+    dbo:education dbr:Ohio_University .
+
+dbr:Cleveland rdfs:label "Cleveland"@en .
+
+dbr:Ohio_University rdfs:label "Ohio University"@en ;
+    dbp:free dbr:Cleveland .
+
+dbo:Person rdfs:label "person"@en .
+

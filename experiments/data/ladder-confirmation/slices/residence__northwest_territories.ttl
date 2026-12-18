@@ -1,0 +1,24 @@
+# DBpedia slice of base query residence__northwest_territories (experiments/complexity-5), fetched 2026-11-16: 8 IRIs named in 7 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbp: <http://dbpedia.org/property/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:birthDate rdfs:label "birth date"@en .
+
+dbo:birthPlace rdfs:label "birth place"@en .
+
+dbo:party rdfs:label "party"@en .
+
+dbo:residence rdfs:label "residence"@en ;
+    rdfs:domain dbo:Person .
+
+<http://dbpedia.org/resource/Hay_River,_Northwest_Territories> rdfs:label "Hay River, Northwest Territories"@en ;
+    dbo:subdivision dbr:Northwest_Territories ;
+    dbp:subdivisionName dbr:Northwest_Territories .
+
+dbo:Person rdfs:label "person"@en .
+
+dbr:Northwest_Territories rdfs:label "Northwest Territories"@en .
+

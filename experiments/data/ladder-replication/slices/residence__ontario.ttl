@@ -1,0 +1,40 @@
+# DBpedia slice of base query residence__ontario (experiments/complexity-5), fetched 2026-11-13: 12 IRIs named in 11 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbp: <http://dbpedia.org/property/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:birthDate rdfs:label "birth date"@en .
+
+dbo:birthPlace rdfs:label "birth place"@en .
+
+dbo:deathDate rdfs:label "death date"@en .
+
+dbo:nationality rdfs:label "nationality"@en ;
+    rdfs:domain dbo:Person .
+
+dbo:party rdfs:label "party"@en .
+
+dbo:residence rdfs:label "residence"@en ;
+    rdfs:domain dbo:Person .
+
+dbr:Azerbaijan rdfs:label "Azerbaijan"@en .
+
+dbr:Diane_Marleau a dbo:Person ;
+    rdfs:label "Diane Marleau"@en ;
+    dbo:birthPlace dbr:Ontario ;
+    dbo:deathPlace dbr:Ontario ;
+    dbo:residence dbr:Ontario ;
+    dbp:birthPlace dbr:Ontario .
+
+dbr:Toronto rdfs:label "Toronto"@en ;
+    dbo:subdivision dbr:Ontario ;
+    dbp:subdivisionName dbr:Ontario .
+
+dbo:Person rdfs:label "person"@en .
+
+dbr:Ontario rdfs:label "Ontario"@en ;
+    dbp:capital dbr:Toronto ;
+    dbp:largestCity dbr:Toronto .
+

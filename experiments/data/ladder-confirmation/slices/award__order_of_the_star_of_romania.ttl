@@ -1,0 +1,40 @@
+# DBpedia slice of base query award__order_of_the_star_of_romania (experiments/complexity-5), fetched 2026-11-15: 11 IRIs named in 10 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbp: <http://dbpedia.org/property/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix ns1: <http://purl.org/linguistics/gold/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:award rdfs:label "award"@en .
+
+dbo:birthDate rdfs:label "birth date"@en .
+
+dbo:birthPlace rdfs:label "birth place"@en .
+
+dbo:deathDate rdfs:label "death date"@en .
+
+dbo:nationality rdfs:label "nationality"@en ;
+    rdfs:domain dbo:Person .
+
+dbr:Ștefan_Procopiu a dbo:Person ;
+    rdfs:label "Ștefan Procopiu"@en ;
+    dbo:award dbr:Order_of_the_Star_of_Romania ;
+    dbo:birthPlace dbr:Kingdom_of_Romania ;
+    dbo:citizenship dbr:Romania ;
+    dbo:nationality dbr:Romania ;
+    dbp:awards dbr:Order_of_the_Star_of_Romania ;
+    dbp:birthPlace dbr:Kingdom_of_Romania .
+
+dbo:Person rdfs:label "person"@en .
+
+dbr:Order_of_the_Star_of_Romania rdfs:label "Order of the Star of Romania"@en ;
+    dbp:country dbr:Kingdom_of_Romania,
+        dbr:Romania ;
+    ns1:hypernym dbr:Romania .
+
+dbr:Kingdom_of_Romania rdfs:label "Kingdom of Romania"@en .
+
+dbr:Romania rdfs:label "Romania"@en ;
+    dbp:establishedEvent dbr:Kingdom_of_Romania .
+

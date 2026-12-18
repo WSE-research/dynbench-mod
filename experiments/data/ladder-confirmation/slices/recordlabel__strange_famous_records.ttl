@@ -1,0 +1,23 @@
+# DBpedia slice of base query recordlabel__strange_famous_records (experiments/complexity-5), fetched 2026-11-16: 8 IRIs named in 7 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbp: <http://dbpedia.org/property/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:Artist rdfs:label "artist"@en .
+
+dbo:activeYearsStartYear rdfs:label "active years start year"@en .
+
+dbo:genre rdfs:label "genre"@en .
+
+dbo:hometown rdfs:label "home town"@en .
+
+dbo:recordLabel rdfs:label "record label"@en .
+
+dbr:Strange_Famous_Records rdfs:label "Strange Famous Records"@en ;
+    dbo:location <http://dbpedia.org/resource/Providence,_Rhode_Island> ;
+    dbp:location <http://dbpedia.org/resource/Providence,_Rhode_Island> .
+
+<http://dbpedia.org/resource/Providence,_Rhode_Island> rdfs:label "Providence, Rhode Island"@en .
+

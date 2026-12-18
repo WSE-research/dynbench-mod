@@ -1,0 +1,24 @@
+# DBpedia slice of base query award__austrian_decoration_for_science_and_art (experiments/complexity-5), fetched 2026-11-16: 9 IRIs named in 8 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:award rdfs:label "award"@en .
+
+dbo:birthDate rdfs:label "birth date"@en .
+
+dbo:birthPlace rdfs:label "birth place"@en .
+
+dbo:deathDate rdfs:label "death date"@en .
+
+dbr:Vienna rdfs:label "Vienna"@en .
+
+dbr:Wolfgang_Rehm a dbo:Person ;
+    rdfs:label "Wolfgang Rehm"@en ;
+    dbo:award dbr:Austrian_Decoration_for_Science_and_Art .
+
+dbo:Person rdfs:label "person"@en .
+
+dbr:Austrian_Decoration_for_Science_and_Art rdfs:label "Austrian Decoration for Science and Art"@en .
+

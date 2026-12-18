@@ -1,0 +1,36 @@
+# DBpedia slice of base query nationality__georgians (experiments/complexity-5), fetched 2026-11-16: 12 IRIs named in 9 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbp: <http://dbpedia.org/property/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:birthDate rdfs:label "birth date"@en .
+
+dbo:birthPlace rdfs:label "birth place"@en .
+
+dbo:deathDate rdfs:label "death date"@en .
+
+dbo:language rdfs:label "language"@en .
+
+dbo:nationality rdfs:label "nationality"@en ;
+    rdfs:domain dbo:Person .
+
+dbo:occupation rdfs:label "occupation"@en .
+
+dbr:Alexander_Svanidze a dbo:Person ;
+    rdfs:label "Alexander Svanidze"@en ;
+    dbo:birthPlace dbr:Russian_Empire ;
+    dbo:nationality dbr:Georgians ;
+    dbo:stateOfOrigin dbr:Georgians ;
+    dbp:birthPlace dbr:Russian_Empire ;
+    dbp:nationality dbr:Georgians .
+
+dbr:Turkey rdfs:label "Turkey"@en .
+
+dbo:Person rdfs:label "person"@en .
+
+dbr:Russian_Empire rdfs:label "Russian Empire"@en .
+
+dbr:Georgians rdfs:label "Georgians"@en .
+

@@ -1,0 +1,27 @@
+# DBpedia slice of base query hometown__lebanon (experiments/complexity-5), fetched 2026-11-16: 8 IRIs named in 7 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbp: <http://dbpedia.org/property/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:Artist rdfs:label "artist"@en .
+
+dbo:activeYearsStartYear rdfs:label "active years start year"@en .
+
+dbo:birthPlace rdfs:label "birth place"@en .
+
+dbo:genre rdfs:label "genre"@en .
+
+dbo:hometown rdfs:label "home town"@en .
+
+dbr:Lebanon rdfs:label "Lebanon"@en ;
+    dbo:capital dbr:Beirut ;
+    dbo:largestCity dbr:Beirut ;
+    dbp:capital dbr:Beirut ;
+    dbp:largestCity dbr:Beirut .
+
+dbr:Beirut rdfs:label "Beirut"@en ;
+    dbo:country dbr:Lebanon ;
+    rdfs:seeAlso dbr:Lebanon .
+

@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "text-generator"
+version = "0.1.0"
+description = "Turn a mutated SPARQL Query AST into a deterministic English question"
+requires-python = ">=3.10"
+dependencies = [
+    "sparql-common",
+    # textualize.py's SchemaProvider-typed parameter and its class/entity
+    # plural lookups (_class_entity_plural) need the interface, not the
+    # rdflib-backed implementation -- kg-provider[data] is only a test dep.
+    "kg-provider",
+    # iter_group_patterns/resolve_iri (transformations/base.py) and
+    # _rdf_type_of (transformations/conditions.py) are reused directly by
+    # textualize.py instead of duplicated -- a real dependency on the
+    # mutator, not just its output AST.
+    "sparql-mutate",
+    # Real English pluralization for textualize.py's class-denoting entity
+    # labels (common/docs/JOURNAL.md 2026-09-19) -- not optional: textualize.py is
+    # core to the pipeline, called whenever a question is generated.
+    "inflect>=7,<8",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8,<9",
+    "kg-provider[data]",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]

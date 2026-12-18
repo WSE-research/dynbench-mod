@@ -1,0 +1,27 @@
+# DBpedia slice of base query deathplace__selangor (experiments/complexity-5), fetched 2026-11-16: 10 IRIs named in 8 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:birthDate rdfs:label "birth date"@en .
+
+dbo:birthPlace rdfs:label "birth place"@en .
+
+dbo:deathDate rdfs:label "death date"@en .
+
+dbo:deathPlace rdfs:label "death place"@en .
+
+dbo:party rdfs:label "party"@en .
+
+dbr:Adnan_Abu_Hassan a dbo:Person ;
+    rdfs:label "Adnan Abu Hassan"@en ;
+    dbo:deathPlace dbr:Selangor ;
+    dbo:restingPlace dbr:Selangor .
+
+dbr:British_Malaya rdfs:label "British Malaya"@en .
+
+dbo:Person rdfs:label "person"@en .
+
+dbr:Selangor rdfs:label "Selangor"@en .
+

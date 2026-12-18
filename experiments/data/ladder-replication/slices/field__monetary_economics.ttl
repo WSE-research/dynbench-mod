@@ -1,0 +1,28 @@
+# DBpedia slice of base query field__monetary_economics (experiments/complexity-5), fetched 2026-11-13: 10 IRIs named in 9 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbp: <http://dbpedia.org/property/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:award rdfs:label "award"@en .
+
+dbo:birthDate rdfs:label "birth date"@en .
+
+dbo:birthPlace rdfs:label "birth place"@en .
+
+dbo:deathDate rdfs:label "death date"@en .
+
+dbo:field rdfs:label "field"@en .
+
+dbr:New_York_City rdfs:label "New York City"@en .
+
+dbr:Wynne_Godley a dbo:Person ;
+    rdfs:label "Wynne Godley"@en ;
+    dbo:field dbr:Monetary_economics ;
+    dbp:field dbr:Monetary_economics .
+
+dbo:Person rdfs:label "person"@en .
+
+dbr:Monetary_economics rdfs:label "Monetary economics"@en .
+

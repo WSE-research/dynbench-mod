@@ -1,0 +1,29 @@
+# DBpedia slice of base query party__lakas_cmd (experiments/complexity-5), fetched 2026-11-13: 10 IRIs named in 11 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbp: <http://dbpedia.org/property/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:birthDate rdfs:label "birth date"@en .
+
+dbo:birthPlace rdfs:label "birth place"@en .
+
+dbo:deathDate rdfs:label "death date"@en .
+
+dbo:nationality rdfs:label "nationality"@en ;
+    rdfs:domain dbo:Person .
+
+dbo:party rdfs:label "party"@en .
+
+dbr:Philippines rdfs:label "Philippines"@en .
+
+<http://dbpedia.org/resource/Vicente_Pimentel_Jr.> a dbo:Person ;
+    rdfs:label "Vicente Pimentel Jr."@en ;
+    dbo:party <http://dbpedia.org/resource/Lakas–CMD> ;
+    dbp:otherparty <http://dbpedia.org/resource/Lakas–CMD> .
+
+dbo:Person rdfs:label "person"@en .
+
+<http://dbpedia.org/resource/Lakas–CMD> rdfs:label "Lakas–CMD"@en .
+

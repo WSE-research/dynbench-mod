@@ -1,0 +1,33 @@
+# DBpedia slice of base query nationality__australia (experiments/complexity-5), fetched 2026-11-13: 10 IRIs named in 9 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbp: <http://dbpedia.org/property/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:birthDate rdfs:label "birth date"@en .
+
+dbo:deathDate rdfs:label "death date"@en .
+
+dbo:nationality rdfs:label "nationality"@en ;
+    rdfs:domain dbo:Person .
+
+dbo:occupation rdfs:label "occupation"@en .
+
+dbo:residence rdfs:label "residence"@en ;
+    rdfs:domain dbo:Person .
+
+dbr:Joondalup rdfs:label "Joondalup"@en ;
+    dbo:country dbr:Australia .
+
+dbr:Mike_Burgmann a dbo:Person ;
+    rdfs:label "Mike Burgmann"@en ;
+    dbo:birthPlace dbr:Australia ;
+    dbo:deathPlace dbr:Australia ;
+    dbo:nationality dbr:Australia ;
+    dbp:birthPlace dbr:Australia .
+
+dbo:Person rdfs:label "person"@en .
+
+dbr:Australia rdfs:label "Australia"@en .
+

@@ -1,0 +1,39 @@
+# DBpedia slice of base query deathplace__texas (experiments/complexity-5), fetched 2026-11-13: 12 IRIs named in 11 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbp: <http://dbpedia.org/property/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:birthDate rdfs:label "birth date"@en .
+
+dbo:deathDate rdfs:label "death date"@en .
+
+dbo:deathPlace rdfs:label "death place"@en .
+
+dbo:nationality rdfs:label "nationality"@en ;
+    rdfs:domain dbo:Person .
+
+dbo:occupation rdfs:label "occupation"@en .
+
+dbo:residence rdfs:label "residence"@en ;
+    rdfs:domain dbo:Person .
+
+<http://dbpedia.org/resource/Fort_Worth,_Texas> rdfs:label "Fort Worth, Texas"@en ;
+    dbo:country dbr:United_States ;
+    dbo:subdivision dbr:Texas ;
+    rdfs:seeAlso dbr:Texas .
+
+dbr:Lera_Millard_Thomas a dbo:Person ;
+    rdfs:label "Lera Millard Thomas"@en ;
+    dbo:deathPlace dbr:Texas ;
+    dbp:state dbr:Texas .
+
+dbr:United_States rdfs:label "United States"@en ;
+    dbp:label dbr:Texas .
+
+dbo:Person rdfs:label "person"@en .
+
+dbr:Texas rdfs:label "Texas"@en ;
+    dbo:country dbr:United_States .
+

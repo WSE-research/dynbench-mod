@@ -1,0 +1,29 @@
+# DBpedia slice of base query residence__edinburgh (experiments/complexity-5), fetched 2026-11-13: 8 IRIs named in 7 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbp: <http://dbpedia.org/property/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:birthDate rdfs:label "birth date"@en .
+
+dbo:deathDate rdfs:label "death date"@en .
+
+dbo:party rdfs:label "party"@en .
+
+dbo:residence rdfs:label "residence"@en ;
+    rdfs:domain dbo:Person .
+
+<http://dbpedia.org/resource/Robert_Smith_Johnston,_Lord_Kincraig> a dbo:Person ;
+    rdfs:label "Robert Smith Johnston, Lord Kincraig"@en ;
+    dbo:birthPlace dbr:Edinburgh ;
+    dbo:deathPlace dbr:Edinburgh ;
+    dbo:residence dbr:Edinburgh ;
+    dbp:birthPlace dbr:Edinburgh ;
+    dbp:deathPlace dbr:Edinburgh ;
+    dbp:residence dbr:Edinburgh .
+
+dbo:Person rdfs:label "person"@en .
+
+dbr:Edinburgh rdfs:label "Edinburgh"@en .
+

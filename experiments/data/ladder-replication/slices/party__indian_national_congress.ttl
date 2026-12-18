@@ -1,0 +1,32 @@
+# DBpedia slice of base query party__indian_national_congress (experiments/complexity-5), fetched 2026-11-13: 11 IRIs named in 9 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbp: <http://dbpedia.org/property/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:birthDate rdfs:label "birth date"@en .
+
+dbo:deathDate rdfs:label "death date"@en .
+
+dbo:deathPlace rdfs:label "death place"@en .
+
+dbo:party rdfs:label "party"@en .
+
+dbo:residence rdfs:label "residence"@en ;
+    rdfs:domain dbo:Person .
+
+dbr:Karnataka rdfs:label "Karnataka"@en ;
+    dbp:party dbr:Indian_National_Congress .
+
+dbr:Kolkata rdfs:label "Kolkata"@en .
+
+dbr:Rao_Ram_Singh a dbo:Person ;
+    rdfs:label "Rao Ram Singh"@en ;
+    dbo:party dbr:Indian_National_Congress ;
+    dbp:party dbr:Indian_National_Congress .
+
+dbo:Person rdfs:label "person"@en .
+
+dbr:Indian_National_Congress rdfs:label "Indian National Congress"@en .
+

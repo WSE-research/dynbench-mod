@@ -1,0 +1,33 @@
+# DBpedia slice of base query knownfor__spouse_of_the_prime_minister_of_the_united_kingdom (experiments/complexity-5), fetched 2026-11-13: 11 IRIs named in 9 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbp: <http://dbpedia.org/property/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:birthDate rdfs:label "birth date"@en .
+
+dbo:birthPlace rdfs:label "birth place"@en .
+
+dbo:birthYear rdfs:label "birth year"@en ;
+    rdfs:domain dbo:Person .
+
+dbo:child rdfs:label "child"@en ;
+    rdfs:domain dbo:Person ;
+    rdfs:range dbo:Person .
+
+dbo:deathDate rdfs:label "death date"@en .
+
+dbo:knownFor rdfs:label "known for"@en .
+
+dbr:Catherine_Gladstone a dbo:Person ;
+    rdfs:label "Catherine Gladstone"@en ;
+    dbo:knownFor dbr:Spouse_of_the_prime_minister_of_the_United_Kingdom ;
+    dbp:knownFor dbr:Spouse_of_the_prime_minister_of_the_United_Kingdom .
+
+dbr:London rdfs:label "London"@en .
+
+dbr:Spouse_of_the_prime_minister_of_the_United_Kingdom rdfs:label "Spouse of the prime minister of the United Kingdom"@en .
+
+dbo:Person rdfs:label "person"@en .
+

@@ -1,0 +1,32 @@
+# DBpedia slice of base query nationality__kyrgyz_people (experiments/complexity-5), fetched 2026-11-16: 10 IRIs named in 8 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbp: <http://dbpedia.org/property/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:award rdfs:label "award"@en .
+
+dbo:birthDate rdfs:label "birth date"@en .
+
+dbo:birthPlace rdfs:label "birth place"@en .
+
+dbo:deathDate rdfs:label "death date"@en .
+
+dbo:nationality rdfs:label "nationality"@en ;
+    rdfs:domain dbo:Person .
+
+dbr:Aaly_Tokombaev a dbo:Person ;
+    rdfs:label "Aaly Tokombaev"@en ;
+    dbo:deathPlace dbr:Kirghiz_Soviet_Socialist_Republic ;
+    dbo:nationality dbr:Kyrgyz_people ;
+    dbp:deathPlace dbr:Kirghiz_Soviet_Socialist_Republic ;
+    dbp:nationality dbr:Kyrgyz_people .
+
+dbo:Person rdfs:label "person"@en .
+
+dbr:Kirghiz_Soviet_Socialist_Republic rdfs:label "Kirghiz Soviet Socialist Republic"@en ;
+    dbp:demonym dbr:Kyrgyz_people .
+
+dbr:Kyrgyz_people rdfs:label "Kyrgyz people"@en .
+

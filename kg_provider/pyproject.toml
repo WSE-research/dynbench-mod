@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kg-provider"
+version = "0.1.0"
+description = "Knowledge-graph schema access: the SchemaProvider interface, its rdflib-backed and live-endpoint (DBpedia, Wikidata) implementations, and the local DBpedia/Wikidata mirror files"
+requires-python = ">=3.10"
+dependencies = [
+    "sparql-common",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8,<9",
+]
+# Needed for RdflibSchemaProvider itself (backed by a real rdflib.Graph over
+# data/dbpedia/dbpedia.ttl / data/wikidata/wikidata.ttl) and scripts/update_kg_mirror.py.
+data = [
+    "rdflib>=7,<8",
+]
+# scripts/expand_kg_mirror_from_qald9plus.py restricts its crawl to
+# text-generator's own PREDICATE_LEXICON/CLASS_LEXICON (so every triple it
+# brings in is already renderable into a question) and shells out to its
+# sibling text_generator/scripts/qald9plus_vocab.py for QALD-9-plus entity seeds -- neither
+# is needed to use kg_provider as a library, only to run that one
+# maintenance script.
+scripts = [
+    "text-generator",
+]
+
+[project.scripts]
+# Graph exploration report (class sizes, productive predicates, value
+# frequencies, result-count check for a query): src/kg_provider/graph_explorer.py.
+kg-explore = "kg_provider.graph_explorer:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -1,0 +1,30 @@
+# DBpedia slice of base query nationality__swedish_language (experiments/complexity-5), fetched 2026-11-16: 10 IRIs named in 8 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbp: <http://dbpedia.org/property/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:birthDate rdfs:label "birth date"@en .
+
+dbo:birthPlace rdfs:label "birth place"@en .
+
+dbo:deathDate rdfs:label "death date"@en .
+
+dbo:nationality rdfs:label "nationality"@en ;
+    rdfs:domain dbo:Person .
+
+dbo:occupation rdfs:label "occupation"@en .
+
+dbr:Jan_Fridegård a dbo:Person ;
+    rdfs:label "Jan Fridegård"@en ;
+    dbo:language dbr:Swedish_language ;
+    dbo:nationality dbr:Swedish_language ;
+    dbp:language dbr:Swedish_language .
+
+dbr:Stockholm rdfs:label "Stockholm"@en .
+
+dbo:Person rdfs:label "person"@en .
+
+dbr:Swedish_language rdfs:label "Swedish language"@en .
+

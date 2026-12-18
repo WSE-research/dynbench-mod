@@ -1,0 +1,26 @@
+# DBpedia slice of base query genre__short_story (experiments/complexity-5), fetched 2026-11-15: 9 IRIs named in 6 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbp: <http://dbpedia.org/property/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:birthDate rdfs:label "birth date"@en .
+
+dbo:birthPlace rdfs:label "birth place"@en .
+
+dbo:deathDate rdfs:label "death date"@en .
+
+dbo:genre rdfs:label "genre"@en .
+
+dbr:Bernard_Malamud a dbo:Person ;
+    rdfs:label "Bernard Malamud"@en ;
+    dbo:genre dbr:Short_story ;
+    dbp:genre dbr:Short_story .
+
+dbr:New_York_City rdfs:label "New York City"@en .
+
+dbo:Person rdfs:label "person"@en .
+
+dbr:Short_story rdfs:label "Short story"@en .
+

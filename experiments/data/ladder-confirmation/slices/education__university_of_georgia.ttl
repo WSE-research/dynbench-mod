@@ -1,0 +1,35 @@
+# DBpedia slice of base query education__university_of_georgia (experiments/complexity-5), fetched 2026-11-16: 11 IRIs named in 10 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbp: <http://dbpedia.org/property/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:birthDate rdfs:label "birth date"@en .
+
+dbo:birthPlace rdfs:label "birth place"@en .
+
+dbo:deathDate rdfs:label "death date"@en .
+
+dbo:education rdfs:label "education"@en ;
+    rdfs:domain dbo:Person .
+
+dbo:nationality rdfs:label "nationality"@en ;
+    rdfs:domain dbo:Person .
+
+dbr:Cecil_L._Collins a dbo:Person ;
+    rdfs:label "Cecil L. Collins"@en ;
+    dbo:education dbr:University_of_Georgia ;
+    dbp:education dbr:University_of_Georgia .
+
+dbr:United_States rdfs:label "United States"@en ;
+    dbp:label dbr:Georgia_\(U.S._state\) .
+
+dbr:Georgia_\(U.S._state\) rdfs:label "Georgia (U.S. state)"@en ;
+    dbo:country dbr:United_States .
+
+dbr:University_of_Georgia rdfs:label "University of Georgia"@en ;
+    dbo:state dbr:Georgia_\(U.S._state\) .
+
+dbo:Person rdfs:label "person"@en .
+

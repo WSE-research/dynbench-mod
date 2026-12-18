@@ -1,0 +1,27 @@
+# DBpedia slice of base query knownfor__berlin_wall (experiments/complexity-5), fetched 2026-11-16: 10 IRIs named in 7 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:Person rdfs:label "person"@en .
+
+dbo:birthDate rdfs:label "birth date"@en .
+
+dbo:birthPlace rdfs:label "birth place"@en .
+
+dbo:deathPlace rdfs:label "death place"@en .
+
+dbo:knownFor rdfs:label "known for"@en .
+
+dbo:occupation rdfs:label "occupation"@en .
+
+dbr:Berlin_Wall rdfs:label "Berlin Wall"@en ;
+    dbo:country dbr:East_Berlin,
+        dbr:East_Germany .
+
+dbr:East_Germany rdfs:label "East Germany"@en ;
+    dbo:capital dbr:East_Berlin .
+
+dbr:East_Berlin rdfs:label "East Berlin"@en .
+

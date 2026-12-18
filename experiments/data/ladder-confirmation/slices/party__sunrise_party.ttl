@@ -1,0 +1,35 @@
+# DBpedia slice of base query party__sunrise_party (experiments/complexity-5), fetched 2026-11-16: 10 IRIs named in 8 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbp: <http://dbpedia.org/property/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:birthDate rdfs:label "birth date"@en .
+
+dbo:birthPlace rdfs:label "birth place"@en .
+
+dbo:child rdfs:label "child"@en ;
+    rdfs:domain dbo:Person ;
+    rdfs:range dbo:Person .
+
+dbo:deathDate rdfs:label "death date"@en .
+
+dbo:party rdfs:label "party"@en .
+
+dbr:Hiroyuki_Sonoda a dbo:Person ;
+    rdfs:label "Hiroyuki Sonoda"@en ;
+    dbo:birthPlace dbr:Empire_of_Japan ;
+    dbo:deathPlace dbr:Empire_of_Japan ;
+    dbo:party dbr:Sunrise_Party ;
+    dbp:birthPlace dbr:Empire_of_Japan ;
+    dbp:otherparty dbr:Sunrise_Party .
+
+dbr:Sunrise_Party rdfs:label "Sunrise Party"@en ;
+    dbo:secretaryGeneral dbr:Hiroyuki_Sonoda ;
+    dbp:secretaryGeneral dbr:Hiroyuki_Sonoda .
+
+dbo:Person rdfs:label "person"@en .
+
+dbr:Empire_of_Japan rdfs:label "Empire of Japan"@en .
+

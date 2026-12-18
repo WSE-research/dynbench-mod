@@ -1,0 +1,33 @@
+# DBpedia slice of base query deathplace__odisha (experiments/complexity-5), fetched 2026-11-15: 12 IRIs named in 9 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:birthDate rdfs:label "birth date"@en .
+
+dbo:deathDate rdfs:label "death date"@en .
+
+dbo:deathPlace rdfs:label "death place"@en .
+
+dbo:location rdfs:label "location"@en .
+
+dbo:nationality rdfs:label "nationality"@en ;
+    rdfs:domain dbo:Person .
+
+dbo:occupation rdfs:label "occupation"@en .
+
+dbr:Balasore rdfs:label "Balasore"@en ;
+    dbo:country dbr:India ;
+    dbo:subdivision dbr:Odisha .
+
+dbr:Proloy_Saha a dbo:Person ;
+    rdfs:label "Proloy Saha"@en ;
+    dbo:deathPlace dbr:Odisha .
+
+dbr:India rdfs:label "India"@en .
+
+dbo:Person rdfs:label "person"@en .
+
+dbr:Odisha rdfs:label "Odisha"@en .
+

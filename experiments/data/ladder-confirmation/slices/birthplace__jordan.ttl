@@ -1,0 +1,32 @@
+# DBpedia slice of base query birthplace__jordan (experiments/complexity-5), fetched 2026-11-16: 10 IRIs named in 8 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbp: <http://dbpedia.org/property/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:birthDate rdfs:label "birth date"@en .
+
+dbo:birthPlace rdfs:label "birth place"@en .
+
+dbo:deathDate rdfs:label "death date"@en .
+
+dbo:deathPlace rdfs:label "death place"@en .
+
+dbo:team rdfs:label "team"@en .
+
+dbr:Rula_Quawas a dbo:Person ;
+    rdfs:label "Rula Quawas"@en ;
+    dbo:birthPlace dbr:Jordan ;
+    dbo:deathPlace dbr:Jordan .
+
+dbo:Person rdfs:label "person"@en .
+
+dbr:Amman rdfs:label "Amman"@en ;
+    dbo:country dbr:Jordan ;
+    rdfs:seeAlso dbr:Jordan .
+
+dbr:Jordan rdfs:label "Jordan"@en ;
+    dbo:capital dbr:Amman ;
+    dbp:capital dbr:Amman .
+

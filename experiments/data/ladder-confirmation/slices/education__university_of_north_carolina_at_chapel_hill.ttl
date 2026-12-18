@@ -1,0 +1,28 @@
+# DBpedia slice of base query education__university_of_north_carolina_at_chapel_hill (experiments/complexity-5), fetched 2026-11-16: 9 IRIs named in 8 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbp: <http://dbpedia.org/property/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:birthDate rdfs:label "birth date"@en .
+
+dbo:birthPlace rdfs:label "birth place"@en .
+
+dbo:deathDate rdfs:label "death date"@en .
+
+dbo:education rdfs:label "education"@en ;
+    rdfs:domain dbo:Person .
+
+dbr:Sam_Ervin a dbo:Person ;
+    rdfs:label "Sam Ervin"@en ;
+    dbo:education dbr:University_of_North_Carolina_at_Chapel_Hill ;
+    dbp:education dbr:University_of_North_Carolina_at_Chapel_Hill ;
+    dbp:state dbr:North_Carolina .
+
+dbr:North_Carolina rdfs:label "North Carolina"@en .
+
+dbo:Person rdfs:label "person"@en .
+
+dbr:University_of_North_Carolina_at_Chapel_Hill rdfs:label "University of North Carolina at Chapel Hill"@en .
+

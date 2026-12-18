@@ -1,0 +1,35 @@
+# DBpedia slice of base query deathcause__brain_tumor (experiments/complexity-5), fetched 2026-11-13: 12 IRIs named in 11 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbp: <http://dbpedia.org/property/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:birthDate rdfs:label "birth date"@en .
+
+dbo:birthPlace rdfs:label "birth place"@en .
+
+dbo:deathCause rdfs:label "death cause"@en ;
+    rdfs:domain dbo:Person .
+
+dbo:deathDate rdfs:label "death date"@en .
+
+dbo:nationality rdfs:label "nationality"@en ;
+    rdfs:domain dbo:Person .
+
+dbo:party rdfs:label "party"@en .
+
+dbr:Brittany_Maynard a dbo:Person ;
+    rdfs:label "Brittany Maynard"@en ;
+    dbo:birthPlace <http://dbpedia.org/resource/Anaheim,_California> ;
+    dbo:deathCause dbr:Brain_tumor ;
+    dbp:deathCause dbr:Brain_tumor .
+
+dbr:Cambodia rdfs:label "Cambodia"@en .
+
+<http://dbpedia.org/resource/Anaheim,_California> rdfs:label "Anaheim, California"@en .
+
+dbr:Brain_tumor rdfs:label "Brain tumor"@en .
+
+dbo:Person rdfs:label "person"@en .
+

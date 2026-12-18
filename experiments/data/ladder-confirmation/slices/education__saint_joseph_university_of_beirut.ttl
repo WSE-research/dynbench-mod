@@ -1,0 +1,32 @@
+# DBpedia slice of base query education__saint_joseph_university_of_beirut (experiments/complexity-5), fetched 2026-11-16: 10 IRIs named in 10 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbp: <http://dbpedia.org/property/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:birthDate rdfs:label "birth date"@en .
+
+dbo:birthPlace rdfs:label "birth place"@en .
+
+dbo:deathDate rdfs:label "death date"@en .
+
+dbo:education rdfs:label "education"@en ;
+    rdfs:domain dbo:Person .
+
+dbo:nationality rdfs:label "nationality"@en ;
+    rdfs:domain dbo:Person .
+
+dbr:Bachir_Gemayel a dbo:Person ;
+    rdfs:label "Bachir Gemayel"@en ;
+    dbo:education dbr:Saint_Joseph_University_of_Beirut ;
+    dbp:education dbr:Saint_Joseph_University_of_Beirut .
+
+dbr:Lebanon rdfs:label "Lebanon"@en .
+
+dbr:Saint_Joseph_University_of_Beirut rdfs:label "Saint Joseph University of Beirut"@en ;
+    dbo:country dbr:Lebanon ;
+    dbp:country dbr:Lebanon .
+
+dbo:Person rdfs:label "person"@en .
+

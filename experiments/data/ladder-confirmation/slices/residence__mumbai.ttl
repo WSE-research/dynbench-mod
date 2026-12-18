@@ -1,0 +1,49 @@
+# DBpedia slice of base query residence__mumbai (experiments/complexity-5), fetched 2026-11-15: 12 IRIs named in 10 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbp: <http://dbpedia.org/property/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:birthDate rdfs:label "birth date"@en .
+
+dbo:deathDate rdfs:label "death date"@en .
+
+dbo:deathPlace rdfs:label "death place"@en .
+
+dbo:nationality rdfs:label "nationality"@en ;
+    rdfs:domain dbo:Person .
+
+dbo:party rdfs:label "party"@en .
+
+dbo:residence rdfs:label "residence"@en ;
+    rdfs:domain dbo:Person .
+
+dbr:Ferdinand_Joseph_Fonseca a dbo:Person ;
+    rdfs:label "Ferdinand Joseph Fonseca"@en ;
+    dbo:birthPlace dbr:Mumbai ;
+    dbo:deathPlace dbr:India,
+        dbr:Maharashtra ;
+    dbo:diocese dbr:Mumbai ;
+    dbo:residence dbr:India,
+        dbr:Mumbai ;
+    dbp:deathPlace dbr:India,
+        dbr:Maharashtra,
+        dbr:Mumbai ;
+    dbp:metropolis dbr:Mumbai ;
+    dbp:province dbr:Mumbai ;
+    dbp:residence dbr:India,
+        dbr:Mumbai .
+
+dbo:Person rdfs:label "person"@en .
+
+dbr:Maharashtra rdfs:label "Maharashtra"@en .
+
+dbr:India rdfs:label "India"@en ;
+    dbo:administrativeCenter dbr:Mumbai ;
+    dbp:adminCenter dbr:Mumbai .
+
+dbr:Mumbai rdfs:label "Mumbai"@en ;
+    dbo:country dbr:India ;
+    dbo:subdivision dbr:Maharashtra .
+

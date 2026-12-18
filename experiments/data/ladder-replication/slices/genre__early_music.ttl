@@ -1,0 +1,26 @@
+# DBpedia slice of base query genre__early_music (experiments/complexity-5), fetched 2026-11-13: 9 IRIs named in 9 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbp: <http://dbpedia.org/property/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:birthDate rdfs:label "birth date"@en .
+
+dbo:birthPlace rdfs:label "birth place"@en .
+
+dbo:deathDate rdfs:label "death date"@en .
+
+dbo:genre rdfs:label "genre"@en .
+
+dbr:Amsterdam rdfs:label "Amsterdam"@en .
+
+dbr:Montserrat_Figueras a dbo:Artist ;
+    rdfs:label "Montserrat Figueras"@en ;
+    dbo:genre dbr:Early_music ;
+    dbp:genre dbr:Early_music .
+
+dbo:Artist rdfs:label "artist"@en .
+
+dbr:Early_music rdfs:label "Early music"@en .
+

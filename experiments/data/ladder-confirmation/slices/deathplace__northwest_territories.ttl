@@ -1,0 +1,30 @@
+# DBpedia slice of base query deathplace__northwest_territories (experiments/complexity-5), fetched 2026-11-16: 10 IRIs named in 8 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbp: <http://dbpedia.org/property/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:birthDate rdfs:label "birth date"@en .
+
+dbo:birthPlace rdfs:label "birth place"@en .
+
+dbo:deathDate rdfs:label "death date"@en .
+
+dbo:deathPlace rdfs:label "death place"@en .
+
+dbo:occupation rdfs:label "occupation"@en .
+
+dbr:Aklavik rdfs:label "Aklavik"@en ;
+    dbo:subdivision dbr:Northwest_Territories ;
+    dbp:subdivisionName dbr:Northwest_Territories .
+
+dbr:Bill_Berg_\(politician\) a dbo:Person ;
+    rdfs:label "Bill Berg (politician)"@en ;
+    dbo:deathPlace dbr:Northwest_Territories ;
+    dbp:deathPlace dbr:Northwest_Territories .
+
+dbo:Person rdfs:label "person"@en .
+
+dbr:Northwest_Territories rdfs:label "Northwest Territories"@en .
+

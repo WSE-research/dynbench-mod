@@ -1,0 +1,34 @@
+# DBpedia slice of base query movement__baroque (experiments/complexity-5), fetched 2026-11-13: 12 IRIs named in 9 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbp: <http://dbpedia.org/property/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:birthDate rdfs:label "birth date"@en .
+
+dbo:birthPlace rdfs:label "birth place"@en .
+
+dbo:deathDate rdfs:label "death date"@en .
+
+dbo:movement rdfs:label "movement"@en .
+
+dbo:nationality rdfs:label "nationality"@en ;
+    rdfs:domain dbo:Person .
+
+dbo:occupation rdfs:label "occupation"@en .
+
+dbr:Grand_Duchy_of_Tuscany rdfs:label "Grand Duchy of Tuscany"@en ;
+    dbp:today dbr:Italy .
+
+dbr:Gregório_de_Matos a dbo:Person ;
+    rdfs:label "Gregório de Matos"@en ;
+    dbo:movement dbr:Baroque ;
+    dbp:movement dbr:Baroque .
+
+dbr:Italy rdfs:label "Italy"@en .
+
+dbo:Person rdfs:label "person"@en .
+
+dbr:Baroque rdfs:label "Baroque"@en .
+

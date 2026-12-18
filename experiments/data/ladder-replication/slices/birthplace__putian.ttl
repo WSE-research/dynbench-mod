@@ -1,0 +1,22 @@
+# DBpedia slice of base query birthplace__putian (experiments/complexity-5), fetched 2026-11-13: 9 IRIs named in 8 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:Person rdfs:label "person"@en .
+
+dbo:birthDate rdfs:label "birth date"@en .
+
+dbo:birthPlace rdfs:label "birth place"@en .
+
+dbo:deathPlace rdfs:label "death place"@en .
+
+dbo:occupation rdfs:label "occupation"@en .
+
+dbo:team rdfs:label "team"@en .
+
+dbr:Putian rdfs:label "Putian"@en .
+
+<http://dbpedia.org/resource/Republic_of_China_(1912–1949)> rdfs:label "Republic of China (1912–1949)"@en .
+

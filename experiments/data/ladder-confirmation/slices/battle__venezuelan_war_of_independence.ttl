@@ -1,0 +1,12 @@
+# DBpedia slice of base query battle__venezuelan_war_of_independence (experiments/complexity-5), fetched 2026-11-16: 4 IRIs named in 2 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:Person rdfs:label "person"@en .
+
+dbo:battle rdfs:label "battle"@en .
+
+dbr:Venezuelan_War_of_Independence rdfs:label "Venezuelan War of Independence"@en .
+

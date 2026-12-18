@@ -1,0 +1,33 @@
+# DBpedia slice of base query party__social_christian_reformist_party (experiments/complexity-5), fetched 2026-11-15: 9 IRIs named in 8 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbp: <http://dbpedia.org/property/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:birthDate rdfs:label "birth date"@en .
+
+dbo:birthPlace rdfs:label "birth place"@en .
+
+dbo:deathDate rdfs:label "death date"@en .
+
+dbo:party rdfs:label "party"@en .
+
+dbr:Licelott_Marte_de_Barrios a dbo:Person ;
+    rdfs:label "Licelott Marte de Barrios"@en ;
+    dbo:birthPlace dbr:Santo_Domingo ;
+    dbo:deathPlace dbr:Santo_Domingo ;
+    dbo:party dbr:Social_Christian_Reformist_Party ;
+    dbo:residence dbr:Santo_Domingo ;
+    dbp:birthPlace dbr:Santo_Domingo ;
+    dbp:deathPlace dbr:Santo_Domingo ;
+    dbp:party dbr:Social_Christian_Reformist_Party .
+
+dbo:Person rdfs:label "person"@en .
+
+dbr:Social_Christian_Reformist_Party rdfs:label "Social Christian Reformist Party"@en ;
+    dbo:headquarter dbr:Santo_Domingo ;
+    dbp:headquarters dbr:Santo_Domingo .
+
+dbr:Santo_Domingo rdfs:label "Santo Domingo"@en .
+

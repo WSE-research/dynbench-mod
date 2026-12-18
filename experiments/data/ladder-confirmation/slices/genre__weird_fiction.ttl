@@ -1,0 +1,33 @@
+# DBpedia slice of base query genre__weird_fiction (experiments/complexity-5), fetched 2026-11-16: 12 IRIs named in 10 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbp: <http://dbpedia.org/property/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:birthDate rdfs:label "birth date"@en .
+
+dbo:birthPlace rdfs:label "birth place"@en .
+
+dbo:deathDate rdfs:label "death date"@en .
+
+dbo:genre rdfs:label "genre"@en .
+
+dbo:nationality rdfs:label "nationality"@en ;
+    rdfs:domain dbo:Person .
+
+dbo:occupation rdfs:label "occupation"@en .
+
+dbr:Belgium rdfs:label "Belgium"@en .
+
+dbr:Edogawa_Ranpo a dbo:Person ;
+    rdfs:label "Edogawa Ranpo"@en ;
+    dbo:genre dbr:Weird_fiction ;
+    dbp:genre dbr:Weird_fiction .
+
+dbr:London rdfs:label "London"@en .
+
+dbo:Person rdfs:label "person"@en .
+
+dbr:Weird_fiction rdfs:label "Weird fiction"@en .
+

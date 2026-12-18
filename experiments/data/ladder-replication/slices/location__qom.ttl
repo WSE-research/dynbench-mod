@@ -1,0 +1,38 @@
+# DBpedia slice of base query location__qom (experiments/complexity-5), fetched 2026-11-13: 11 IRIs named in 9 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbp: <http://dbpedia.org/property/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:birthDate rdfs:label "birth date"@en .
+
+dbo:birthPlace rdfs:label "birth place"@en .
+
+dbo:deathDate rdfs:label "death date"@en .
+
+dbo:location rdfs:label "location"@en .
+
+dbo:nationality rdfs:label "nationality"@en ;
+    rdfs:domain dbo:Person .
+
+dbr:Mohammad_Sadeq_Rouhani a dbo:Person ;
+    rdfs:label "Mohammad Sadeq Rouhani"@en ;
+    dbo:birthPlace dbr:Pahlavi_Iran,
+        dbr:Qom ;
+    dbo:location dbr:Qom ;
+    dbp:birthPlace dbr:Pahlavi_Iran,
+        dbr:Qom .
+
+dbo:Person rdfs:label "person"@en .
+
+dbr:Iran rdfs:label "Iran"@en ;
+    dbp:establishedEvent dbr:Pahlavi_Iran .
+
+dbr:Pahlavi_Iran rdfs:label "Pahlavi Iran"@en ;
+    dbp:today dbr:Iran .
+
+dbr:Qom rdfs:label "Qom"@en ;
+    dbo:country dbr:Iran ;
+    dbp:subdivisionName dbr:Iran .
+

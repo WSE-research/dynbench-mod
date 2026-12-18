@@ -1,0 +1,40 @@
+# DBpedia slice of base query residence__san_francisco (experiments/complexity-5), fetched 2026-11-16: 12 IRIs named in 10 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbp: <http://dbpedia.org/property/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:birthDate rdfs:label "birth date"@en .
+
+dbo:birthPlace rdfs:label "birth place"@en .
+
+dbo:deathDate rdfs:label "death date"@en .
+
+dbo:education rdfs:label "education"@en ;
+    rdfs:domain dbo:Person .
+
+dbo:nationality rdfs:label "nationality"@en ;
+    rdfs:domain dbo:Person .
+
+dbo:residence rdfs:label "residence"@en ;
+    rdfs:domain dbo:Person .
+
+dbr:Gene_Chen a dbo:Person ;
+    rdfs:label "Gene Chen"@en ;
+    dbo:deathPlace dbr:San_Francisco ;
+    dbo:residence dbr:San_Francisco .
+
+dbr:United_States rdfs:label "United States"@en ;
+    dbp:label dbr:California .
+
+dbr:San_Francisco rdfs:label "San Francisco"@en ;
+    dbo:subdivision dbr:California ;
+    dbp:subdivisionName dbr:California ;
+    rdfs:seeAlso dbr:California .
+
+dbo:Person rdfs:label "person"@en .
+
+dbr:California rdfs:label "California"@en ;
+    dbo:country dbr:United_States .
+

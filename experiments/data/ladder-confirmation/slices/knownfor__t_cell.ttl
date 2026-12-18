@@ -1,0 +1,28 @@
+# DBpedia slice of base query knownfor__t_cell (experiments/complexity-5), fetched 2026-11-16: 10 IRIs named in 8 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbp: <http://dbpedia.org/property/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:award rdfs:label "award"@en .
+
+dbo:birthDate rdfs:label "birth date"@en .
+
+dbo:birthPlace rdfs:label "birth place"@en .
+
+dbo:deathDate rdfs:label "death date"@en .
+
+dbo:knownFor rdfs:label "known for"@en .
+
+<http://dbpedia.org/resource/Dodge_City,_Kansas> rdfs:label "Dodge City, Kansas"@en .
+
+dbr:Merrill_Chase a dbo:Person ;
+    rdfs:label "Merrill Chase"@en ;
+    dbo:knownFor dbr:T_cell ;
+    dbp:knownFor dbr:T_cell .
+
+dbo:Person rdfs:label "person"@en .
+
+dbr:T_cell rdfs:label "T cell"@en .
+

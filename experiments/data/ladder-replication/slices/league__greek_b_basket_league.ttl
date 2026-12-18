@@ -1,0 +1,22 @@
+# DBpedia slice of base query league__greek_b_basket_league (experiments/complexity-5), fetched 2026-11-13: 9 IRIs named in 10 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:BasketballPlayer rdfs:label "basketball player"@en .
+
+dbo:activeYearsStartYear rdfs:label "active years start year"@en .
+
+dbo:award rdfs:label "award"@en .
+
+dbo:birthPlace rdfs:label "birth place"@en .
+
+dbo:league rdfs:label "league"@en .
+
+dbo:nationality rdfs:label "nationality"@en .
+
+dbr:Greece rdfs:label "Greece"@en .
+
+dbr:Greek_B_Basket_League rdfs:label "Greek B Basket League"@en .
+

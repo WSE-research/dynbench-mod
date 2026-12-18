@@ -1,0 +1,26 @@
+# DBpedia slice of base query movement__chicago_imagists (experiments/complexity-5), fetched 2026-11-16: 9 IRIs named in 7 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbp: <http://dbpedia.org/property/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:birthDate rdfs:label "birth date"@en .
+
+dbo:deathDate rdfs:label "death date"@en .
+
+dbo:deathPlace rdfs:label "death place"@en .
+
+dbo:movement rdfs:label "movement"@en .
+
+<http://dbpedia.org/resource/Martha's_Vineyard> rdfs:label "Martha's Vineyard"@en .
+
+dbr:Ronald_Markman a dbo:Person ;
+    rdfs:label "Ronald Markman"@en ;
+    dbo:movement dbr:Chicago_Imagists ;
+    dbp:movement dbr:Chicago_Imagists .
+
+dbo:Person rdfs:label "person"@en .
+
+dbr:Chicago_Imagists rdfs:label "Chicago Imagists"@en .
+

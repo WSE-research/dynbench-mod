@@ -1,0 +1,30 @@
+# DBpedia slice of base query league__basketball_bundesliga (experiments/complexity-5), fetched 2026-11-13: 11 IRIs named in 10 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbp: <http://dbpedia.org/property/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:BasketballPlayer rdfs:label "basketball player"@en .
+
+dbo:activeYearsStartYear rdfs:label "active years start year"@en .
+
+dbo:award rdfs:label "award"@en .
+
+dbo:birthDate rdfs:label "birth date"@en .
+
+dbo:birthPlace rdfs:label "birth place"@en .
+
+dbo:league rdfs:label "league"@en .
+
+dbo:nationality rdfs:label "nationality"@en .
+
+dbr:Basketball_Bundesliga rdfs:label "Basketball Bundesliga"@en ;
+    dbp:country dbr:Germany .
+
+dbr:Berlin rdfs:label "Berlin"@en ;
+    dbo:country dbr:Germany .
+
+dbr:Germany rdfs:label "Germany"@en ;
+    dbo:capital dbr:Berlin .
+

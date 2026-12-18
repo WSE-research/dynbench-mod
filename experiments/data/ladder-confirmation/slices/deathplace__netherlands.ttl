@@ -1,0 +1,36 @@
+# DBpedia slice of base query deathplace__netherlands (experiments/complexity-5), fetched 2026-11-15: 10 IRIs named in 8 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbp: <http://dbpedia.org/property/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:birthDate rdfs:label "birth date"@en .
+
+dbo:deathDate rdfs:label "death date"@en .
+
+dbo:deathPlace rdfs:label "death place"@en .
+
+dbo:occupation rdfs:label "occupation"@en .
+
+dbo:residence rdfs:label "residence"@en ;
+    rdfs:domain dbo:Person .
+
+dbr:Adri_van_Es a dbo:Person ;
+    rdfs:label "Adri van Es"@en ;
+    dbo:birthPlace dbr:Netherlands ;
+    dbo:country dbr:Netherlands ;
+    dbo:deathPlace dbr:Netherlands ;
+    dbo:nationality dbr:Netherlands ;
+    dbp:birthPlace dbr:Netherlands ;
+    dbp:deathPlace dbr:Netherlands ;
+    dbp:nationality dbr:Netherlands .
+
+dbr:Amstelveen rdfs:label "Amstelveen"@en ;
+    dbo:country dbr:Netherlands ;
+    rdfs:seeAlso dbr:Netherlands .
+
+dbo:Person rdfs:label "person"@en .
+
+dbr:Netherlands rdfs:label "Netherlands"@en .
+

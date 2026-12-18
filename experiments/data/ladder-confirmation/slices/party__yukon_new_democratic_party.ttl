@@ -1,0 +1,37 @@
+# DBpedia slice of base query party__yukon_new_democratic_party (experiments/complexity-5), fetched 2026-11-16: 11 IRIs named in 8 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbp: <http://dbpedia.org/property/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:birthDate rdfs:label "birth date"@en .
+
+dbo:birthPlace rdfs:label "birth place"@en .
+
+dbo:deathDate rdfs:label "death date"@en .
+
+dbo:party rdfs:label "party"@en .
+
+dbo:residence rdfs:label "residence"@en ;
+    rdfs:domain dbo:Person .
+
+dbr:Edmonton rdfs:label "Edmonton"@en .
+
+dbr:John_Edzerza a dbo:Person ;
+    rdfs:label "John Edzerza"@en ;
+    dbo:deathPlace dbr:Whitehorse ;
+    dbo:party dbr:Yukon_New_Democratic_Party ;
+    dbo:residence dbr:Whitehorse ;
+    dbp:deathPlace dbr:Whitehorse ;
+    dbp:residence dbr:Whitehorse .
+
+dbr:Yukon_New_Democratic_Party rdfs:label "Yukon New Democratic Party"@en ;
+    dbo:headquarter dbr:Whitehorse ;
+    dbp:headquarters dbr:Whitehorse .
+
+dbo:Person rdfs:label "person"@en .
+
+dbr:Whitehorse rdfs:label "Arterial roads in Whitehorse, Yukon"@en,
+        "Whitehorse"@en .
+

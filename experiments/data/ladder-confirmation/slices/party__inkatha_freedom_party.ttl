@@ -1,0 +1,34 @@
+# DBpedia slice of base query party__inkatha_freedom_party (experiments/complexity-5), fetched 2026-11-15: 11 IRIs named in 10 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbp: <http://dbpedia.org/property/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:birthDate rdfs:label "birth date"@en .
+
+dbo:birthPlace rdfs:label "birth place"@en .
+
+dbo:deathDate rdfs:label "death date"@en .
+
+dbo:nationality rdfs:label "nationality"@en ;
+    rdfs:domain dbo:Person .
+
+dbo:party rdfs:label "party"@en .
+
+dbr:Lionel_Mtshali a dbo:Person ;
+    rdfs:label "Lionel Mtshali"@en ;
+    dbo:birthPlace dbr:South_Africa ;
+    dbo:party dbr:Inkatha_Freedom_Party ;
+    dbp:birthPlace dbr:South_Africa ;
+    dbp:party dbr:Inkatha_Freedom_Party .
+
+dbr:Natal_\(province\) rdfs:label "Natal (province)"@en .
+
+dbo:Person rdfs:label "person"@en .
+
+dbr:Inkatha_Freedom_Party rdfs:label "Inkatha Freedom Party"@en ;
+    dbo:country dbr:South_Africa .
+
+dbr:South_Africa rdfs:label "South Africa"@en .
+

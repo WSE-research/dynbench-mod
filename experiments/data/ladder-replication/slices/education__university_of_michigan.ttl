@@ -1,0 +1,25 @@
+# DBpedia slice of base query education__university_of_michigan (experiments/complexity-5), fetched 2026-11-13: 9 IRIs named in 9 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:birthDate rdfs:label "birth date"@en .
+
+dbo:birthPlace rdfs:label "birth place"@en .
+
+dbo:deathDate rdfs:label "death date"@en .
+
+dbo:education rdfs:label "education"@en ;
+    rdfs:domain dbo:Person .
+
+dbr:John_Richard_Alden a dbo:Person ;
+    rdfs:label "John Richard Alden"@en ;
+    dbo:education dbr:University_of_Michigan .
+
+dbr:Michigan rdfs:label "Michigan"@en .
+
+dbr:University_of_Michigan rdfs:label "University of Michigan"@en .
+
+dbo:Person rdfs:label "person"@en .
+

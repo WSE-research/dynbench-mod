@@ -1,0 +1,53 @@
+% Figure 1 of the paper draft (paper-draft.md / paper-draft.ru.md): the measurement process.
+% Standalone: pdflatex process.tex -> process.pdf, then \includegraphics{figures/process} in the paper;
+% or \usepackage{standalone} + \includestandalone{figures/process}.
+% Not compiled in the container (no TeX there): compile on the host.
+\documentclass[tikz,border=4pt]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usetikzlibrary{positioning,arrows.meta,calc}
+\begin{document}
+\begin{tikzpicture}[
+  font=\small,
+  box/.style={draw, rounded corners=2pt, align=center, text width=34mm, minimum height=12mm,
+              inner sep=3pt, fill=white},
+  data/.style={box, fill=black!6},
+  stat/.style={box, fill=black!12, thick},
+  arr/.style={-{Stealth[length=2mm]}, semithick},
+  lbl/.style={font=\scriptsize, inner sep=1.5pt, fill=white},
+]
+% ---- row 1: questions ------------------------------------------------------------------------------
+\node[data] (base)   at (0,0)    {Base query\\ \texttt{?uri a dbo:Person ;}\\ \texttt{p o}};
+\node[box]  (mod)    at (4.2,0)  {Structural modification\\ \texttt{class@predicate}\\ one step from the base};
+\node[box]  (gen)    at (8.4,0)  {Question generation\\ SPARQL $\to$ conjuncts $\to$ English\\ (one uniform form)};
+\node[box]  (prompt) at (12.6,0) {Prompt\\ LC, LR: KG slice + hints\\ MC: question only};
+% ---- gold answers, between the rows ----------------------------------------------------------------
+\node[data] (gold)   at (0,-1.75) {Gold answers\\ computed on DBpedia};
+% ---- row 2: model and scoring (right to left) ------------------------------------------------------
+\node[box]  (llm)    at (12.6,-3.5) {LLM\\ temperature 0};
+\node[data] (query)  at (8.4,-3.5)  {Model's SPARQL query};
+\node[box]  (exec)   at (4.2,-3.5)  {Run the query\\ LC, LR: live DBpedia\\ MC: mirror snapshot};
+\node[box]  (score)  at (0,-3.5)    {Scoring, fixed in advance\\ \texttt{dbp:} twin, strict\\ list rule, F1 $=1$};
+\node[box]  (judge)  at (8.4,-5.4)  {Syntax judge (LC, LR)\\ parser error back,\\ at most 3 rewrites};
+% ---- row 3: analysis -------------------------------------------------------------------------------
+\node[stat] (h)      at (0,-7.3)    {Conditional failure rate\\ $h = P(\mathrm{fail} \mid \mathrm{base\ solved})$};
+\node[stat] (ladder) at (4.2,-6.6)  {Ladder (LC, LR)\\ paired McNemar + Holm,\\ pre-registered order};
+\node[stat] (trans)  at (4.2,-8.1)  {Transfer (MC)\\ Spearman $\rho$, Kendall's $W$,\\ pair order};
+% ---- arrows ----------------------------------------------------------------------------------------
+\draw[arr] (base) -- (mod);
+\draw[arr] (mod) -- (gen);
+\draw[arr] (gen) -- (prompt);
+\draw[arr, dashed] (base.north) -- ++(0,0.45) -| node[lbl, pos=0.25, above] {the base question takes the same path} (gen.north);
+\draw[arr] (mod.south) |- (gold.east);
+\draw[arr] (prompt) -- (llm);
+\draw[arr] (llm) -- (query);
+\draw[arr] (query) -- (exec);
+\draw[arr] (exec) -- (score);
+\draw[arr] (gold) -- (score);
+\draw[arr] (query) -- node[lbl, right] {not valid} (judge);
+\draw[arr] (judge.east) -| node[lbl, pos=0.25, below] {rewrite} (llm.south);
+\draw[arr] (score) -- node[lbl, right] {solved / failed} (h);
+\draw[arr] (h.east) -- ++(0.25,0) |- (ladder.west);
+\draw[arr] (h.east) -- ++(0.25,0) |- (trans.west);
+\end{tikzpicture}
+\end{document}

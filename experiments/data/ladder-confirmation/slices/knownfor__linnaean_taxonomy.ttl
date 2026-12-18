@@ -1,0 +1,28 @@
+# DBpedia slice of base query knownfor__linnaean_taxonomy (experiments/complexity-5), fetched 2026-11-16: 10 IRIs named in 8 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbp: <http://dbpedia.org/property/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:award rdfs:label "award"@en .
+
+dbo:birthDate rdfs:label "birth date"@en .
+
+dbo:birthPlace rdfs:label "birth place"@en .
+
+dbo:deathDate rdfs:label "death date"@en .
+
+dbo:knownFor rdfs:label "known for"@en .
+
+dbr:Arco_de_Baúlhe_e_Vila_Nune rdfs:label "Arco de Baúlhe e Vila Nune"@en .
+
+dbr:William_Rickatson_Dykes a dbo:Person ;
+    rdfs:label "William Rickatson Dykes"@en ;
+    dbo:knownFor dbr:Linnaean_taxonomy ;
+    dbp:knownFor dbr:Linnaean_taxonomy .
+
+dbo:Person rdfs:label "person"@en .
+
+dbr:Linnaean_taxonomy rdfs:label "Linnaean taxonomy"@en .
+

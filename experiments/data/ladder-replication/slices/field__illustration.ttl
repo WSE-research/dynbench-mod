@@ -1,0 +1,31 @@
+# DBpedia slice of base query field__illustration (experiments/complexity-5), fetched 2026-11-13: 10 IRIs named in 9 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbp: <http://dbpedia.org/property/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:award rdfs:label "award"@en .
+
+dbo:birthDate rdfs:label "birth date"@en .
+
+dbo:birthPlace rdfs:label "birth place"@en .
+
+dbo:deathDate rdfs:label "death date"@en .
+
+dbo:field rdfs:label "field"@en .
+
+dbr:Maksim_Sedej a dbo:Person ;
+    rdfs:label "Maksim Sedej"@en ;
+    dbo:birthPlace dbr:Slovenia ;
+    dbo:deathPlace dbr:Slovenia ;
+    dbo:field dbr:Illustration ;
+    dbp:birthPlace dbr:Slovenia ;
+    dbp:deathPlace dbr:Slovenia .
+
+dbo:Person rdfs:label "person"@en .
+
+dbr:Illustration rdfs:label "Illustration"@en .
+
+dbr:Slovenia rdfs:label "Slovenia"@en .
+

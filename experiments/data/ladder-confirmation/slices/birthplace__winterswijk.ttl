@@ -1,0 +1,26 @@
+# DBpedia slice of base query birthplace__winterswijk (experiments/complexity-5), fetched 2026-11-15: 10 IRIs named in 8 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:birthDate rdfs:label "birth date"@en .
+
+dbo:birthPlace rdfs:label "birth place"@en .
+
+dbo:deathDate rdfs:label "death date"@en .
+
+dbo:deathPlace rdfs:label "death place"@en .
+
+dbo:team rdfs:label "team"@en .
+
+dbr:Amsterdam rdfs:label "Amsterdam"@en .
+
+dbr:Willem_van_Otterloo a dbo:Person ;
+    rdfs:label "Willem van Otterloo"@en ;
+    dbo:birthPlace dbr:Winterswijk .
+
+dbo:Person rdfs:label "person"@en .
+
+dbr:Winterswijk rdfs:label "Winterswijk"@en .
+

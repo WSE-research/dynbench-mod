@@ -1,0 +1,34 @@
+# DBpedia slice of base query award__order_of_the_rising_sun (experiments/complexity-5), fetched 2026-11-16: 11 IRIs named in 10 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbp: <http://dbpedia.org/property/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:award rdfs:label "award"@en .
+
+dbo:birthDate rdfs:label "birth date"@en .
+
+dbo:birthPlace rdfs:label "birth place"@en .
+
+dbo:deathDate rdfs:label "death date"@en .
+
+dbo:nationality rdfs:label "nationality"@en ;
+    rdfs:domain dbo:Person .
+
+dbr:Kiyoshi_Hasegawa_\(admiral\) a dbo:Person ;
+    rdfs:label "Kiyoshi Hasegawa (admiral)"@en ;
+    dbo:award dbr:Order_of_the_Rising_Sun ;
+    dbo:birthPlace dbr:Empire_of_Japan ;
+    dbo:deathPlace dbr:Japan ;
+    dbp:birthPlace dbr:Empire_of_Japan ;
+    dbp:deathPlace dbr:Japan .
+
+dbr:Order_of_the_Rising_Sun rdfs:label "Order of the Rising Sun"@en .
+
+dbo:Person rdfs:label "person"@en .
+
+dbr:Empire_of_Japan rdfs:label "Empire of Japan"@en .
+
+dbr:Japan rdfs:label "Japan"@en .
+

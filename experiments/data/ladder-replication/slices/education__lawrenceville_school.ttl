@@ -1,0 +1,27 @@
+# DBpedia slice of base query education__lawrenceville_school (experiments/complexity-5), fetched 2026-11-13: 9 IRIs named in 9 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbp: <http://dbpedia.org/property/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:birthDate rdfs:label "birth date"@en .
+
+dbo:birthPlace rdfs:label "birth place"@en .
+
+dbo:deathDate rdfs:label "death date"@en .
+
+dbo:education rdfs:label "education"@en ;
+    rdfs:domain dbo:Person .
+
+dbr:Fumitaka_Konoe a dbo:Person ;
+    rdfs:label "Fumitaka Konoe"@en ;
+    dbo:education dbr:Lawrenceville_School ;
+    dbp:education dbr:Lawrenceville_School .
+
+<http://dbpedia.org/resource/Trenton,_New_Jersey> rdfs:label "Trenton, New Jersey"@en .
+
+dbo:Person rdfs:label "person"@en .
+
+dbr:Lawrenceville_School rdfs:label "Lawrenceville School"@en .
+

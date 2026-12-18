@@ -1,0 +1,41 @@
+# DBpedia slice of base query profession__diplomacy (experiments/complexity-5), fetched 2026-11-13: 14 IRIs named in 11 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbp: <http://dbpedia.org/property/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:birthDate rdfs:label "birth date"@en .
+
+dbo:birthPlace rdfs:label "birth place"@en .
+
+dbo:deathDate rdfs:label "death date"@en .
+
+dbo:deathPlace rdfs:label "death place"@en .
+
+dbo:education rdfs:label "education"@en ;
+    rdfs:domain dbo:Person .
+
+dbo:nationality rdfs:label "nationality"@en ;
+    rdfs:domain dbo:Person .
+
+dbo:profession rdfs:label "profession"@en ;
+    rdfs:domain dbo:Person .
+
+dbr:Donald_R._Norland a dbo:Person ;
+    rdfs:label "Donald R. Norland"@en ;
+    dbo:deathPlace <http://dbpedia.org/resource/Washington,_D.C.> ;
+    dbo:profession dbr:Diplomacy ;
+    dbp:deathPlace <http://dbpedia.org/resource/Washington,_D.C.> ;
+    dbp:profession dbr:Diplomacy .
+
+dbr:New_York_City rdfs:label "New York City"@en .
+
+dbr:Russian_Empire rdfs:label "Russian Empire"@en .
+
+dbr:Diplomacy rdfs:label "Diplomacy"@en .
+
+<http://dbpedia.org/resource/Washington,_D.C.> rdfs:label "Washington, D.C."@en .
+
+dbo:Person rdfs:label "person"@en .
+

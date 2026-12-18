@@ -1,0 +1,29 @@
+# DBpedia slice of base query knownfor__coronation_street (experiments/complexity-5), fetched 2026-11-13: 11 IRIs named in 9 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:birthDate rdfs:label "birth date"@en .
+
+dbo:birthPlace rdfs:label "birth place"@en .
+
+dbo:birthYear rdfs:label "birth year"@en ;
+    rdfs:domain dbo:Person .
+
+dbo:deathDate rdfs:label "death date"@en .
+
+dbo:knownFor rdfs:label "known for"@en .
+
+dbo:occupation rdfs:label "occupation"@en .
+
+dbr:Lancashire rdfs:label "Lancashire"@en .
+
+dbr:Liz_Dawn a dbo:Person ;
+    rdfs:label "Liz Dawn"@en ;
+    dbo:knownFor dbr:Coronation_Street .
+
+dbr:Coronation_Street rdfs:label "Coronation Street"@en .
+
+dbo:Person rdfs:label "person"@en .
+

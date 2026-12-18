@@ -1,0 +1,31 @@
+# DBpedia slice of base query birthplace__eupen (experiments/complexity-5), fetched 2026-11-13: 11 IRIs named in 11 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbp: <http://dbpedia.org/property/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:birthDate rdfs:label "birth date"@en .
+
+dbo:birthPlace rdfs:label "birth place"@en .
+
+dbo:deathDate rdfs:label "death date"@en .
+
+dbo:deathPlace rdfs:label "death place"@en .
+
+dbo:nationality rdfs:label "nationality"@en ;
+    rdfs:domain dbo:Person .
+
+dbo:team rdfs:label "team"@en .
+
+dbr:Belgium rdfs:label "Belgium"@en .
+
+dbr:Daniel_Vorländer a dbo:Person ;
+    rdfs:label "Daniel Vorländer"@en ;
+    dbo:birthPlace dbr:Eupen ;
+    dbp:birthPlace dbr:Eupen .
+
+dbo:Person rdfs:label "person"@en .
+
+dbr:Eupen rdfs:label "Eupen"@en .
+

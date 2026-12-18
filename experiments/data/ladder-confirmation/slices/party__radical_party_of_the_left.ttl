@@ -1,0 +1,31 @@
+# DBpedia slice of base query party__radical_party_of_the_left (experiments/complexity-5), fetched 2026-11-15: 9 IRIs named in 8 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbp: <http://dbpedia.org/property/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:birthDate rdfs:label "birth date"@en .
+
+dbo:birthPlace rdfs:label "birth place"@en .
+
+dbo:deathDate rdfs:label "death date"@en .
+
+dbo:party rdfs:label "party"@en .
+
+dbr:François_Doubin a dbo:Person ;
+    rdfs:label "François Doubin"@en ;
+    dbo:birthPlace dbr:France ;
+    dbo:deathPlace dbr:France ;
+    dbo:nationality dbr:France ;
+    dbo:party dbr:Radical_Party_of_the_Left ;
+    dbp:birthPlace dbr:France ;
+    dbp:nationality dbr:France ;
+    dbp:party dbr:Radical_Party_of_the_Left .
+
+dbo:Person rdfs:label "person"@en .
+
+dbr:Radical_Party_of_the_Left rdfs:label "Radical Party of the Left"@en .
+
+dbr:France rdfs:label "France"@en .
+

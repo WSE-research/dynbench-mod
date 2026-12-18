@@ -1,0 +1,37 @@
+# DBpedia slice of base query birthplace__basingstoke (experiments/complexity-5), fetched 2026-11-16: 12 IRIs named in 10 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbp: <http://dbpedia.org/property/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:birthDate rdfs:label "birth date"@en .
+
+dbo:birthPlace rdfs:label "birth place"@en .
+
+dbo:deathDate rdfs:label "death date"@en .
+
+dbo:deathPlace rdfs:label "death place"@en .
+
+dbo:nationality rdfs:label "nationality"@en ;
+    rdfs:domain dbo:Person .
+
+dbo:team rdfs:label "team"@en .
+
+dbr:Thomas_White_\(Sussex_cricketer\) a dbo:Person ;
+    rdfs:label "Thomas White (Sussex cricketer)"@en ;
+    dbo:birthPlace dbr:Basingstoke,
+        dbr:Hampshire .
+
+dbr:Basingstoke rdfs:label "Basingstoke"@en ;
+    dbo:country dbr:Hampshire,
+        dbr:United_Kingdom ;
+    dbp:shireCounty dbr:Hampshire .
+
+dbo:Person rdfs:label "person"@en .
+
+dbr:United_Kingdom rdfs:label "United Kingdom"@en .
+
+dbr:Hampshire rdfs:label "Hampshire"@en ;
+    dbo:country dbr:United_Kingdom .
+

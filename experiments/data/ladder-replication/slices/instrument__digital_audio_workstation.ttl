@@ -1,0 +1,34 @@
+# DBpedia slice of base query instrument__digital_audio_workstation (experiments/complexity-5), fetched 2026-11-13: 13 IRIs named in 9 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbp: <http://dbpedia.org/property/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:activeYearsStartYear rdfs:label "active years start year"@en .
+
+dbo:birthDate rdfs:label "birth date"@en .
+
+dbo:birthPlace rdfs:label "birth place"@en .
+
+dbo:deathDate rdfs:label "death date"@en .
+
+dbo:genre rdfs:label "genre"@en .
+
+dbo:hometown rdfs:label "home town"@en .
+
+dbo:instrument rdfs:label "instrument"@en .
+
+dbr:Ash_Riser a dbo:Person ;
+    rdfs:label "Ash Riser"@en ;
+    dbo:instrument dbr:Digital_audio_workstation ;
+    dbp:instrument dbr:Digital_audio_workstation .
+
+dbr:Los_Angeles rdfs:label "Los Angeles"@en .
+
+dbr:United_States rdfs:label "United States"@en .
+
+dbo:Person rdfs:label "person"@en .
+
+dbr:Digital_audio_workstation rdfs:label "Digital audio workstation"@en .
+

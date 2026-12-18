@@ -1,0 +1,36 @@
+# DBpedia slice of base query instrument__bouzouki (experiments/complexity-5), fetched 2026-11-16: 11 IRIs named in 8 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbp: <http://dbpedia.org/property/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:birthDate rdfs:label "birth date"@en .
+
+dbo:birthPlace rdfs:label "birth place"@en .
+
+dbo:deathDate rdfs:label "death date"@en .
+
+dbo:deathPlace rdfs:label "death place"@en .
+
+dbo:instrument rdfs:label "instrument"@en ;
+    rdfs:domain dbo:Artist .
+
+dbr:Giorgos_Zampetas a dbo:Artist ;
+    rdfs:label "Giorgos Zampetas"@en ;
+    dbo:birthPlace dbr:Athens ;
+    dbo:deathPlace dbr:Athens ;
+    dbo:instrument dbr:Bouzouki ;
+    dbp:instrument dbr:Bouzouki .
+
+dbr:Greece rdfs:label "Greece"@en ;
+    dbo:capital dbr:Athens ;
+    dbp:capital dbr:Athens .
+
+dbo:Artist rdfs:label "artist"@en .
+
+dbr:Bouzouki rdfs:label "Bouzouki"@en .
+
+dbr:Athens rdfs:label "Athens"@en ;
+    dbo:country dbr:Greece .
+

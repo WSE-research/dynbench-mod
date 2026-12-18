@@ -1,0 +1,29 @@
+# DBpedia slice of base query birthplace__cuba (experiments/complexity-5), fetched 2026-11-16: 10 IRIs named in 7 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbp: <http://dbpedia.org/property/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:birthDate rdfs:label "birth date"@en .
+
+dbo:birthPlace rdfs:label "birth place"@en .
+
+dbo:deathDate rdfs:label "death date"@en .
+
+dbo:knownFor rdfs:label "known for"@en .
+
+dbo:occupation rdfs:label "occupation"@en .
+
+dbr:Enrique_San_Pedro a dbo:Person ;
+    rdfs:label "Enrique San Pedro"@en ;
+    dbo:birthPlace dbr:Cuba ;
+    dbp:birthPlace dbr:Cuba .
+
+dbr:Old_Havana rdfs:label "Old Havana"@en ;
+    dbo:country dbr:Cuba .
+
+dbo:Person rdfs:label "person"@en .
+
+dbr:Cuba rdfs:label "Cuba"@en .
+

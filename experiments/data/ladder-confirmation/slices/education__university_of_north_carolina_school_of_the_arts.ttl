@@ -1,0 +1,22 @@
+# DBpedia slice of base query education__university_of_north_carolina_school_of_the_arts (experiments/complexity-5), fetched 2026-11-15: 8 IRIs named in 7 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:birthDate rdfs:label "birth date"@en .
+
+dbo:birthPlace rdfs:label "birth place"@en .
+
+dbo:birthYear rdfs:label "birth year"@en ;
+    rdfs:domain dbo:Person .
+
+dbo:education rdfs:label "education"@en ;
+    rdfs:domain dbo:Person .
+
+dbr:New_York_City rdfs:label "New York City"@en .
+
+dbr:University_of_North_Carolina_School_of_the_Arts rdfs:label "University of North Carolina School of the Arts"@en .
+
+dbo:Person rdfs:label "person"@en .
+

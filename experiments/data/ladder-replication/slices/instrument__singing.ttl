@@ -1,0 +1,27 @@
+# DBpedia slice of base query instrument__singing (experiments/complexity-5), fetched 2026-11-13: 11 IRIs named in 9 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:activeYearsStartYear rdfs:label "active years start year"@en .
+
+dbo:birthDate rdfs:label "birth date"@en .
+
+dbo:birthPlace rdfs:label "birth place"@en .
+
+dbo:deathDate rdfs:label "death date"@en .
+
+dbo:genre rdfs:label "genre"@en .
+
+dbo:instrument rdfs:label "instrument"@en .
+
+dbr:California rdfs:label "California"@en .
+
+dbr:Kate_McGarrigle__Kate_McGarrigle__1 a dbo:Person ;
+    dbo:instrument dbr:Singing .
+
+dbo:Person rdfs:label "person"@en .
+
+dbr:Singing rdfs:label "Singing"@en .
+

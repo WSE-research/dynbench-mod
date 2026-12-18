@@ -1,0 +1,26 @@
+# DBpedia slice of base query birthplace__ternate (experiments/complexity-5), fetched 2026-11-16: 10 IRIs named in 8 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:birthDate rdfs:label "birth date"@en .
+
+dbo:birthPlace rdfs:label "birth place"@en .
+
+dbo:deathDate rdfs:label "death date"@en .
+
+dbo:deathPlace rdfs:label "death place"@en .
+
+dbo:team rdfs:label "team"@en .
+
+dbr:Burhan_Abdurahman a dbo:Person ;
+    rdfs:label "Burhan Abdurahman"@en ;
+    dbo:birthPlace dbr:Ternate .
+
+dbr:Los_Angeles rdfs:label "Los Angeles"@en .
+
+dbo:Person rdfs:label "person"@en .
+
+dbr:Ternate rdfs:label "Ternate"@en .
+

@@ -1,0 +1,29 @@
+# DBpedia slice of base query recordlabel__cimp (experiments/complexity-5), fetched 2026-11-15: 10 IRIs named in 8 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbp: <http://dbpedia.org/property/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:birthDate rdfs:label "birth date"@en .
+
+dbo:birthPlace rdfs:label "birth place"@en .
+
+dbo:deathDate rdfs:label "death date"@en .
+
+dbo:genre rdfs:label "genre"@en .
+
+dbo:recordLabel rdfs:label "record label"@en .
+
+dbr:Byard_Lancaster a dbo:Person ;
+    rdfs:label "Byard Lancaster"@en ;
+    dbo:birthPlace dbr:Philadelphia ;
+    dbo:recordLabel dbr:CIMP ;
+    dbp:label dbr:CIMP .
+
+dbo:Person rdfs:label "person"@en .
+
+dbr:Philadelphia rdfs:label "Philadelphia"@en .
+
+dbr:CIMP rdfs:label "CIMP"@en .
+

@@ -1,0 +1,37 @@
+# DBpedia slice of base query deathplace__uruguay (experiments/complexity-5), fetched 2026-11-13: 11 IRIs named in 9 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbp: <http://dbpedia.org/property/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:birthDate rdfs:label "birth date"@en .
+
+dbo:birthPlace rdfs:label "birth place"@en .
+
+dbo:deathDate rdfs:label "death date"@en .
+
+dbo:deathPlace rdfs:label "death place"@en .
+
+dbo:occupation rdfs:label "occupation"@en .
+
+dbo:team rdfs:label "team"@en .
+
+<http://dbpedia.org/resource/Juan_López_(football_manager,_born_1908)> a dbo:Person ;
+    rdfs:label "Juan López (football manager, born 1908)"@en ;
+    dbo:birthPlace dbr:Montevideo,
+        dbr:Uruguay ;
+    dbo:deathPlace dbr:Montevideo,
+        dbr:Uruguay ;
+    dbp:birthPlace dbr:Montevideo,
+        dbr:Uruguay .
+
+dbo:Person rdfs:label "person"@en .
+
+dbr:Uruguay rdfs:label "Uruguay"@en ;
+    dbo:capital dbr:Montevideo ;
+    dbp:capital dbr:Montevideo .
+
+dbr:Montevideo rdfs:label "Montevideo"@en ;
+    dbo:country dbr:Uruguay .
+

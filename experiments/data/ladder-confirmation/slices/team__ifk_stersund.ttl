@@ -1,0 +1,28 @@
+# DBpedia slice of base query team__ifk_stersund (experiments/complexity-5), fetched 2026-11-16: 9 IRIs named in 8 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbp: <http://dbpedia.org/property/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:birthDate rdfs:label "birth date"@en .
+
+dbo:birthPlace rdfs:label "birth place"@en .
+
+dbo:deathDate rdfs:label "death date"@en .
+
+dbo:team rdfs:label "team"@en .
+
+<http://dbpedia.org/resource/Simon_Gibson_(footballer,_born_1964)> a dbo:Person ;
+    rdfs:label "Simon Gibson (footballer, born 1964)"@en ;
+    dbo:team dbr:IFK_Östersund ;
+    dbp:clubs dbr:IFK_Östersund .
+
+dbo:Person rdfs:label "person"@en .
+
+dbr:IFK_Östersund rdfs:label "IFK Östersund"@en ;
+    dbo:ground dbr:Östersund ;
+    dbp:ground dbr:Östersund .
+
+dbr:Östersund rdfs:label "Östersund"@en .
+

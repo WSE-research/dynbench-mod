@@ -1,0 +1,30 @@
+# DBpedia slice of base query recordlabel__vp_records (experiments/complexity-5), fetched 2026-11-16: 11 IRIs named in 8 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:activeYearsStartYear rdfs:label "active years start year"@en .
+
+dbo:birthDate rdfs:label "birth date"@en .
+
+dbo:birthPlace rdfs:label "birth place"@en .
+
+dbo:deathDate rdfs:label "death date"@en .
+
+dbo:genre rdfs:label "genre"@en .
+
+dbo:recordLabel rdfs:label "record label"@en .
+
+dbr:Barbara_Jones_\(singer\) a dbo:Artist ;
+    rdfs:label "Barbara Jones (singer)"@en ;
+    dbo:birthPlace <http://dbpedia.org/resource/Kingston,_Jamaica> ;
+    dbo:deathPlace <http://dbpedia.org/resource/Kingston,_Jamaica> ;
+    dbo:recordLabel dbr:VP_Records .
+
+dbo:Artist rdfs:label "artist"@en .
+
+dbr:VP_Records rdfs:label "VP Records"@en .
+
+<http://dbpedia.org/resource/Kingston,_Jamaica> rdfs:label "Kingston, Jamaica"@en .
+

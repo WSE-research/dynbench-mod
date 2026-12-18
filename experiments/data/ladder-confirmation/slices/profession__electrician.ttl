@@ -1,0 +1,29 @@
+# DBpedia slice of base query profession__electrician (experiments/complexity-5), fetched 2026-11-16: 10 IRIs named in 8 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbp: <http://dbpedia.org/property/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:birthDate rdfs:label "birth date"@en .
+
+dbo:birthPlace rdfs:label "birth place"@en .
+
+dbo:deathDate rdfs:label "death date"@en .
+
+dbo:party rdfs:label "party"@en .
+
+dbo:profession rdfs:label "profession"@en ;
+    rdfs:domain dbo:Person .
+
+<http://dbpedia.org/resource/Alexeyevka,_Belgorod_Oblast> rdfs:label "Alexeyevka, Belgorod Oblast"@en .
+
+dbr:Jean_Robert_Beaulé a dbo:Person ;
+    rdfs:label "Jean Robert Beaulé"@en ;
+    dbo:profession dbr:Electrician ;
+    dbp:profession dbr:Electrician .
+
+dbo:Person rdfs:label "person"@en .
+
+dbr:Electrician rdfs:label "Electrician"@en .
+

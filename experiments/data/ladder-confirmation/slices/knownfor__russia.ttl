@@ -1,0 +1,32 @@
+# DBpedia slice of base query knownfor__russia (experiments/complexity-5), fetched 2026-11-16: 11 IRIs named in 8 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbp: <http://dbpedia.org/property/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:birthDate rdfs:label "birth date"@en .
+
+dbo:birthPlace rdfs:label "birth place"@en .
+
+dbo:deathDate rdfs:label "death date"@en .
+
+dbo:deathPlace rdfs:label "death place"@en .
+
+dbo:knownFor rdfs:label "known for"@en .
+
+dbo:occupation rdfs:label "occupation"@en .
+
+dbr:Jonas_Lied a dbo:Person ;
+    rdfs:label "Jonas Lied"@en ;
+    dbo:citizenship dbr:Russia ;
+    dbo:knownFor dbr:Russia .
+
+dbo:Person rdfs:label "person"@en .
+
+dbr:Russian_Empire rdfs:label "Russian Empire"@en ;
+    rdfs:seeAlso dbr:Russia .
+
+dbr:Russia rdfs:label "Russia"@en ;
+    dbp:establishedEvent dbr:Russian_Empire .
+

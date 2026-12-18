@@ -1,0 +1,38 @@
+# DBpedia slice of base query birthplace__goa (experiments/complexity-5), fetched 2026-11-16: 12 IRIs named in 10 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbp: <http://dbpedia.org/property/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:birthDate rdfs:label "birth date"@en .
+
+dbo:birthPlace rdfs:label "birth place"@en .
+
+dbo:deathDate rdfs:label "death date"@en .
+
+dbo:nationality rdfs:label "nationality"@en ;
+    rdfs:domain dbo:Person .
+
+dbo:residence rdfs:label "residence"@en ;
+    rdfs:domain dbo:Person .
+
+dbo:team rdfs:label "team"@en .
+
+dbr:Ambelim rdfs:label "Ambelim"@en ;
+    dbo:country dbr:India ;
+    dbo:subdivision dbr:Goa ;
+    dbp:subdivisionName dbr:Goa,
+        dbr:India .
+
+dbr:Mogubai_Kurdikar a dbo:Person ;
+    rdfs:label "Mogubai Kurdikar"@en ;
+    dbo:birthPlace dbr:Goa ;
+    dbp:birthPlace dbr:Goa .
+
+dbr:India rdfs:label "India"@en .
+
+dbo:Person rdfs:label "person"@en .
+
+dbr:Goa rdfs:label "Goa"@en .
+

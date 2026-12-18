@@ -1,0 +1,34 @@
+# DBpedia slice of base query genre__erotica (experiments/complexity-5), fetched 2026-11-13: 12 IRIs named in 11 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbp: <http://dbpedia.org/property/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:activeYearsStartYear rdfs:label "active years start year"@en .
+
+dbo:birthDate rdfs:label "birth date"@en .
+
+dbo:birthPlace rdfs:label "birth place"@en .
+
+dbo:deathDate rdfs:label "death date"@en .
+
+dbo:genre rdfs:label "genre"@en .
+
+dbo:nationality rdfs:label "nationality"@en ;
+    rdfs:domain dbo:Person .
+
+dbr:Bolton rdfs:label "Bolton"@en ;
+    dbo:country dbr:United_Kingdom .
+
+dbr:Lars_Eighner a dbo:Person ;
+    rdfs:label "Lars Eighner"@en ;
+    dbo:genre dbr:Erotica ;
+    dbp:genre dbr:Erotica .
+
+dbr:United_Kingdom rdfs:label "United Kingdom"@en .
+
+dbo:Person rdfs:label "person"@en .
+
+dbr:Erotica rdfs:label "Erotica"@en .
+

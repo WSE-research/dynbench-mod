@@ -1,0 +1,14 @@
+# DBpedia slice of base query team__sydney_fc_youth (experiments/complexity-5), fetched 2026-11-16: 5 IRIs named in 5 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:Person rdfs:label "person"@en .
+
+dbo:birthDate rdfs:label "birth date"@en .
+
+dbo:team rdfs:label "team"@en .
+
+dbr:Sydney_FC_Youth rdfs:label "Sydney FC Youth"@en .
+

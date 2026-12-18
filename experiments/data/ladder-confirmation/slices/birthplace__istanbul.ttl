@@ -1,0 +1,34 @@
+# DBpedia slice of base query birthplace__istanbul (experiments/complexity-5), fetched 2026-11-16: 10 IRIs named in 8 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbp: <http://dbpedia.org/property/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:birthDate rdfs:label "birth date"@en .
+
+dbo:birthPlace rdfs:label "birth place"@en .
+
+dbo:deathDate rdfs:label "death date"@en .
+
+dbo:nationality rdfs:label "nationality"@en ;
+    rdfs:domain dbo:Person .
+
+dbo:team rdfs:label "team"@en .
+
+dbr:Vahram_Papazyan_\(athlete\) a dbo:Person ;
+    rdfs:label "Vahram Papazyan (athlete)"@en ;
+    dbo:birthPlace dbr:Istanbul,
+        dbr:Ottoman_Empire ;
+    dbo:nationality dbr:Ottoman_Empire ;
+    dbo:stateOfOrigin dbr:Ottoman_Empire ;
+    dbp:birthPlace dbr:Istanbul,
+        dbr:Ottoman_Empire ;
+    dbp:nationality dbr:Ottoman_Empire .
+
+dbo:Person rdfs:label "person"@en .
+
+dbr:Istanbul rdfs:label "Istanbul"@en .
+
+dbr:Ottoman_Empire rdfs:label "Ottoman Empire"@en .
+

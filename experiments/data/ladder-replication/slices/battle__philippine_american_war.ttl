@@ -1,0 +1,13 @@
+# DBpedia slice of base query battle__philippine_american_war (experiments/complexity-5), fetched 2026-11-13: 5 IRIs named in 4 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:Person rdfs:label "person"@en .
+
+dbo:award rdfs:label "award"@en .
+
+dbo:battle rdfs:label "battle"@en .
+
+<http://dbpedia.org/resource/Philippine–American_War> rdfs:label "Philippine–American War"@en .
+

@@ -1,0 +1,41 @@
+# DBpedia slice of base query movement__danish_golden_age (experiments/complexity-5), fetched 2026-11-16: 12 IRIs named in 10 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbp: <http://dbpedia.org/property/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:birthDate rdfs:label "birth date"@en .
+
+dbo:birthPlace rdfs:label "birth place"@en .
+
+dbo:deathDate rdfs:label "death date"@en .
+
+dbo:deathPlace rdfs:label "death place"@en .
+
+dbo:movement rdfs:label "movement"@en .
+
+dbo:nationality rdfs:label "nationality"@en ;
+    rdfs:domain dbo:Person .
+
+dbr:Christian_Albrecht_Jensen a dbo:Person ;
+    rdfs:label "Christian Albrecht Jensen"@en ;
+    dbo:deathPlace dbr:Copenhagen,
+        dbr:Denmark ;
+    dbo:movement dbr:Danish_Golden_Age ;
+    dbp:deathPlace dbr:Copenhagen,
+        dbr:Denmark ;
+    dbp:movement dbr:Danish_Golden_Age .
+
+dbo:Person rdfs:label "person"@en .
+
+dbr:Danish_Golden_Age rdfs:label "Danish Golden Age"@en .
+
+dbr:Copenhagen rdfs:label "Copenhagen"@en ;
+    dbo:subdivision dbr:Denmark ;
+    dbp:subdivisionType dbr:Denmark ;
+    rdfs:seeAlso dbr:Denmark .
+
+dbr:Denmark rdfs:label "Denmark"@en ;
+    dbp:capital dbr:Copenhagen .
+

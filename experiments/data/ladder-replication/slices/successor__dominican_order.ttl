@@ -1,0 +1,27 @@
+# DBpedia slice of base query successor__dominican_order (experiments/complexity-5), fetched 2026-11-13: 11 IRIs named in 7 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:birthDate rdfs:label "birth date"@en .
+
+dbo:birthPlace rdfs:label "birth place"@en .
+
+dbo:deathDate rdfs:label "death date"@en .
+
+dbo:deathPlace rdfs:label "death place"@en .
+
+dbo:nationality rdfs:label "nationality"@en ;
+    rdfs:domain dbo:Person .
+
+dbo:successor rdfs:label "successor"@en .
+
+dbr:Abancay rdfs:label "Abancay"@en .
+
+dbr:Captaincy_General_of_the_Philippines rdfs:label "Captaincy General of the Philippines"@en .
+
+dbr:Dominican_Order rdfs:label "Dominican Order"@en .
+
+dbo:Person rdfs:label "person"@en .
+

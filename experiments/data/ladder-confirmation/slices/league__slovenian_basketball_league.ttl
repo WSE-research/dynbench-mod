@@ -1,0 +1,20 @@
+# DBpedia slice of base query league__slovenian_basketball_league (experiments/complexity-5), fetched 2026-11-16: 8 IRIs named in 7 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:BasketballPlayer rdfs:label "basketball player"@en .
+
+dbo:award rdfs:label "award"@en .
+
+dbo:birthDate rdfs:label "birth date"@en .
+
+dbo:birthPlace rdfs:label "birth place"@en .
+
+dbo:league rdfs:label "league"@en .
+
+dbr:Slovenian_Basketball_League rdfs:label "Slovenian Basketball League"@en .
+
+dbr:Socialist_Federal_Republic_of_Yugoslavia rdfs:label "Socialist Federal Republic of Yugoslavia"@en .
+

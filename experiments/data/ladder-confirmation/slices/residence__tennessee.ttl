@@ -1,0 +1,24 @@
+# DBpedia slice of base query residence__tennessee (experiments/complexity-5), fetched 2026-11-15: 8 IRIs named in 6 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:birthDate rdfs:label "birth date"@en .
+
+dbo:deathDate rdfs:label "death date"@en .
+
+dbo:education rdfs:label "education"@en ;
+    rdfs:domain dbo:Person .
+
+dbo:residence rdfs:label "residence"@en ;
+    rdfs:domain dbo:Person .
+
+dbr:Glenn_D._Broyles a dbo:Person ;
+    rdfs:label "Glenn D. Broyles"@en ;
+    dbo:residence dbr:Tennessee .
+
+dbr:Tennessee rdfs:label "Tennessee"@en .
+
+dbo:Person rdfs:label "person"@en .
+

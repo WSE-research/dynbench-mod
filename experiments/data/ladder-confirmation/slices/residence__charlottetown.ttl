@@ -1,0 +1,32 @@
+# DBpedia slice of base query residence__charlottetown (experiments/complexity-5), fetched 2026-11-16: 10 IRIs named in 8 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbp: <http://dbpedia.org/property/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:birthDate rdfs:label "birth date"@en .
+
+dbo:deathDate rdfs:label "death date"@en .
+
+dbo:deathPlace rdfs:label "death place"@en .
+
+dbo:party rdfs:label "party"@en .
+
+dbo:residence rdfs:label "residence"@en ;
+    rdfs:domain dbo:Person .
+
+dbr:George_Des_Brisay_de_Blois a dbo:Person ;
+    rdfs:label "George Des Brisay de Blois"@en ;
+    dbo:birthPlace dbr:Charlottetown ;
+    dbo:deathPlace dbr:Charlottetown ;
+    dbo:residence dbr:Charlottetown ;
+    dbp:birthPlace dbr:Charlottetown .
+
+dbr:Canada rdfs:label "Canada"@en .
+
+dbo:Person rdfs:label "person"@en .
+
+dbr:Charlottetown rdfs:label "Charlottetown"@en ;
+    dbo:country dbr:Canada .
+

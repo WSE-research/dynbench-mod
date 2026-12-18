@@ -1,0 +1,28 @@
+# DBpedia slice of base query deathplace__minneapolis (experiments/complexity-5), fetched 2026-11-16: 10 IRIs named in 8 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:birthDate rdfs:label "birth date"@en .
+
+dbo:deathDate rdfs:label "death date"@en .
+
+dbo:deathPlace rdfs:label "death place"@en .
+
+dbo:nationality rdfs:label "nationality"@en ;
+    rdfs:domain dbo:Person .
+
+dbo:occupation rdfs:label "occupation"@en .
+
+dbr:James_Michael_Reardon a dbo:Person ;
+    rdfs:label "James Michael Reardon"@en ;
+    dbo:deathPlace dbr:Minneapolis .
+
+dbr:Minneapolis rdfs:label "Minneapolis"@en ;
+    dbo:country dbr:United_States .
+
+dbr:United_States rdfs:label "United States"@en .
+
+dbo:Person rdfs:label "person"@en .
+

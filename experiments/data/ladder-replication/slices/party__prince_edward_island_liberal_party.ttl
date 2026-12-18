@@ -1,0 +1,29 @@
+# DBpedia slice of base query party__prince_edward_island_liberal_party (experiments/complexity-5), fetched 2026-11-13: 10 IRIs named in 9 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbp: <http://dbpedia.org/property/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:birthDate rdfs:label "birth date"@en .
+
+dbo:birthPlace rdfs:label "birth place"@en .
+
+dbo:deathDate rdfs:label "death date"@en .
+
+dbo:deathPlace rdfs:label "death place"@en .
+
+dbo:party rdfs:label "party"@en .
+
+dbr:Thane_Campbell a dbo:Person ;
+    rdfs:label "Thane Campbell"@en ;
+    dbo:party dbr:Prince_Edward_Island_Liberal_Party ;
+    dbp:party dbr:Prince_Edward_Island_Liberal_Party .
+
+dbo:Person rdfs:label "person"@en .
+
+dbr:Charlottetown rdfs:label "Charlottetown"@en .
+
+dbr:Prince_Edward_Island_Liberal_Party rdfs:label "Prince Edward Island Liberal Party"@en ;
+    dbo:headquarter dbr:Charlottetown .
+

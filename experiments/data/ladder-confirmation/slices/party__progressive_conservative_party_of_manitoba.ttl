@@ -1,0 +1,33 @@
+# DBpedia slice of base query party__progressive_conservative_party_of_manitoba (experiments/complexity-5), fetched 2026-11-16: 11 IRIs named in 8 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbp: <http://dbpedia.org/property/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:birthDate rdfs:label "birth date"@en .
+
+dbo:birthPlace rdfs:label "birth place"@en .
+
+dbo:deathDate rdfs:label "death date"@en .
+
+dbo:deathPlace rdfs:label "death place"@en .
+
+dbo:party rdfs:label "party"@en .
+
+dbr:Canada rdfs:label "Canada"@en .
+
+dbr:Errick_Willis a dbo:Person ;
+    rdfs:label "Errick Willis"@en ;
+    dbo:deathPlace dbr:Winnipeg ;
+    dbo:party dbr:Progressive_Conservative_Party_of_Manitoba ;
+    dbp:party dbr:Progressive_Conservative_Party_of_Manitoba .
+
+dbo:Person rdfs:label "person"@en .
+
+dbr:Progressive_Conservative_Party_of_Manitoba rdfs:label "Progressive Conservative Party of Manitoba"@en ;
+    dbo:headquarter dbr:Winnipeg ;
+    dbp:headquarters dbr:Winnipeg .
+
+dbr:Winnipeg rdfs:label "Winnipeg"@en .
+

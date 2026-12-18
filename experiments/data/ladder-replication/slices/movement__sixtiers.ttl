@@ -1,0 +1,38 @@
+# DBpedia slice of base query movement__sixtiers (experiments/complexity-5), fetched 2026-11-13: 12 IRIs named in 11 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbp: <http://dbpedia.org/property/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:award rdfs:label "award"@en .
+
+dbo:birthDate rdfs:label "birth date"@en .
+
+dbo:birthPlace rdfs:label "birth place"@en .
+
+dbo:deathDate rdfs:label "death date"@en .
+
+dbo:movement rdfs:label "movement"@en .
+
+dbo:nationality rdfs:label "nationality"@en ;
+    rdfs:domain dbo:Person .
+
+dbr:Andrei_Voznesensky a dbo:Person ;
+    rdfs:label "Andrei Voznesensky"@en ;
+    dbo:birthPlace dbr:Russian_Soviet_Federative_Socialist_Republic ;
+    dbo:deathPlace dbr:Russia ;
+    dbo:movement dbr:Sixtiers ;
+    dbo:nationality dbr:Russia ;
+    dbp:birthPlace dbr:Russian_Soviet_Federative_Socialist_Republic ;
+    dbp:deathPlace dbr:Russia ;
+    dbp:movement dbr:Sixtiers .
+
+dbo:Person rdfs:label "person"@en .
+
+dbr:Russian_Soviet_Federative_Socialist_Republic rdfs:label "Russian Soviet Federative Socialist Republic"@en .
+
+dbr:Sixtiers rdfs:label "Sixtiers"@en .
+
+dbr:Russia rdfs:label "Russia"@en .
+

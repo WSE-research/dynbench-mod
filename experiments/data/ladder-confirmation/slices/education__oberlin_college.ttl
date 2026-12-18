@@ -1,0 +1,30 @@
+# DBpedia slice of base query education__oberlin_college (experiments/complexity-5), fetched 2026-11-16: 11 IRIs named in 10 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:birthDate rdfs:label "birth date"@en .
+
+dbo:birthPlace rdfs:label "birth place"@en .
+
+dbo:deathDate rdfs:label "death date"@en .
+
+dbo:education rdfs:label "education"@en ;
+    rdfs:domain dbo:Person .
+
+dbo:nationality rdfs:label "nationality"@en ;
+    rdfs:domain dbo:Person .
+
+dbr:Howard_Hyde_Russell a dbo:Person ;
+    rdfs:label "Howard Hyde Russell"@en ;
+    dbo:education dbr:Oberlin_College .
+
+<http://dbpedia.org/resource/Republic_of_China_(1912–1949)> rdfs:label "Republic of China (1912–1949)"@en .
+
+dbr:United_States rdfs:label "United States"@en .
+
+dbr:Oberlin_College rdfs:label "Oberlin College"@en .
+
+dbo:Person rdfs:label "person"@en .
+

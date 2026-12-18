@@ -1,0 +1,33 @@
+# DBpedia slice of base query nationality__lebanese_people (experiments/complexity-5), fetched 2026-11-16: 10 IRIs named in 8 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbp: <http://dbpedia.org/property/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:birthDate rdfs:label "birth date"@en .
+
+dbo:birthPlace rdfs:label "birth place"@en .
+
+dbo:deathDate rdfs:label "death date"@en .
+
+dbo:nationality rdfs:label "nationality"@en ;
+    rdfs:domain dbo:Person .
+
+dbo:occupation rdfs:label "occupation"@en .
+
+dbr:Nour_Al_Hoda a dbo:Person ;
+    rdfs:label "Nour Al Hoda"@en ;
+    dbo:deathPlace dbr:Lebanon ;
+    dbo:nationality dbr:Lebanese_people ;
+    dbo:stateOfOrigin dbr:Lebanese_people ;
+    dbp:deathPlace dbr:Lebanon .
+
+dbo:Person rdfs:label "person"@en .
+
+dbr:Lebanon rdfs:label "Lebanon"@en ;
+    dbp:demonym dbr:Lebanese_people ;
+    rdfs:seeAlso dbr:Lebanese_people .
+
+dbr:Lebanese_people rdfs:label "Lebanese people"@en .
+

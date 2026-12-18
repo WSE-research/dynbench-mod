@@ -1,0 +1,8219 @@
+{
+"types": {
+"'Allo_'Allo!": [
+"TelevisionShow",
+"Work"
+],
+"1300_Oslo": [
+"Agent",
+"Band",
+"Group",
+"Organisation"
+],
+"1936–1939_Arab_revolt_in_Palestine": [
+"Event",
+"MilitaryConflict",
+"SocietalEvent"
+],
+"1971_killing_of_Bengali_intellectuals": [],
+"30_Rock": [
+"TelevisionShow",
+"Work"
+],
+"7th_Heaven_(TV_series)": [
+"TelevisionShow",
+"Work"
+],
+"8½": [
+"Film",
+"Work"
+],
+"ABA_League": [
+"Agent",
+"Organisation",
+"SportsLeague"
+],
+"AC_Monza_Youth_Sector": [
+"Agent",
+"Organisation",
+"SoccerClub",
+"SportsClub"
+],
+"A_Favorita": [
+"TelevisionShow",
+"Work"
+],
+"A_Life_Less_Ordinary": [
+"Film",
+"Work"
+],
+"Aachen": [
+"City"
+],
+"Abdul_Hamid_II": [
+"Animal",
+"Eukaryote",
+"Person",
+"Royalty",
+"Species"
+],
+"Abeokuta": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Aberdeen": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Aberdeen,_South_Dakota": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Aberfeldy,_Perth_and_Kinross": [
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement",
+"Town"
+],
+"Aberystwyth_University": [
+"Agent",
+"EducationalInstitution",
+"Organisation",
+"University"
+],
+"Abidjan": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Abstract_art": [],
+"Abu_Dhabi": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Abuja": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Acacia_Ridge,_Queensland": [
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Academic_administration": [],
+"Academic_staff": [],
+"Academician": [],
+"Academy": [],
+"Accountant": [
+"PersonFunction",
+"Profession"
+],
+"Accra": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Achievement_Medal": [
+"Award"
+],
+"Activism": [],
+"Activist": [],
+"Actor": [
+"PersonFunction",
+"Profession"
+],
+"Actress": [
+"PersonFunction",
+"Profession"
+],
+"Addis_Ababa": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Addison,_Alabama": [
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement",
+"Town"
+],
+"Adelaide": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Adjunct_professor": [
+"PersonFunction",
+"Profession"
+],
+"Administrator_of_the_government": [],
+"Advocate": [],
+"Aerospace_manufacturer": [],
+"Aesthetics": [],
+"Afghanistan": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"African_National_Congress": [
+"Agent",
+"Organisation",
+"PoliticalParty"
+],
+"Agboville": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement",
+"Town"
+],
+"Agent_of_the_Catholic_Committee": [],
+"Agricultural_engineering": [],
+"Agriculture": [],
+"Agriculturist": [
+"PersonFunction",
+"Profession"
+],
+"Ahmadu_Bello_University": [
+"Agent",
+"EducationalInstitution",
+"Organisation",
+"University"
+],
+"Ahmedabad": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Ahome": [
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement",
+"Town"
+],
+"Aim_in_Life": [
+"TelevisionShow",
+"Work"
+],
+"Air_Force_Cross_(United_Kingdom)": [
+"Award"
+],
+"Air_Medal": [
+"Award"
+],
+"Aircraft_pilot": [
+"PersonFunction",
+"Profession"
+],
+"Airdrie,_North_Lanarkshire": [
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement",
+"Town"
+],
+"Aizawl": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Akron,_Ohio": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Alabama": [
+"AdministrativeRegion",
+"Location",
+"Place",
+"PopulatedPlace",
+"Region"
+],
+"Alappuzha": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement",
+"Town"
+],
+"Alaska": [
+"AdministrativeRegion",
+"Location",
+"Place",
+"PopulatedPlace",
+"Region"
+],
+"Albania": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"Albanian_Civil_War_(1943–1944)": [
+"Event",
+"MilitaryConflict",
+"SocietalEvent"
+],
+"Albany,_New_York": [
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Albert_Lea,_Minnesota": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Alberta": [],
+"Alberta_New_Democratic_Party": [
+"Agent",
+"Organisation",
+"PoliticalParty"
+],
+"Albuquerque,_New_Mexico": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Aldershot": [
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Alexandria,_Virginia": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Alexis_of_Russia": [
+"Animal",
+"Eukaryote",
+"Person",
+"Royalty",
+"Species"
+],
+"Aley": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Algeria": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"Algerian_War": [
+"Event",
+"MilitaryConflict",
+"SocietalEvent"
+],
+"Algiers": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Alianza_Universidad": [
+"Agent",
+"Organisation",
+"SoccerClub",
+"SportsClub"
+],
+"Aligarh_Muslim_University": [
+"Agent",
+"EducationalInstitution",
+"Organisation",
+"University"
+],
+"All-NBA_Team": [],
+"All_American_(TV_series)": [
+"TelevisionShow",
+"Work"
+],
+"All_Progressives_Congress": [
+"Agent",
+"Organisation",
+"PoliticalParty"
+],
+"Alliance_90/The_Greens": [
+"Agent",
+"Organisation",
+"PoliticalParty"
+],
+"Alma_Gêmea": [
+"TelevisionShow",
+"Work"
+],
+"Alpine_skier": [
+"PersonFunction",
+"Profession"
+],
+"Altötting": [
+"Town"
+],
+"Alwarpet": [
+"CityDistrict",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Amelia_Island_affair": [],
+"American_Philatelic_Society_Hall_of_Fame": [
+"Award"
+],
+"American_Psychological_Association": [],
+"Americans": [
+"EthnicGroup",
+"Population"
+],
+"Amherst_College": [],
+"Amsterdam": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Andhra_Pradesh": [
+"Settlement"
+],
+"Angel_investor": [],
+"Angeles_City": [
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Anglicanism": [],
+"Angus,_Scotland": [
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Animator": [
+"PersonFunction",
+"Profession"
+],
+"Announcer": [
+"PersonFunction",
+"Profession"
+],
+"Annulment": [],
+"Antarctic": [
+"Location",
+"Place",
+"ProtectedArea"
+],
+"Anthropologist": [
+"PersonFunction",
+"Profession"
+],
+"Antigua_and_Barbuda": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"Antiquarian": [
+"PersonFunction",
+"Profession"
+],
+"Antique": [],
+"Antwerp": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Anugerah": [
+"TelevisionShow",
+"Work"
+],
+"Archaeologist": [
+"PersonFunction",
+"Profession"
+],
+"Architect": [
+"PersonFunction",
+"Profession"
+],
+"Archivist": [
+"PersonFunction",
+"Profession"
+],
+"Archway,_London": [
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Are_You_Being_Served?": [],
+"Argentina": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"Aristocracy_(class)": [],
+"Aristotle": [
+"Animal",
+"Eukaryote",
+"Person",
+"Philosopher",
+"Species"
+],
+"Arkansas": [
+"AdministrativeRegion",
+"Location",
+"Place",
+"PopulatedPlace",
+"Region"
+],
+"Arlington,_Texas": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Armada_Music": [
+"Agent",
+"Company",
+"Organisation",
+"RecordLabel"
+],
+"Armenia": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"Armenians": [
+"EthnicGroup",
+"Population"
+],
+"Army_Commendation_Medal": [],
+"Arrow_(TV_series)": [
+"TelevisionShow",
+"Work"
+],
+"Art_critic": [
+"PersonFunction",
+"Profession"
+],
+"Art_dealer": [
+"PersonFunction",
+"Profession"
+],
+"Art_director": [
+"PersonFunction",
+"Profession"
+],
+"Art_historian": [
+"PersonFunction",
+"Profession"
+],
+"Artificial_intelligence": [],
+"Artist": [],
+"Artistic_director": [
+"PersonFunction",
+"Profession"
+],
+"Arts_and_Crafts_movement": [],
+"Asheville,_North_Carolina": [
+"City"
+],
+"Ashland_Home": [
+"HistoricPlace",
+"Location",
+"Place"
+],
+"Asi_(TV_series)": [
+"TelevisionShow",
+"Work"
+],
+"Assam_separatist_movements": [
+"Event",
+"MilitaryConflict",
+"SocietalEvent"
+],
+"Assassination": [],
+"Assistant_professor": [],
+"Associated_Press": [
+"Agent",
+"Company",
+"Non-ProfitOrganisation",
+"Organisation"
+],
+"Assyriologist": [
+"PersonFunction",
+"Profession"
+],
+"Astronaut": [],
+"Astronomer": [
+"PersonFunction",
+"Profession"
+],
+"Asyut": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Ateneo_de_Manila_University": [
+"Agent",
+"EducationalInstitution",
+"Organisation",
+"University"
+],
+"Athens": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Atherton,_Queensland": [
+"AdministrativeRegion",
+"Location",
+"Place",
+"PopulatedPlace",
+"Region",
+"Settlement",
+"Town"
+],
+"Athlete": [
+"PersonFunction",
+"Profession"
+],
+"Atlanta": [
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Atlantic_Coast_Conference": [
+"Agent",
+"Organisation",
+"SportsLeague"
+],
+"Atsuhime_(TV_series)": [
+"TelevisionShow",
+"Work"
+],
+"Attorney_at_law": [],
+"Attorney_general": [],
+"Attorneys_in_the_United_States": [],
+"Auckland": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Audio_engineer": [
+"PersonFunction",
+"Profession"
+],
+"Aurangabad_district,_Bihar": [
+"AdministrativeRegion",
+"Location",
+"Place",
+"PopulatedPlace",
+"Region"
+],
+"Austin,_Texas": [
+"Settlement"
+],
+"Australia": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"Australian_Labor_Party": [
+"Agent",
+"Organisation",
+"PoliticalParty"
+],
+"Australian_National_University": [
+"Agent",
+"EducationalInstitution",
+"Organisation",
+"University"
+],
+"Australians": [
+"EthnicGroup",
+"Population"
+],
+"Austria": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"Austria-Hungary": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"Austrian_Empire": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"Author": [],
+"Autism": [
+"Disease"
+],
+"Auto_mechanic": [
+"PersonFunction",
+"Profession"
+],
+"Avenida_Brasil_(TV_series)": [
+"TelevisionShow",
+"Work"
+],
+"Avrupa_Yakası": [
+"TelevisionShow",
+"Work"
+],
+"Awaam_Pakistan": [
+"Agent",
+"Organisation",
+"PoliticalParty"
+],
+"Awami_League": [
+"Agent",
+"Organisation",
+"PoliticalParty"
+],
+"Axbridge": [
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement",
+"Village"
+],
+"Ayurveda": [],
+"Azamgarh_district": [
+"AdministrativeRegion",
+"Location",
+"Place",
+"PopulatedPlace",
+"Region"
+],
+"Azerbaijan": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"Azerbaijan_Soviet_Socialist_Republic": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"B.League": [],
+"BC_United": [
+"Agent",
+"Organisation",
+"PoliticalParty"
+],
+"Ba'athist_Syria": [
+"Country",
+"HistoricalPeriod",
+"Location",
+"Place",
+"PopulatedPlace",
+"TimePeriod"
+],
+"Baccara_(film)": [
+"Film",
+"Work"
+],
+"Bad_Girls_(TV_series)": [
+"TelevisionShow",
+"Work"
+],
+"Baghdad": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Bagor,_Rajasthan": [
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement",
+"Town"
+],
+"Bahan_Township": [
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement",
+"Town"
+],
+"Bahujan_Samaj_Party": [
+"Agent",
+"Organisation",
+"PoliticalParty"
+],
+"Baikonur": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Baja_California": [
+"Settlement"
+],
+"Balcarce,_Buenos_Aires": [
+"City",
+"Locality",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Ballerina": [
+"PersonFunction",
+"Profession"
+],
+"Balliol_College,_Oxford": [
+"Agent",
+"College",
+"EducationalInstitution",
+"Organisation"
+],
+"Ballybrittas": [
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement",
+"Village"
+],
+"Baltimore": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Bananal,_São_Paulo": [
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement",
+"Town"
+],
+"Bandar_Seri_Begawan": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement",
+"Town"
+],
+"Bandleader": [
+"PersonFunction",
+"Profession"
+],
+"Bandoneonist": [],
+"Bangkok": [
+"AdministrativeRegion",
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Bangladesh": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"Bangladesh_Nationalist_Party": [
+"Agent",
+"Organisation",
+"PoliticalParty"
+],
+"Bangladeshis": [
+"EthnicGroup",
+"Population"
+],
+"Banjo": [],
+"Banker": [
+"PersonFunction",
+"Profession"
+],
+"Barcelona": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Barisal": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Barisan_Nasional": [
+"Agent",
+"Organisation",
+"PoliticalParty"
+],
+"Baritone": [],
+"Bark_painting": [],
+"Baroque": [
+"HistoricalPeriod",
+"TimePeriod"
+],
+"Barrington,_Illinois": [
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement",
+"Village"
+],
+"Barrister": [],
+"Barristers_in_England_and_Wales": [],
+"Basketbol_Süper_Ligi": [
+"Agent",
+"Organisation",
+"SportsLeague"
+],
+"Basque_Country_(autonomous_community)": [
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement",
+"Village"
+],
+"Bass_guitar": [],
+"Basti,_Uttar_Pradesh": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Baton_Rouge,_Louisiana": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Battle_of_Stalingrad": [
+"Event",
+"MilitaryConflict",
+"SocietalEvent"
+],
+"Battle_of_Yamazaki": [
+"Event",
+"MilitaryConflict",
+"SocietalEvent"
+],
+"Bay_City,_Michigan": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Bay_St._Louis,_Mississippi": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Bayard,_New_Mexico": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Baylor_University": [
+"Agent",
+"EducationalInstitution",
+"Organisation",
+"University"
+],
+"Baywatch": [
+"TelevisionShow",
+"Work"
+],
+"Beaumont,_Texas": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Bedford_Modern_School": [],
+"Beijing": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement",
+"Town"
+],
+"Being_Erica": [
+"TelevisionShow",
+"Work"
+],
+"Beitou_District": [
+"AdministrativeRegion",
+"Location",
+"Place",
+"PopulatedPlace",
+"Region"
+],
+"Belarus": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"Belfast": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Belgium": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"Belgrade": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Belmont,_Massachusetts": [
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement",
+"Town"
+],
+"Benevento": [
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Bengal_Presidency": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"Bengaluru": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Benin": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"Berhampore": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Berkeley_Heights,_New_Jersey": [
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement",
+"Town"
+],
+"Berkshire": [
+"AdministrativeRegion",
+"Location",
+"Place",
+"PopulatedPlace",
+"Region"
+],
+"Berlin": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Bernards_Township,_New_Jersey": [
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement",
+"Town"
+],
+"Bessels_Green": [
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement",
+"Village"
+],
+"Bethlehem,_Pennsylvania": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Beverly_Hills,_90210": [
+"TelevisionShow",
+"Work"
+],
+"Beverly_Hills,_California": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Bharatanatyam": [],
+"Bharatiya_Janata_Party": [
+"Agent",
+"Organisation",
+"PoliticalParty"
+],
+"Bhopal": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Bhowanipore": [
+"CityDistrict",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Bhubaneswar": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Big_12_Conference": [
+"Agent",
+"Organisation",
+"SportsLeague"
+],
+"Big_Ten_Conference": [
+"Agent",
+"Organisation",
+"SportsLeague"
+],
+"Bihar": [
+"Settlement"
+],
+"Biju_Janata_Dal": [
+"Agent",
+"Organisation",
+"PoliticalParty"
+],
+"Bikaner": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Biochemist": [
+"PersonFunction",
+"Profession"
+],
+"Biologist": [
+"PersonFunction",
+"Profession"
+],
+"Birgunj": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Birmingham": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Birth_name": [],
+"Bishop": [],
+"Bishop_of_Aizawl": [],
+"Bishops_in_the_Catholic_Church": [],
+"Bishopstown": [
+"CityDistrict",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Bissen": [
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement",
+"Village"
+],
+"Bizarre_(TV_series)": [
+"TelevisionShow",
+"Work"
+],
+"Black_Rose_(Turkish_TV_series)": [
+"TelevisionShow",
+"Work"
+],
+"Blackburn": [
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement",
+"Town"
+],
+"Blackfoot,_Idaho": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Blankenburg_(Harz)": [
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement",
+"Town"
+],
+"Blog": [],
+"Blue_Mountain_State": [
+"TelevisionShow",
+"Work"
+],
+"Blue_Note_Records": [
+"Agent",
+"Company",
+"Organisation",
+"RecordLabel"
+],
+"Blue_Water_High": [
+"TelevisionShow",
+"Work"
+],
+"Bluff,_Utah": [
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement",
+"Town"
+],
+"Board_of_directors": [],
+"Boca_Raton,_Florida": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Bogotá": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Boissevain,_Manitoba": [
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement",
+"Town"
+],
+"Bolivia": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"Bologna": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement",
+"Town"
+],
+"Bolton": [
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement",
+"Town"
+],
+"Border_guard": [],
+"Borgarnes": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement",
+"Town"
+],
+"Borongan": [
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Bosnia_and_Herzegovina": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"Boston": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Boston_University": [
+"Agent",
+"EducationalInstitution",
+"Organisation",
+"University"
+],
+"Boston_University_School_of_Law": [
+"Agent",
+"EducationalInstitution",
+"Organisation",
+"School"
+],
+"Botany": [
+"AcademicSubject"
+],
+"Botswana": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"Bouboulina_(film)": [
+"Film",
+"Work"
+],
+"Bourbonnais": [
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Brasília": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Bratislava": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Brazil": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"Brazilian_Democratic_Movement": [
+"Agent",
+"Organisation",
+"PoliticalParty"
+],
+"Bremen": [
+"City"
+],
+"Bricklayer": [
+"PersonFunction",
+"Profession"
+],
+"Brisbane": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"British_America": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"British_Ceylon": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"British_Columbia_New_Democratic_Party": [
+"Agent",
+"Organisation",
+"PoliticalParty"
+],
+"British_Hong_Kong": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"British_Raj": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"British_people": [
+"EthnicGroup",
+"Population"
+],
+"British_rule_in_Burma": [
+"AdministrativeRegion",
+"Country",
+"Location",
+"Place",
+"PopulatedPlace",
+"Region"
+],
+"Broadcast_journalism": [],
+"Broken_Social_Scene": [
+"Agent",
+"Band",
+"Group",
+"Organisation"
+],
+"Bronze_Star_Medal": [],
+"Brookline,_Massachusetts": [
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement",
+"Town"
+],
+"Brooklyn": [
+"CityDistrict",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Brooklyn,_Michigan": [
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement",
+"Village"
+],
+"Brooklyn_Center,_Minnesota": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Brooks,_Alberta": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Brown_University": [
+"Agent",
+"EducationalInstitution",
+"Organisation",
+"University"
+],
+"Brownsburg,_Indiana": [
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement",
+"Town"
+],
+"Bruges": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Brunei": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"Brussels": [
+"AdministrativeRegion",
+"Location",
+"Place",
+"PopulatedPlace",
+"Region"
+],
+"Bucharest": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Budapest": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Budaun": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Buenos_Aires": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Buffalo,_New_York": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Bulgaria": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"Bundaberg": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Bureaucrat": [
+"PersonFunction",
+"Profession"
+],
+"Burlington,_North_Carolina": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Burlington_City_Council": [],
+"Burmese_names": [],
+"Burnaby": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Business_executive": [
+"PersonFunction",
+"Profession"
+],
+"Business_magnate": [
+"PersonFunction",
+"Profession"
+],
+"Businessperson": [
+"PersonFunction",
+"Profession"
+],
+"Bwaise": [
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Byzantine–Ottoman_wars": [
+"Event",
+"MilitaryConflict",
+"SocietalEvent"
+],
+"C.D._Cacahuatique": [
+"Agent",
+"Organisation",
+"SoccerClub",
+"SportsClub"
+],
+"C.D._Real_Tomayapo": [
+"Agent",
+"Organisation",
+"SoccerClub",
+"SportsClub"
+],
+"C._H._Douglas": [
+"Animal",
+"Economist",
+"Eukaryote",
+"Person",
+"Species"
+],
+"CID_(Indian_TV_series)": [
+"TelevisionShow",
+"Work"
+],
+"CSI:_Crime_Scene_Investigation": [
+"TelevisionShow",
+"Work"
+],
+"CSM_Olimpia_Satu_Mare_(football)": [
+"Agent",
+"Organisation",
+"SoccerClub",
+"SportsClub"
+],
+"CS_Unirea_Ungheni": [
+"Agent",
+"Organisation",
+"SoccerClub",
+"SportsClub"
+],
+"Caiazzo": [
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Caister-on-Sea": [
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement",
+"Town"
+],
+"Calcutta_High_Court": [],
+"Calgary": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"California": [
+"AdministrativeRegion",
+"Location",
+"Place",
+"PopulatedPlace",
+"Region"
+],
+"California_Institute_of_Technology": [
+"Agent",
+"EducationalInstitution",
+"Organisation",
+"University"
+],
+"Cambodia": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"Cambridge": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Cameroon": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"Canaan": [
+"AdministrativeRegion",
+"HistoricalRegion",
+"Location",
+"Place",
+"PopulatedPlace",
+"Region"
+],
+"Canada": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"Canada_East": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"Canadian_Amateur_Hockey_Association": [],
+"Canadian_Forces'_Decoration": [
+"Award"
+],
+"Canadians": [
+"EthnicGroup",
+"Population"
+],
+"Canberra": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Cancún": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Cantastoria": [],
+"Canterbury_Region": [
+"AdministrativeRegion",
+"Location",
+"Place",
+"PopulatedPlace",
+"Region"
+],
+"Cape_Colony": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"Captaincy_General_of_the_Philippines": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"Caracas": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Carbon_Nation": [
+"Film",
+"Work"
+],
+"Cardiff_University": [
+"Agent",
+"EducationalInstitution",
+"Organisation",
+"University"
+],
+"Cardiologist": [
+"PersonFunction",
+"Profession"
+],
+"Carleton_University": [
+"Agent",
+"ArchitecturalStructure",
+"Building",
+"EducationalInstitution",
+"Museum",
+"Organisation",
+"University"
+],
+"Casablanca": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Catherine_Dickens": [
+"Animal",
+"Eukaryote",
+"Person",
+"Species"
+],
+"Catholic_University_of_America": [
+"Agent",
+"EducationalInstitution",
+"Organisation",
+"University"
+],
+"Cattle": [],
+"Cavalry": [],
+"Celebridade": [
+"TelevisionShow",
+"Work"
+],
+"Celebrity": [],
+"Central_Party_School": [
+"Agent",
+"EducationalInstitution",
+"Organisation",
+"University"
+],
+"Certified_Public_Accountant": [
+"PersonFunction",
+"Profession"
+],
+"Chair_(officer)": [],
+"Chama_Cha_Mapinduzi": [
+"Agent",
+"Organisation",
+"PoliticalParty"
+],
+"Chancellor_(education)": [],
+"Chapel_Hill,_North_Carolina": [
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement",
+"Town"
+],
+"Charing_Cross": [
+"ArchitecturalStructure",
+"Location",
+"Monument",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Charles_Taylor_(philosopher)": [
+"Animal",
+"Eukaryote",
+"Person",
+"Philosopher",
+"Species"
+],
+"Charleston,_West_Virginia": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Charlotte,_North_Carolina": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Charlotte_of_Mecklenburg-Strelitz": [
+"Animal",
+"Eukaryote",
+"Person",
+"Royalty",
+"Species"
+],
+"Chartered_accountant": [
+"PersonFunction",
+"Profession"
+],
+"Chechnya_and_Ingushetia_in_the_Soviet_Union": [
+"AdministrativeRegion",
+"Location",
+"Place",
+"PopulatedPlace",
+"Region"
+],
+"Chef": [
+"PersonFunction",
+"Profession"
+],
+"Cheltenham": [
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement",
+"Town"
+],
+"Chemical_engineer": [
+"PersonFunction",
+"Profession"
+],
+"Chemist": [
+"PersonFunction",
+"Profession"
+],
+"Chennai": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Chertsey": [
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement",
+"Town"
+],
+"Chespirito_(TV_series)": [
+"TelevisionShow",
+"Work"
+],
+"Chiba_(city)": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Chicago": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Chief_executive_officer": [
+"PersonFunction",
+"Profession"
+],
+"Child_actor": [
+"PersonFunction",
+"Profession"
+],
+"Chile": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"China": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"Chinese_Communist_Party": [
+"Agent",
+"Organisation",
+"PoliticalParty"
+],
+"Chinese_law": [],
+"Chiropractor": [],
+"Choreographer": [
+"PersonFunction",
+"Profession"
+],
+"Choreography": [],
+"Christ's_College,_Cambridge": [
+"Agent",
+"College",
+"EducationalInstitution",
+"Organisation"
+],
+"Christ_Church,_Oxford": [
+"Agent",
+"College",
+"EducationalInstitution",
+"Organisation"
+],
+"Christian_Democratic_Union_of_Germany": [
+"Agent",
+"Organisation",
+"PoliticalParty"
+],
+"Christian_theology": [],
+"Chronology_of_the_Reconquista": [
+"Event",
+"MilitaryConflict",
+"SocietalEvent"
+],
+"Chulalongkorn": [
+"Animal",
+"Eukaryote",
+"Person",
+"Royalty",
+"Species"
+],
+"Chuncheon_FC": [
+"Agent",
+"Organisation",
+"SoccerClub",
+"SportsClub"
+],
+"Châteauvallon": [
+"TelevisionShow",
+"Work"
+],
+"Cincinnati_Silverbacks": [
+"Agent",
+"Organisation",
+"SoccerClub",
+"SportsClub"
+],
+"Cinema_of_Odisha": [],
+"Cinematographer": [],
+"City_College_of_New_York": [
+"University"
+],
+"City_of_San_Marino": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Civil_and_political_rights": [],
+"Civil_engineer": [
+"PersonFunction",
+"Profession"
+],
+"Civil_law_(common_law)": [],
+"Civil_service": [],
+"Clergy": [],
+"Clinical_professor": [
+"PersonFunction",
+"Profession"
+],
+"Clown": [],
+"Club_Tijuana_(women)": [
+"Agent",
+"Organisation",
+"SoccerClub",
+"SportsClub"
+],
+"Club_Universidad_Nacional_Reserves_and_Academy": [
+"Agent",
+"Organisation",
+"SoccerClub",
+"SportsClub"
+],
+"Clube_de_Regatas_do_Flamengo_(youth)": [
+"Agent",
+"Organisation",
+"SoccerClub",
+"SportsClub"
+],
+"Coatbridge": [
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement",
+"Town"
+],
+"Colchester": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement",
+"Town"
+],
+"College_of_William_&_Mary": [
+"Agent",
+"EducationalInstitution",
+"Organisation",
+"University"
+],
+"Colombia": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"Colombo": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Colonial_Nigeria": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"Colony_of_Singapore": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"Colorado": [
+"AdministrativeRegion",
+"Location",
+"Place",
+"PopulatedPlace",
+"Region"
+],
+"Columbia_Law_School": [
+"Agent",
+"EducationalInstitution",
+"Organisation",
+"School"
+],
+"Columbia_University": [
+"Agent",
+"EducationalInstitution",
+"Organisation",
+"University"
+],
+"Columbus,_Ohio": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Columnist": [
+"PersonFunction",
+"Profession"
+],
+"Comedian": [
+"PersonFunction",
+"Profession"
+],
+"Communications_Specialist": [],
+"Communist_Party_of_India_(Marxist)": [
+"Agent",
+"Organisation",
+"PoliticalParty"
+],
+"Communist_Party_of_the_Soviet_Union": [
+"Agent",
+"Organisation",
+"PoliticalParty"
+],
+"Community_organizing": [],
+"Companions_of_the_Prophet": [
+"Animal",
+"Eukaryote",
+"Person",
+"Religious",
+"Species"
+],
+"Composer": [],
+"Congress_Poland": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"Connecticut": [
+"AdministrativeRegion",
+"Location",
+"Place",
+"PopulatedPlace",
+"Region"
+],
+"Conservative_Party_(UK)": [
+"Agent",
+"Organisation",
+"PoliticalParty"
+],
+"Conservative_Party_of_Canada": [
+"Agent",
+"Organisation",
+"PoliticalParty"
+],
+"Conservative_Party_of_Canada_(1867–1942)": [
+"Agent",
+"Organisation",
+"PoliticalParty"
+],
+"Consultant": [
+"PersonFunction",
+"Profession"
+],
+"Content_creation": [],
+"Continental_Basketball_Association": [
+"Agent",
+"BasketballLeague",
+"Organisation",
+"SportsLeague"
+],
+"Copenhagen": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Corazón_valiente": [
+"TelevisionShow",
+"Work"
+],
+"Cornell_University": [
+"Agent",
+"EducationalInstitution",
+"Organisation",
+"University"
+],
+"Coronation_Street": [
+"TelevisionShow",
+"Work"
+],
+"Coroner": [],
+"Correspondent": [
+"PersonFunction",
+"Profession"
+],
+"Costume_designer": [],
+"Councillor": [],
+"County_Antrim": [
+"AdministrativeRegion",
+"Location",
+"Place",
+"PopulatedPlace",
+"Region"
+],
+"County_Cork": [
+"AdministrativeRegion",
+"Location",
+"Place",
+"PopulatedPlace",
+"Region"
+],
+"County_Dublin": [
+"AdministrativeRegion",
+"Location",
+"Place",
+"PopulatedPlace",
+"Region"
+],
+"County_Galway": [
+"AdministrativeRegion",
+"Location",
+"Place",
+"PopulatedPlace",
+"Region"
+],
+"County_Tyrone": [
+"AdministrativeRegion",
+"Location",
+"Place",
+"PopulatedPlace",
+"Region"
+],
+"Courtier": [],
+"Cretan_school": [],
+"Cricketer": [
+"PersonFunction",
+"Profession"
+],
+"Critic": [
+"PersonFunction",
+"Profession"
+],
+"Croatia": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"Croatian_Democratic_Union": [
+"Agent",
+"Organisation",
+"PoliticalParty"
+],
+"Crown_of_Castile": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"Cuba": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"Cultural_heritage_management": [],
+"Curator": [
+"PersonFunction",
+"Profession"
+],
+"Czech_Extraliga": [
+"Agent",
+"IceHockeyLeague",
+"Organisation",
+"SportsLeague"
+],
+"Czech_Republic": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"Czechoslovakia": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"Częstochowa": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"DHKP/C_insurgency_in_Turkey": [
+"Event",
+"MilitaryConflict",
+"SocietalEvent"
+],
+"Dairy_farmer": [],
+"Dallas": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Daman,_India": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Damascus": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Dance_Flick": [
+"Film",
+"Work"
+],
+"Dancer": [
+"PersonFunction",
+"Profession"
+],
+"Danish_resistance_movement": [
+"Event",
+"MilitaryConflict",
+"SocietalEvent"
+],
+"Dante's_Cove": [
+"TelevisionShow",
+"Work"
+],
+"Dar_es_Salaam": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Darlaston": [
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement",
+"Town"
+],
+"Dartmouth_College": [
+"Agent",
+"EducationalInstitution",
+"Organisation",
+"University"
+],
+"Days_of_Our_Lives": [
+"TelevisionShow",
+"Work"
+],
+"Dayton,_Ohio": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Decatur,_Illinois": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Defense_Meritorious_Service_Medal": [
+"Award"
+],
+"Delhi": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Democratic-Republican_Party": [
+"Agent",
+"Organisation",
+"PoliticalParty"
+],
+"Democratic_Party_(Italy)": [
+"Agent",
+"Organisation",
+"PoliticalParty"
+],
+"Democratic_Republic_of_the_Congo": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"Democratic_Unionist_Party": [
+"Agent",
+"Organisation",
+"PoliticalParty"
+],
+"Denmark": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace",
+"State"
+],
+"Deportes_Vallenar": [
+"Agent",
+"Organisation",
+"SoccerClub",
+"SportsClub"
+],
+"Derbyshire": [
+"AdministrativeRegion",
+"Location",
+"Place",
+"PopulatedPlace",
+"Region"
+],
+"Desha_County,_Arkansas": [
+"AdministrativeRegion",
+"Location",
+"Place",
+"PopulatedPlace",
+"Region"
+],
+"Designer": [
+"PersonFunction",
+"Profession"
+],
+"Detective_Conan:_Quarter_of_Silence": [
+"Film",
+"Work"
+],
+"Detective_Conan:_The_Lost_Ship_in_the_Sky": [
+"Film",
+"Work"
+],
+"Detroit": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Developing_Industrial_Estate": [],
+"Development_economics": [
+"AcademicSubject"
+],
+"Devious_Maids": [
+"TelevisionShow",
+"Work"
+],
+"Devon": [
+"AdministrativeRegion",
+"Location",
+"Place",
+"PopulatedPlace",
+"Region"
+],
+"Dhaka": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Dhaka_Division": [
+"Settlement"
+],
+"Diaz_–_Don't_Clean_Up_This_Blood": [
+"Film",
+"Work"
+],
+"Diplomat": [
+"PersonFunction",
+"Profession"
+],
+"Disc_jockey": [],
+"Distinguished_Flying_Cross_(United_States)": [],
+"Distinguished_Service_Cross_(United_Kingdom)": [
+"Award"
+],
+"Distinguished_Service_Cross_(United_States)": [
+"Award"
+],
+"Distinguished_Service_Medal_(U.S._Air_and_Space_Forces)": [
+"Award"
+],
+"Distinguished_Service_Medal_(U.S._Army)": [
+"Award"
+],
+"Distinguished_Service_Order": [],
+"Divas_Hit_the_Road": [
+"TelevisionShow",
+"Work"
+],
+"Divorce": [],
+"Dockworker": [
+"PersonFunction",
+"Profession"
+],
+"Doctor_Doctor_(American_TV_series)": [
+"TelevisionShow",
+"Work"
+],
+"Doctor_Who": [
+"TelevisionShow",
+"Work"
+],
+"Doha": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Dominican_Republic": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"Domrémy-la-Pucelle": [
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Don_Matteo": [
+"TelevisionShow",
+"Work"
+],
+"Doraemon:_Nobita's_Dinosaur_2006": [
+"Film",
+"Work"
+],
+"Doraemon:_Nobita_and_the_Birth_of_Japan_2016": [
+"Film",
+"Work"
+],
+"Doraemon:_Nobita_and_the_New_Steel_Troops—Winged_Angels": [
+"Film",
+"Work"
+],
+"Dorset": [
+"AdministrativeRegion",
+"Location",
+"Place",
+"PopulatedPlace",
+"Region"
+],
+"Double_bass": [],
+"Downton_Abbey": [
+"TelevisionShow",
+"Work"
+],
+"Doylestown,_Pennsylvania": [
+"CityDistrict",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Drafter": [
+"PersonFunction",
+"Profession"
+],
+"Drag_queen": [],
+"Dragons'_Den_(British_TV_programme)": [
+"TelevisionShow",
+"Work"
+],
+"Drawing": [],
+"Drum_kit": [],
+"Dubbing": [],
+"Dublin": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Duchy_of_Parma_and_Piacenza": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"Duke_University": [
+"Agent",
+"EducationalInstitution",
+"Organisation",
+"University"
+],
+"Dutch_Basketball_League": [
+"Agent",
+"Organisation",
+"SportsLeague"
+],
+"Dynasty_(1981_TV_series)": [
+"TelevisionShow",
+"Work"
+],
+"Düsseldorf": [
+"City"
+],
+"EastEnders": [
+"TelevisionShow",
+"Work"
+],
+"East_Germany": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"East_Pakistan": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"Eastbound_&_Down": [
+"TelevisionShow",
+"Work"
+],
+"Eastern_Orthodox_Church": [],
+"Eastern_Orthodoxy": [],
+"Eau_Gallie,_Florida": [
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Ecclesiastical": [],
+"Economist": [
+"PersonFunction",
+"Profession"
+],
+"Ecuador": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"Edinburgh": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Edmonton": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Education": [],
+"Educator": [
+"PersonFunction",
+"Profession"
+],
+"Edy's_Pie": [],
+"Egypt": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"Ekhrajiha": [
+"Film",
+"Work"
+],
+"Ekushey_Padak": [
+"Award"
+],
+"El_Chapulín_Colorado": [
+"TelevisionShow",
+"Work"
+],
+"El_Chavo_del_Ocho": [
+"TelevisionShow",
+"Work"
+],
+"El_Príncipe_(TV_series)": [
+"TelevisionShow",
+"Work"
+],
+"Electrical_engineer": [
+"PersonFunction",
+"Profession"
+],
+"Electrician": [
+"PersonFunction",
+"Profession"
+],
+"Elie_and_Earlsferry": [
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement",
+"Village"
+],
+"Elisa_di_Rivombrosa": [
+"TelevisionShow",
+"Work"
+],
+"Emmerdale": [
+"TelevisionShow",
+"Work"
+],
+"Empire_of_Japan": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"Engineer": [
+"PersonFunction",
+"Profession"
+],
+"England": [],
+"English_people": [
+"EthnicGroup"
+],
+"Engraver": [
+"PersonFunction",
+"Profession"
+],
+"Entomologist": [
+"PersonFunction",
+"Profession"
+],
+"Entrepreneurship": [],
+"Environmentalist": [
+"PersonFunction",
+"Profession"
+],
+"Es_muss_nicht_immer_Kaviar_sein_(TV_series)": [
+"TelevisionShow",
+"Work"
+],
+"Essex": [
+"AdministrativeRegion",
+"Location",
+"Place",
+"PopulatedPlace",
+"Region"
+],
+"Ethiopia": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"Eton_College": [
+"Agent",
+"EducationalInstitution",
+"Organisation",
+"School"
+],
+"EuroCup_Basketball": [],
+"EuroLeague": [],
+"Evangelism": [],
+"Evanston,_Illinois": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Everwood": [
+"TelevisionShow",
+"Work"
+],
+"Execution_by_firing_squad": [],
+"Execution_by_hanging": [],
+"Executive_Council_(South_Africa)": [],
+"Exile_(Japanese_band)": [
+"Agent",
+"Band",
+"Group",
+"Organisation"
+],
+"FC_Arsenal-2_Tula": [
+"Agent",
+"Organisation",
+"SoccerClub",
+"SportsClub"
+],
+"FC_Barcelona_C_(women)": [
+"Agent",
+"Organisation",
+"SoccerClub",
+"SportsClub"
+],
+"FC_KDV_Tomsk": [
+"Agent",
+"Organisation",
+"SoccerClub",
+"SportsClub"
+],
+"FC_Metalist_1925_Kharkiv": [
+"Agent",
+"Organisation",
+"SoccerClub",
+"SportsClub"
+],
+"FC_Turon": [
+"Agent",
+"Organisation",
+"SoccerClub",
+"SportsClub"
+],
+"FC_Zeta_Milano": [
+"Agent",
+"Organisation",
+"SoccerClub",
+"SportsClub"
+],
+"FIBA_Europe_All-Star_Game": [
+"Convention",
+"Event",
+"SocietalEvent"
+],
+"Falls_Church,_Virginia": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Family_Matters": [
+"TelevisionShow",
+"Work"
+],
+"Farmer": [],
+"Federal_Bureau_of_Investigation": [],
+"Federal_judge": [],
+"Federalist_Party": [
+"Agent",
+"Organisation",
+"PoliticalParty"
+],
+"Fellow_of_the_Royal_Society": [
+"Award"
+],
+"Fianna_Fáil": [
+"Agent",
+"Organisation",
+"PoliticalParty"
+],
+"Fiddle": [],
+"Fidesz": [
+"Agent",
+"Organisation",
+"PoliticalParty"
+],
+"Fighter_pilot": [],
+"Filipinos": [
+"EthnicGroup"
+],
+"Film_actor": [],
+"Film_director": [
+"PersonFunction",
+"Profession"
+],
+"Film_producer": [],
+"Filmmaking": [],
+"Finland": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"First_Balkan_War": [
+"Event",
+"MilitaryConflict",
+"SocietalEvent"
+],
+"Fitz_Roy": [
+"Location",
+"Mountain",
+"NaturalPlace",
+"Place"
+],
+"Five_Senses_of_Eros": [
+"Film",
+"Work"
+],
+"Flatboat": [],
+"Flight_attendant": [
+"PersonFunction",
+"Profession"
+],
+"Flight_engineer": [],
+"Florence": [
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Florida": [
+"AdministrativeRegion",
+"Location",
+"Place",
+"PopulatedPlace",
+"Region"
+],
+"Flute": [],
+"FnF_(TV_series)": [
+"TelevisionShow",
+"Work"
+],
+"Footballers'_Wives": [
+"TelevisionShow",
+"Work"
+],
+"Fordham_University": [
+"Agent",
+"EducationalInstitution",
+"Organisation",
+"University"
+],
+"Forks,_Washington": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Fort_Portal": [
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement",
+"Town"
+],
+"Fort_Saskatchewan": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"France": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"Frankfurt": [
+"City"
+],
+"Free_Democratic_Party_(Germany)": [
+"Agent",
+"Organisation",
+"PoliticalParty"
+],
+"Freedom_fighter": [],
+"French_Algeria": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"French_Third_Republic": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"French_people": [
+"EthnicGroup",
+"Population"
+],
+"French_protectorate_of_Cambodia": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"Friedrich_Hayek": [
+"Animal",
+"Economist",
+"Eukaryote",
+"Person",
+"Species"
+],
+"Friends_(2012_TV_series)": [
+"TelevisionShow",
+"Work"
+],
+"Fursan_Hispania_FC": [
+"Agent",
+"Organisation",
+"SoccerClub",
+"SportsClub"
+],
+"Física_o_Química": [
+"TelevisionShow",
+"Work"
+],
+"Física_o_Química:_El_reencuentro": [
+"TelevisionShow",
+"Work"
+],
+"Gadjah_Mada_University": [
+"Agent",
+"EducationalInstitution",
+"Organisation",
+"University"
+],
+"Galicia_(Spain)": [
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement",
+"Village"
+],
+"Galway": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Gary,_Indiana": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Gdańsk": [
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Geelong": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"General_López_Department": [
+"AdministrativeRegion",
+"Location",
+"Place",
+"PopulatedPlace",
+"Region"
+],
+"General_manager_(baseball)": [],
+"General_officer": [],
+"Generations_(American_TV_series)": [
+"TelevisionShow",
+"Work"
+],
+"Geneva": [
+"Settlement"
+],
+"Genoa": [
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"George_Cross": [
+"Award"
+],
+"George_Washington_University": [
+"Agent",
+"EducationalInstitution",
+"Organisation",
+"University"
+],
+"George_Washington_University_Law_School": [
+"Agent",
+"EducationalInstitution",
+"Organisation",
+"School"
+],
+"Georgetown_University": [
+"Agent",
+"EducationalInstitution",
+"Organisation",
+"University"
+],
+"Georgetown_University_Law_Center": [
+"Agent",
+"EducationalInstitution",
+"Organisation",
+"School"
+],
+"Georgia_(U.S._state)": [
+"AdministrativeRegion",
+"Location",
+"Place",
+"PopulatedPlace",
+"Region"
+],
+"Georgia_(country)": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"Georgian_Soviet_Socialist_Republic": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"German_Confederation": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"German_Cross": [
+"Award"
+],
+"German_Empire": [
+"Country",
+"HistoricalPeriod",
+"HistoricalRegion",
+"Location",
+"Place",
+"PopulatedPlace",
+"Region",
+"TimePeriod"
+],
+"Germans": [
+"EthnicGroup",
+"Population"
+],
+"Germany": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"Ghana": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"Ghanaian_nationality_law": [],
+"Ghanaians": [
+"EthnicGroup",
+"Population"
+],
+"Girls_Town_(1959_film)": [
+"Film",
+"Work"
+],
+"Glasgow": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Glee_(TV_series)": [
+"TelevisionShow",
+"Work"
+],
+"Glendale,_California": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Gold_Coast_(British_colony)": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"Gold_Medal_of_Military_Valor": [
+"Award"
+],
+"Grand_Duchy_of_Finland": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"Graphic_design": [
+"AcademicSubject"
+],
+"Graphic_designer": [
+"PersonFunction",
+"Profession"
+],
+"Great_Falls,_Montana": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Greater_Manchester": [
+"AdministrativeRegion",
+"Location",
+"Place",
+"PopulatedPlace",
+"Region"
+],
+"Greater_Sudbury": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Greco-Persian_Wars": [
+"Event",
+"MilitaryConflict",
+"SocietalEvent"
+],
+"Greece": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"Greek_resistance": [
+"Event",
+"MilitaryConflict",
+"SocietalEvent"
+],
+"Greifswald": [
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement",
+"Town"
+],
+"Grenada": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"Griffith,_Indiana": [
+"Town"
+],
+"Guangdong": [
+"AdministrativeRegion",
+"Location",
+"Place",
+"PopulatedPlace",
+"Region"
+],
+"Guatemala_City": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Guatemala_national_football_team": [
+"Agent",
+"Organisation",
+"SoccerClub",
+"SportsClub"
+],
+"Guayaquil": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Guggenheim_Fellowship": [],
+"Guidonia_Montecelio_1937_FC": [
+"Agent",
+"Organisation",
+"SoccerClub",
+"SportsClub"
+],
+"Guitar": [],
+"Guitarist": [],
+"Gujarat": [
+"Settlement"
+],
+"Gunfighter": [],
+"Gunshot_wound": [
+"Disease"
+],
+"Gustavo_A._Madero,_Mexico_City": [
+"CityDistrict",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Gyeonggi_Province": [
+"AdministrativeRegion",
+"Location",
+"Place",
+"PopulatedPlace",
+"Region"
+],
+"Halifax,_Nova_Scotia": [
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement",
+"Town"
+],
+"Hamburg": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement",
+"Town"
+],
+"Hamilton_College": [
+"Agent",
+"EducationalInstitution",
+"Organisation",
+"University"
+],
+"Hammersmith": [
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Hampton_University": [
+"Agent",
+"EducationalInstitution",
+"Organisation",
+"University"
+],
+"Hanging_Church": [
+"ArchitecturalStructure",
+"Building",
+"Church",
+"HistoricBuilding",
+"ReligiousBuilding"
+],
+"Harrison_County,_Missouri": [
+"AdministrativeRegion",
+"Location",
+"Place",
+"PopulatedPlace",
+"Region"
+],
+"Harvard_College": [
+"Agent",
+"EducationalInstitution",
+"Organisation",
+"University"
+],
+"Harvard_Law_School": [
+"Agent",
+"EducationalInstitution",
+"Organisation",
+"School"
+],
+"Harvard_Medical_School": [
+"Agent",
+"EducationalInstitution",
+"Organisation",
+"University"
+],
+"Harvard_University": [
+"Agent",
+"EducationalInstitution",
+"Organisation",
+"University"
+],
+"Hastings,_New_Zealand": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Hatmaking": [],
+"Havana": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Hayatımın_Aşkı": [
+"TelevisionShow",
+"Work"
+],
+"Health_equity": [],
+"Hebrew_University_of_Jerusalem": [
+"Agent",
+"EducationalInstitution",
+"Organisation",
+"University"
+],
+"Hejaz": [
+"AdministrativeRegion",
+"Location",
+"Place",
+"PopulatedPlace",
+"Region"
+],
+"Helsinki": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Hendon": [
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement",
+"Town"
+],
+"Henry_I_of_England": [
+"Animal",
+"Eukaryote",
+"Person",
+"Royalty",
+"Species"
+],
+"Hero_of_the_Soviet_Union": [
+"Award"
+],
+"Heroes_(American_TV_series)": [
+"TelevisionShow",
+"Work"
+],
+"Heroes_(TV_program)": [
+"TelevisionShow",
+"Work"
+],
+"Herzegovina": [
+"AdministrativeRegion",
+"HistoricalRegion",
+"Location",
+"Place",
+"PopulatedPlace",
+"Region"
+],
+"Hialeah,_Florida": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"High_Kick!": [
+"TelevisionShow",
+"Work"
+],
+"High_Kick:_Revenge_of_the_Short_Legged": [
+"TelevisionShow",
+"Work"
+],
+"Hilir_Perak_District": [
+"AdministrativeRegion",
+"Location",
+"Place",
+"PopulatedPlace",
+"Region"
+],
+"Historian": [
+"PersonFunction",
+"Profession"
+],
+"History_of_Isidro_Metapan": [
+"Agent",
+"Organisation",
+"SoccerClub",
+"SportsClub"
+],
+"History_of_the_Free_and_Hanseatic_City_of_Lübeck": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"Hockey_Night_in_Canada": [
+"RadioProgram",
+"TelevisionShow",
+"Work"
+],
+"Holborn": [
+"ArchitecturalStructure",
+"Infrastructure",
+"Location",
+"Place",
+"PopulatedPlace",
+"Road",
+"RouteOfTransportation",
+"Settlement"
+],
+"Holidays_(2016_film)": [
+"Film",
+"Work"
+],
+"Holocaust_survivors": [],
+"Home_for_Christmas_(2010_film)": [
+"Film",
+"Work"
+],
+"Homeland_(TV_series)": [
+"TelevisionShow",
+"Work"
+],
+"Honduras": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"Hongwu_Emperor": [
+"Animal",
+"Eukaryote",
+"Person",
+"Royalty",
+"Species"
+],
+"Horizon_League": [
+"Agent",
+"Organisation",
+"SportsLeague"
+],
+"Horse_trainer": [
+"PersonFunction",
+"Profession"
+],
+"Hotel_Babylon_(BBC_series)": [
+"TelevisionShow",
+"Work"
+],
+"House_Full_(TV_series)": [
+"TelevisionShow",
+"Work"
+],
+"Houston": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Howard_University": [],
+"Human_rights_defender": [],
+"Human_voice": [],
+"Humboldt_University_of_Berlin": [
+"Agent",
+"EducationalInstitution",
+"Organisation",
+"University"
+],
+"Humorist": [
+"PersonFunction",
+"Profession"
+],
+"Hundred_Years'_War": [
+"Event",
+"MilitaryConflict",
+"SocietalEvent"
+],
+"Hungarian_People's_Republic": [
+"Country",
+"HistoricalPeriod",
+"Location",
+"Place",
+"PopulatedPlace",
+"TimePeriod"
+],
+"Hungary": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"Hussite_Wars": [
+"Event",
+"MilitaryConflict",
+"SocietalEvent"
+],
+"Hyderabad": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Ibadan": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Ibn_Saud": [
+"Animal",
+"Eukaryote",
+"Person",
+"Species"
+],
+"Iceland": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"Ikeja": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement",
+"Town"
+],
+"Il_maresciallo_Rocca": [
+"TelevisionShow",
+"Work"
+],
+"Illinois": [
+"AdministrativeRegion",
+"Location",
+"Place",
+"PopulatedPlace",
+"Region"
+],
+"Illustrator": [
+"PersonFunction",
+"Profession"
+],
+"Immanuel_Kant": [
+"Animal",
+"Eukaryote",
+"Person",
+"Philosopher",
+"Species"
+],
+"Imperial_College_London": [
+"Agent",
+"ArchitecturalStructure",
+"Building",
+"EducationalInstitution",
+"Organisation",
+"University"
+],
+"Incumbent": [],
+"Independence_Award": [
+"Award"
+],
+"Independent_politician": [],
+"India": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"Indian_Foreign_Service": [],
+"Indian_National_Congress": [
+"Agent",
+"Organisation",
+"PoliticalParty"
+],
+"Indian_independence_movement": [],
+"Indian_nationality_law": [],
+"Indian_people": [
+"EthnicGroup",
+"Population"
+],
+"Indiana": [
+"AdministrativeRegion",
+"Location",
+"Place",
+"PopulatedPlace",
+"Region"
+],
+"Indonesia": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"Industrial_engineering": [],
+"Industrialist": [
+"PersonFunction",
+"Profession"
+],
+"Influencer": [
+"PersonFunction",
+"Profession"
+],
+"Installation_art": [],
+"Institutional_Revolutionary_Party": [
+"Agent",
+"Organisation",
+"PoliticalParty"
+],
+"Insular_Government_of_the_Philippine_Islands": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"Insurgency_in_Arunachal_Pradesh": [
+"Event",
+"MilitaryConflict",
+"SocietalEvent"
+],
+"Insurgency_in_Khyber_Pakhtunkhwa": [
+"Event",
+"MilitaryConflict",
+"SocietalEvent"
+],
+"Insurgency_in_Manipur": [
+"Event",
+"MilitaryConflict",
+"SocietalEvent"
+],
+"Insurgency_in_Northeast_India": [
+"Event",
+"MilitaryConflict",
+"SocietalEvent"
+],
+"Invention": [],
+"Iowa": [
+"AdministrativeRegion",
+"Location",
+"Place",
+"PopulatedPlace",
+"Region"
+],
+"Iowa_Writers'_Workshop": [
+"Agent",
+"EducationalInstitution",
+"Organisation",
+"University"
+],
+"Ipoh": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Ipswich_Town_F.C._Under-23s_and_Academy": [
+"Agent",
+"Organisation",
+"SoccerClub",
+"SportsClub"
+],
+"Iran": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"Iraq": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"Ireland": [
+"Island",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"Irina_Viner": [
+"Animal",
+"Eukaryote",
+"Person",
+"Species"
+],
+"Irish_people": [
+"EthnicGroup"
+],
+"Iron_Cross": [],
+"Islamabad": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Israel": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"Istanbul": [
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement",
+"Town"
+],
+"Istanbul_University": [
+"Agent",
+"EducationalInstitution",
+"Organisation",
+"University"
+],
+"Istehkam-e-Pakistan_Party": [
+"Agent",
+"Organisation",
+"PoliticalParty"
+],
+"Italian_Communist_Party": [
+"Agent",
+"Organisation",
+"PoliticalParty"
+],
+"Italians": [
+"EthnicGroup",
+"Population"
+],
+"Italy": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"Ivory_Coast": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"Ixelles": [
+"Settlement"
+],
+"Jacksonville,_Florida": [
+"City"
+],
+"Jaipur": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Jaisalmer": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Jakarta": [
+"AdministrativeRegion",
+"Location",
+"Place",
+"PopulatedPlace",
+"Region",
+"Settlement"
+],
+"Jaleshwar": [
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement",
+"Town"
+],
+"Jalisco": [
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"James_II_of_England": [
+"Animal",
+"Eukaryote",
+"Person",
+"Royalty",
+"Species"
+],
+"Jammu_and_Kashmir_(state)": [
+"AdministrativeRegion",
+"Location",
+"Place",
+"PopulatedPlace",
+"Region"
+],
+"Janakpur": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Janata_Dal": [
+"Agent",
+"Organisation",
+"PoliticalParty"
+],
+"Japan": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"Japanese_occupation_of_Singapore": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"Japanese_people": [
+"EthnicGroup"
+],
+"Jazz": [
+"Genre",
+"MusicGenre",
+"TopicalConcept"
+],
+"Jezzine": [
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement",
+"Town"
+],
+"Jockey": [
+"PersonFunction",
+"Profession"
+],
+"Johann_VI,_Count_of_Nassau-Dillenburg": [
+"Animal",
+"Eukaryote",
+"Noble",
+"Person",
+"Royalty",
+"Species"
+],
+"Johannesburg": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"John_Maynard_Keynes": [
+"Animal",
+"Economist",
+"Eukaryote",
+"Person",
+"Species"
+],
+"Johns_Hopkins_University": [
+"Agent",
+"EducationalInstitution",
+"Organisation",
+"University"
+],
+"Jordan": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"Jordan_Brand_Classic": [],
+"Journalist": [
+"PersonFunction",
+"Profession"
+],
+"Juan_Bautista_Alberdi": [
+"Animal",
+"Eukaryote",
+"Person",
+"Philosopher",
+"Species"
+],
+"Judge": [],
+"Jurist": [],
+"Justicialist_Party": [
+"Agent",
+"Organisation",
+"PoliticalParty"
+],
+"Kamen_Rider:_The_First": [
+"Film",
+"Work"
+],
+"Kamen_Rider_Ryuki": [
+"TelevisionShow",
+"Work"
+],
+"Kamen_Rider_Wizard": [
+"TelevisionShow",
+"Work"
+],
+"Kampala": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Karachi": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Karjolsteinen": [
+"Film",
+"Work"
+],
+"Karl_Marx": [
+"Animal",
+"Eukaryote",
+"Person",
+"Philosopher",
+"Species"
+],
+"Karnataka": [
+"Settlement"
+],
+"Kasuka_FC": [
+"Agent",
+"Organisation",
+"SoccerClub",
+"SportsClub"
+],
+"Kathmandu": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Kazakhstan": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"Keflavík": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement",
+"Town"
+],
+"Kent": [
+"AdministrativeRegion",
+"Location",
+"Place",
+"PopulatedPlace",
+"Region"
+],
+"Kerala": [
+"Settlement"
+],
+"Keyboard_instrument": [],
+"Kharkiv": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Kilgore,_Texas": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Kinesiologist": [
+"PersonFunction",
+"Profession"
+],
+"King's_College_London": [
+"Agent",
+"EducationalInstitution",
+"Organisation",
+"University"
+],
+"Kingdom_of_Afghanistan": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"Kingdom_of_Italy": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"Kingdom_of_Portugal": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"Kingdom_of_Prussia": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"Kingdom_of_Yugoslavia": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"Kingston,_Jamaica": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Kolkata": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Kontinental_Hockey_League": [
+"Agent",
+"IceHockeyLeague",
+"Organisation",
+"SportsLeague"
+],
+"Korea_under_Japanese_rule": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"Kristiansand": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Kroos_(film)": [
+"Film",
+"Work"
+],
+"Kung_Fu_Panda_2": [
+"Film",
+"Work"
+],
+"Kuomintang": [
+"Agent",
+"Organisation",
+"PoliticalParty"
+],
+"Kurdistan_Workers'_Party_insurgency": [
+"Event",
+"MilitaryConflict",
+"SocietalEvent"
+],
+"Kuwait": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"Kyiv": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"La_Dolce_Vita__La_Dolce_Vita__1": [
+"Film",
+"Work"
+],
+"La_Rosa_di_Bagdad": [
+"Film",
+"Work"
+],
+"La_Soirée_du_hockey": [
+"TelevisionShow",
+"Work"
+],
+"La_que_se_avecina": [
+"TelevisionShow",
+"Work"
+],
+"Labour_Party_(Netherlands)": [
+"Agent",
+"Organisation",
+"PoliticalParty"
+],
+"Labour_Party_(Norway)": [
+"Agent",
+"Organisation",
+"PoliticalParty"
+],
+"Labour_Party_(UK)": [
+"Agent",
+"Organisation",
+"PoliticalParty"
+],
+"Lachute": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Lagos": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Lahore": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Lancashire": [
+"AdministrativeRegion",
+"Location",
+"Place",
+"PopulatedPlace",
+"Region"
+],
+"Lancaster_University": [
+"Agent",
+"EducationalInstitution",
+"Organisation",
+"University"
+],
+"Last_of_the_Summer_Wine": [
+"TelevisionShow",
+"Work"
+],
+"Latvia": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"Laval,_Quebec": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Law_&_Order:_UK": [
+"TelevisionShow",
+"Work"
+],
+"Lawyer": [],
+"Lebanon": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"Lecturer": [],
+"Lega_Basket_Serie_A": [
+"Agent",
+"Organisation",
+"SportsLeague"
+],
+"Legion_of_Honour": [],
+"Legion_of_Merit": [
+"Award"
+],
+"Legislator": [],
+"Legitimacy_(family_law)": [],
+"Leiden_University": [
+"Agent",
+"EducationalInstitution",
+"Organisation",
+"University"
+],
+"Leipzig": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Leith": [
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement",
+"Town"
+],
+"Lexicographer": [
+"PersonFunction",
+"Profession"
+],
+"Liao_dynasty": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"Liberal_Democratic_Party_(Japan)": [
+"Agent",
+"Organisation",
+"PoliticalParty"
+],
+"Liberal_Party_(Philippines)": [
+"Agent",
+"Organisation",
+"PoliticalParty"
+],
+"Liberal_Party_(UK)": [
+"Agent",
+"Organisation",
+"PoliticalParty"
+],
+"Liberal_Party_of_Australia": [
+"Agent",
+"Organisation",
+"PoliticalParty"
+],
+"Liberal_Party_of_Canada": [
+"Agent",
+"Organisation",
+"PoliticalParty"
+],
+"Librarian": [
+"PersonFunction",
+"Profession"
+],
+"Libya": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"Liiga": [
+"Agent",
+"IceHockeyLeague",
+"Organisation",
+"SportsLeague"
+],
+"Lima": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Linguist": [
+"PersonFunction",
+"Profession"
+],
+"List_of_All-Atlantic_Coast_Conference_men's_basketball_teams": [],
+"List_of_All-Big_East_Conference_men's_basketball_teams": [],
+"List_of_All-Pac-12_Conference_men's_basketball_teams": [],
+"List_of_NBA_champions": [],
+"List_of_NCAA_Division_I_men's_basketball_champions": [],
+"List_of_Philippine_Basketball_Association_champions": [],
+"List_of_minor_Hebrew_Bible_figures,_A–K": [],
+"List_of_tallest_people": [],
+"Liverpool": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Ljubljana": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Lobbying": [],
+"Lobbyist": [
+"PersonFunction",
+"Profession"
+],
+"Lobos_UPNFM": [
+"Agent",
+"Organisation",
+"SoccerClub",
+"SportsClub"
+],
+"Loir-et-Cher": [
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Lombardy": [
+"AdministrativeRegion",
+"Location",
+"Place",
+"PopulatedPlace",
+"Region"
+],
+"London": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"London's_Burning_(TV_series)": [
+"TelevisionShow",
+"Work"
+],
+"London_School_of_Economics": [
+"Agent",
+"EducationalInstitution",
+"Organisation",
+"University"
+],
+"London_School_of_Hygiene_&_Tropical_Medicine": [],
+"Long_Beach,_California": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Long_Island": [
+"Island",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"Loose_Tubes": [
+"Agent",
+"Band",
+"Group",
+"Organisation"
+],
+"Lorestan_province": [
+"AdministrativeRegion"
+],
+"Los_Angeles": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Los_Angeles_Skyhawks": [
+"Agent",
+"Organisation",
+"SoccerClub",
+"SportsClub",
+"SportsTeamMember"
+],
+"Los_Serrano": [
+"TelevisionShow",
+"Work"
+],
+"Lost_(TV_series)": [
+"TelevisionShow",
+"Work"
+],
+"Loudonville,_New_York": [
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Louis_XIV": [
+"Animal",
+"Eukaryote",
+"Person",
+"Royalty",
+"Species"
+],
+"Louisiana": [
+"AdministrativeRegion",
+"Location",
+"Place",
+"PopulatedPlace",
+"Region"
+],
+"Louisiana_State_University": [
+"Agent",
+"EducationalInstitution",
+"Organisation",
+"University"
+],
+"Lucknow_district": [
+"AdministrativeRegion",
+"Location",
+"Place",
+"PopulatedPlace",
+"Region"
+],
+"Lupin_the_3rd_vs._Detective_Conan:_The_Movie": [
+"Film",
+"Work"
+],
+"Luther_(TV_series)": [
+"TelevisionShow",
+"Work"
+],
+"Luxembourg": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"Luxembourg_City": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Lyon": [
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Lyrical_abstraction": [],
+"Lyricist": [],
+"M'diq": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"MNRK_Music_Group": [
+"Agent",
+"Company",
+"Organisation",
+"RecordLabel"
+],
+"Macarthur_Rams_FC": [
+"Agent",
+"Organisation",
+"SoccerClub",
+"SportsClub"
+],
+"Madhya_Pradesh": [
+"Settlement"
+],
+"Madrid": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Magdalene_College,_Cambridge": [
+"Agent",
+"College",
+"EducationalInstitution",
+"Organisation"
+],
+"Magic_Island_(film)": [
+"Film",
+"Work"
+],
+"Maha_Vir_Chakra": [
+"Award"
+],
+"Maharashtra": [
+"Settlement"
+],
+"Maiden_and_married_names": [],
+"Maine_Democratic_Party": [
+"Agent",
+"Organisation",
+"PoliticalParty"
+],
+"Makati": [
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Makerere_University": [
+"Agent",
+"EducationalInstitution",
+"Organisation",
+"University"
+],
+"Malaysia": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"Mali": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"Malwa": [
+"AdministrativeRegion",
+"HistoricalRegion",
+"Location",
+"Place",
+"PopulatedPlace",
+"Region"
+],
+"Manchester": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Manga_artist": [
+"PersonFunction",
+"Profession"
+],
+"Manila": [
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Manitoba": [],
+"Maoist_insurgency_in_Bangladesh": [
+"Event",
+"MilitaryConflict",
+"SocietalEvent"
+],
+"Maria_Miloslavskaya": [
+"Animal",
+"Eukaryote",
+"Person",
+"Royalty",
+"Species"
+],
+"Marie-France_Dubreuil": [
+"Animal",
+"Athlete",
+"Eukaryote",
+"FigureSkater",
+"Person",
+"Species",
+"WinterSportPlayer"
+],
+"Marie_Leszczyńska": [
+"Animal",
+"Eukaryote",
+"Person",
+"Royalty",
+"Species"
+],
+"Maryland": [
+"AdministrativeRegion",
+"Location",
+"Place",
+"PopulatedPlace",
+"Region"
+],
+"Massachusetts": [
+"AdministrativeRegion",
+"Location",
+"Place",
+"PopulatedPlace",
+"Region"
+],
+"Massachusetts_Institute_of_Technology": [
+"Agent",
+"EducationalInstitution",
+"Organisation",
+"University"
+],
+"Matamoros,_Tamaulipas": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Mauritius": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"McDonald's_All-American_Game": [],
+"McGill_University": [
+"Agent",
+"EducationalInstitution",
+"Organisation",
+"University"
+],
+"Media_proprietor": [
+"PersonFunction",
+"Profession"
+],
+"Melbourne": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Member_of_the_Legislative_Assembly_(India)": [],
+"Member_of_the_Order_of_the_British_Empire": [],
+"Memphis,_Tennessee": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Mentioned_in_dispatches": [
+"Award"
+],
+"Merchant": [
+"PersonFunction",
+"Profession"
+],
+"Meritorious_Service_Medal_(United_States)": [
+"Award"
+],
+"Metalworking": [],
+"Meteorologist": [
+"PersonFunction",
+"Profession"
+],
+"Metro_Manila": [
+"AdministrativeRegion",
+"Location",
+"Place",
+"PopulatedPlace",
+"Region"
+],
+"Metropolis_(2001_film)": [
+"Film",
+"Work"
+],
+"Mewar": [
+"HistoricalRegion",
+"Location",
+"Place",
+"PopulatedPlace",
+"Region",
+"Settlement",
+"State"
+],
+"Mexico": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"Mexico_City": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Miami": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Michel_de_Montaigne": [
+"Animal",
+"Eukaryote",
+"Person",
+"Philosopher",
+"Species"
+],
+"Michelin_star": [],
+"Michigan": [
+"AdministrativeRegion",
+"Location",
+"Place",
+"PopulatedPlace",
+"Region"
+],
+"Michigan_State_University": [
+"Agent",
+"EducationalInstitution",
+"Organisation",
+"University"
+],
+"Middlesex": [
+"AdministrativeRegion"
+],
+"Military": [],
+"Military_Cross": [
+"Award"
+],
+"Military_Medal": [
+"Award"
+],
+"Military_Order_of_Savoy": [
+"Award"
+],
+"Milwaukee": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Miner": [
+"PersonFunction",
+"Profession"
+],
+"Minneapolis": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Minnesota": [
+"AdministrativeRegion",
+"Location",
+"Place",
+"PopulatedPlace",
+"Region"
+],
+"Minnesota_Democratic–Farmer–Labor_Party": [
+"Agent",
+"Organisation",
+"PoliticalParty"
+],
+"Missionary": [
+"PersonFunction",
+"Profession"
+],
+"Missouri": [
+"AdministrativeRegion",
+"Location",
+"Place",
+"PopulatedPlace",
+"Region"
+],
+"Mizoram": [
+"Settlement"
+],
+"Model_(person)": [
+"PersonFunction",
+"Profession"
+],
+"Modern_Family": [
+"TelevisionShow",
+"Work"
+],
+"Modernism": [],
+"Mokhtarnameh": [
+"TelevisionShow",
+"Work"
+],
+"Moldova": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"Mon_State": [
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Monash_University": [
+"Agent",
+"EducationalInstitution",
+"Organisation",
+"University"
+],
+"Mongkut": [
+"Animal",
+"Eukaryote",
+"Person",
+"Royalty",
+"Species"
+],
+"Montenegro": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"Montreal": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Mookie_Tenembaum": [
+"Animal",
+"Eukaryote",
+"Person",
+"Philosopher",
+"Species"
+],
+"Morocco": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"Moscow": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Moscow_Oblast": [
+"AdministrativeRegion",
+"Location",
+"Place",
+"PopulatedPlace",
+"Region"
+],
+"Moscow_State_University": [
+"Agent",
+"EducationalInstitution",
+"Organisation",
+"University"
+],
+"Moses_–_13_Steps": [
+"Film",
+"Work"
+],
+"Mount_Everest": [
+"Location",
+"Mountain",
+"NaturalPlace",
+"Place"
+],
+"Mountaineer": [
+"PersonFunction",
+"Profession"
+],
+"Muhammad": [
+"Animal",
+"Eukaryote",
+"Person",
+"Religious",
+"Species"
+],
+"Muhteşem_Yüzyıl": [
+"TelevisionShow",
+"Work"
+],
+"Mulheres_de_Areia": [
+"TelevisionShow",
+"Work"
+],
+"Munich": [
+"City"
+],
+"Murder": [],
+"Muscogee_Nation": [
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Music_director": [],
+"Musician": [],
+"Myanmar": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"NBA_All-Rookie_Team": [
+"Award"
+],
+"NCAA_Men's_Basketball_All-Americans": [
+"Award"
+],
+"NCIS_(TV_series)": [
+"TelevisionShow",
+"Work"
+],
+"Nacionalista_Party": [
+"Agent",
+"Organisation",
+"PoliticalParty"
+],
+"Naga_Conflict": [
+"Event",
+"MilitaryConflict",
+"SocietalEvent"
+],
+"Nalanda_College,_Colombo": [
+"Agent",
+"EducationalInstitution",
+"Organisation",
+"School"
+],
+"Namibia": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"Nankatsu_SC": [
+"Agent",
+"Organisation",
+"SoccerClub",
+"SportsClub"
+],
+"Naples": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Narration": [],
+"Nashville,_Tennessee": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"National_Action_Party_(Mexico)": [
+"Agent",
+"Organisation",
+"PoliticalParty"
+],
+"National_Basketball_Association": [
+"Agent",
+"BasketballLeague",
+"Organisation",
+"SportsLeague"
+],
+"National_Democratic_Congress_(Ghana)": [
+"Agent",
+"Organisation",
+"PoliticalParty"
+],
+"National_Hockey_League": [
+"Agent",
+"IceHockeyLeague",
+"Organisation",
+"SportsLeague"
+],
+"National_Lampoon's_Vacation_(film_series)": [
+"Film",
+"Work"
+],
+"National_Taiwan_University": [],
+"Navy_Distinguished_Service_Medal": [
+"Award"
+],
+"Naxalite–Maoist_insurgency": [
+"Event",
+"MilitaryConflict",
+"SocietalEvent"
+],
+"Nazi_Germany": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"Neighbours": [
+"TelevisionShow",
+"Work"
+],
+"Nepal": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"Nepalis": [
+"EthnicGroup",
+"Population"
+],
+"Netherlands": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"Neuroscience": [
+"AcademicSubject"
+],
+"New_Brunswick_Liberal_Association": [
+"Agent",
+"Organisation",
+"PoliticalParty"
+],
+"New_Delhi": [
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"New_Democratic_Party": [
+"Agent",
+"Organisation",
+"PoliticalParty"
+],
+"New_England_Law_Boston": [
+"Agent",
+"EducationalInstitution",
+"Organisation",
+"School"
+],
+"New_Jersey": [
+"AdministrativeRegion",
+"Location",
+"Place",
+"PopulatedPlace",
+"Region"
+],
+"New_Kingdom_of_Granada": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"New_Mexico": [
+"AdministrativeRegion",
+"Location",
+"Place",
+"PopulatedPlace",
+"Region"
+],
+"New_Patriotic_Party": [
+"Agent",
+"Organisation",
+"PoliticalParty"
+],
+"New_Progressive_Party_(Puerto_Rico)": [
+"Agent",
+"Organisation",
+"PoliticalParty"
+],
+"New_South_Wales_Labor_Party": [
+"Agent",
+"Organisation",
+"PoliticalParty"
+],
+"New_York_(state)": [
+"AdministrativeRegion",
+"Location",
+"Place",
+"PopulatedPlace",
+"Region"
+],
+"New_York_City": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"New_York_University": [
+"Agent",
+"EducationalInstitution",
+"Organisation",
+"University"
+],
+"New_York_University_School_of_Law": [
+"Agent",
+"Organisation"
+],
+"New_Zealand": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"New_Zealand_Labour_Party": [
+"Agent",
+"Organisation",
+"PoliticalParty"
+],
+"New_Zealand_National_Party": [
+"Agent",
+"Organisation",
+"PoliticalParty"
+],
+"New_Zealand_Wars": [
+"Event",
+"MilitaryConflict",
+"SocietalEvent"
+],
+"New_Zealand_national_cricket_team": [
+"Agent",
+"CricketTeam",
+"Organisation",
+"SportsTeam"
+],
+"New_Zealand_women's_national_cricket_team": [
+"Agent",
+"CricketTeam",
+"Organisation",
+"SportsTeam"
+],
+"Newfoundland_Colony": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"Newington_College": [
+"Agent",
+"EducationalInstitution",
+"Organisation",
+"School"
+],
+"News_presenter": [
+"PersonFunction",
+"Profession"
+],
+"Nigar_Awards": [
+"Award"
+],
+"Nigeria": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"Nigerian_bandit_conflict": [
+"Event",
+"MilitaryConflict",
+"SocietalEvent"
+],
+"Nigerians": [
+"EthnicGroup",
+"Population"
+],
+"Niue": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"Norodom_Sihanouk": [
+"Animal",
+"Eukaryote",
+"Person",
+"Royalty",
+"Species"
+],
+"North_Brabant": [
+"AdministrativeRegion",
+"Location",
+"Place",
+"PopulatedPlace",
+"Region"
+],
+"North_Carolina": [
+"AdministrativeRegion",
+"Location",
+"Place",
+"PopulatedPlace",
+"Region"
+],
+"North_Carolina_State_University": [
+"Agent",
+"EducationalInstitution",
+"Organisation",
+"University"
+],
+"Northeast_Conference": [],
+"Northern_Ireland": [],
+"Northwestern_University": [
+"Agent",
+"EducationalInstitution",
+"Organisation",
+"University"
+],
+"Norwalk,_Connecticut": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Norway": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"Norwegians": [
+"EthnicGroup",
+"Population"
+],
+"Not_Bad_for_a_Girl": [
+"Film",
+"Work"
+],
+"Nova_Scotia": [],
+"Novelist": [
+"PersonFunction",
+"Profession"
+],
+"Number_theory": [],
+"Numbertime": [
+"TelevisionShow",
+"Work"
+],
+"O_Clone": [
+"TelevisionShow",
+"Work"
+],
+"O_Profeta": [
+"TelevisionShow",
+"Work"
+],
+"Oakland,_California": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Oakland_(Pittsburgh)": [
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement",
+"Town"
+],
+"Occupation_in_26_Pictures": [
+"Film",
+"Work"
+],
+"Octavian_Bellu": [
+"Animal",
+"Eukaryote",
+"Person",
+"Species"
+],
+"Odesa": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Odisha": [
+"Settlement"
+],
+"Off_Pedder": [
+"TelevisionShow",
+"Work"
+],
+"Officer_(armed_forces)": [],
+"Officer_of_the_Order_of_the_British_Empire": [],
+"Ohio": [
+"AdministrativeRegion",
+"Location",
+"Place",
+"PopulatedPlace",
+"Region"
+],
+"Ohio_State_University": [],
+"Oklahoma": [
+"AdministrativeRegion",
+"Location",
+"Place",
+"PopulatedPlace",
+"Region"
+],
+"Oklahoma_City": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Olathe,_Kansas": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Old_Havana": [
+"CityDistrict",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Olympiacos_F.C._B": [
+"Agent",
+"Organisation",
+"SoccerClub",
+"SportsClub"
+],
+"Once_Upon_a_Time_(TV_series)": [
+"TelevisionShow",
+"Work"
+],
+"Ontario": [],
+"Ontario_County,_Ontario": [
+"AdministrativeRegion",
+"Location",
+"Place",
+"PopulatedPlace",
+"Region"
+],
+"Ontario_Liberal_Party": [
+"Agent",
+"Organisation",
+"PoliticalParty"
+],
+"Ontario_New_Democratic_Party": [
+"Agent",
+"Organisation",
+"PoliticalParty"
+],
+"Operation_Freedom's_Sentinel": [
+"Event",
+"MilitaryConflict",
+"SocietalEvent"
+],
+"Operation_Juniper_Shield": [
+"Event",
+"MilitaryConflict",
+"SocietalEvent"
+],
+"Order_of_Canada": [],
+"Order_of_Lenin": [
+"Award"
+],
+"Order_of_Saint_Vladimir": [],
+"Order_of_Saints_Maurice_and_Lazarus": [],
+"Order_of_St._George": [],
+"Order_of_St._Olav": [],
+"Order_of_St_Michael_and_St_George": [],
+"Order_of_the_Bath": [],
+"Order_of_the_British_Empire": [
+"Award"
+],
+"Order_of_the_Crown_of_Italy": [],
+"Order_of_the_Indian_Empire": [
+"Award"
+],
+"Order_of_the_Red_Banner": [],
+"Order_of_the_Red_Banner_of_Labour": [],
+"Order_of_the_Sacred_Treasure": [],
+"Osaka": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Oslo": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Ottawa": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Ottoman_Empire": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"Oxford": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"PBA_All-Rookie_Team": [],
+"PBA_All-Star_Game": [
+"Convention",
+"Event",
+"SocietalEvent"
+],
+"PBA_Mythical_Team": [
+"Award"
+],
+"PVF-CAND_FC": [
+"Agent",
+"Organisation",
+"SoccerClub",
+"SportsClub"
+],
+"Padma_Bhushan": [
+"Award"
+],
+"Padma_Shri": [
+"Award"
+],
+"Painter": [],
+"Painting": [],
+"Pakatan_Harapan": [
+"Agent",
+"Organisation",
+"PoliticalParty"
+],
+"Pakatan_Rakyat": [
+"Agent",
+"Organisation",
+"PoliticalParty"
+],
+"Pakistan": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"Pakistan_Muslim_League_(N)": [
+"Agent",
+"Organisation",
+"PoliticalParty"
+],
+"Pakistan_People's_Party": [
+"Agent",
+"Organisation",
+"PoliticalParty"
+],
+"Pakistan_Tehreek-e-Insaf": [
+"Agent",
+"Organisation",
+"PoliticalParty"
+],
+"Pakistanis": [
+"EthnicGroup",
+"Population"
+],
+"Palestinians": [
+"EthnicGroup",
+"Population"
+],
+"Panelák_(TV_series)": [
+"TelevisionShow",
+"Work"
+],
+"Panjab_University": [
+"Agent",
+"EducationalInstitution",
+"Organisation",
+"University"
+],
+"Parade_All-America_Boys_Basketball_Team": [
+"Award"
+],
+"Paris": [
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Partial_differential_equation": [],
+"Party_of_the_Democratic_Revolution": [
+"Agent",
+"Organisation",
+"PoliticalParty"
+],
+"Pasadena,_California": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Pastor": [
+"PersonFunction",
+"Profession"
+],
+"Pastoral_farming": [],
+"Patna": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Patrice_Lauzon": [
+"Animal",
+"Athlete",
+"Eukaryote",
+"FigureSkater",
+"Person",
+"Species",
+"WinterSportPlayer"
+],
+"Patriotic_Order_of_Merit": [
+"Award"
+],
+"Peking_University": [
+"Agent",
+"EducationalInstitution",
+"Organisation",
+"University"
+],
+"Pemba_Island": [
+"Island",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"Pennsylvania": [
+"AdministrativeRegion",
+"Location",
+"Place",
+"PopulatedPlace",
+"Region"
+],
+"Pennsylvania_State_University": [
+"Agent",
+"EducationalInstitution",
+"Organisation",
+"University"
+],
+"People's_Justice_Party_(Malaysia)": [
+"Agent",
+"Organisation",
+"PoliticalParty"
+],
+"People's_Republic_of_Bulgaria": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"Peoples_Democratic_Party_(Nigeria)": [
+"Agent",
+"Organisation",
+"PoliticalParty"
+],
+"Performance_art": [],
+"Perikatan_Nasional": [
+"Agent",
+"Organisation",
+"PoliticalParty"
+],
+"Peru": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"Pharmacist": [],
+"Philadelphia": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Philanthropy": [],
+"Philippines": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"Phillips_Academy": [
+"Agent",
+"EducationalInstitution",
+"Organisation",
+"School"
+],
+"Phoenix,_Arizona": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Photography": [
+"AcademicSubject"
+],
+"Photojournalist": [
+"PersonFunction",
+"Profession"
+],
+"Phyllis_(TV_series)": [
+"TelevisionShow",
+"Work"
+],
+"Physician": [],
+"Physicist": [
+"PersonFunction",
+"Profession"
+],
+"Pianist": [],
+"Piano": [],
+"Piazza_Fontana:_The_Italian_Conspiracy": [
+"Film",
+"Work"
+],
+"Pipkins": [
+"TelevisionShow",
+"Work"
+],
+"Pitt_County,_North_Carolina": [
+"AdministrativeRegion",
+"Location",
+"Place",
+"PopulatedPlace",
+"Region"
+],
+"Planter_class": [
+"PersonFunction",
+"Profession"
+],
+"Playwright": [],
+"Please_Sir!": [
+"TelevisionShow",
+"Work"
+],
+"Pobre_rico": [
+"TelevisionShow",
+"Work"
+],
+"Poet": [
+"PersonFunction",
+"Profession"
+],
+"Poland": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"Police_commissioner": [
+"PersonFunction",
+"Profession"
+],
+"Police_officer": [
+"PersonFunction",
+"Profession"
+],
+"Politician": [
+"PersonFunction",
+"Profession"
+],
+"Politics": [
+"AcademicSubject"
+],
+"Pomona_College": [],
+"Portland,_Maine": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Portland,_Oregon": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Portugal": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"Potsdam": [
+"City"
+],
+"Pottery": [],
+"Prague": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Prahran": [
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Presbyterianism": [],
+"PressPass": [
+"TelevisionShow",
+"Work"
+],
+"Pride_of_Performance": [
+"Award"
+],
+"Priest": [],
+"Princeton_University": [
+"Agent",
+"EducationalInstitution",
+"Organisation",
+"University"
+],
+"Printmaking": [],
+"Prison_Break": [
+"TelevisionShow",
+"Work"
+],
+"Prisoner_(TV_series)": [
+"TelevisionShow",
+"Work"
+],
+"Professor": [],
+"Progressive_Conservative_Association_of_Alberta": [
+"Agent",
+"Organisation",
+"PoliticalParty"
+],
+"Progressive_Conservative_Party_of_Canada": [
+"Agent",
+"Organisation",
+"PoliticalParty"
+],
+"Progressive_Conservative_Party_of_Ontario": [
+"Agent",
+"Organisation",
+"PoliticalParty"
+],
+"Providence,_Rhode_Island": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Province_of_Canada": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"Prussia": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"Psychiatrist": [
+"PersonFunction",
+"Profession"
+],
+"Pula": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Punjab": [
+"AdministrativeRegion",
+"Location",
+"Place",
+"PopulatedPlace",
+"Region"
+],
+"Punjab,_India": [
+"Settlement"
+],
+"Punjab,_Pakistan": [
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Punjab_Province_(British_India)": [
+"AdministrativeRegion",
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"Qianlong_Emperor": [
+"Animal",
+"Eukaryote",
+"Person",
+"Royalty",
+"Species"
+],
+"Qing_dynasty": [
+"Country",
+"HistoricalPeriod",
+"Location",
+"Place",
+"PopulatedPlace",
+"TimePeriod"
+],
+"Quebec": [],
+"Quebec_City": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Quebec_Liberal_Party": [
+"Agent",
+"Organisation",
+"PoliticalParty"
+],
+"Queensland_Labor_Party": [
+"Agent",
+"Organisation",
+"PoliticalParty"
+],
+"Queensland_National_Party": [
+"Agent",
+"Organisation",
+"PoliticalParty"
+],
+"Queensland_cricket_team": [
+"Agent",
+"CricketTeam",
+"Organisation",
+"SportsTeam"
+],
+"RCD_Espanyol_Cantera": [
+"Agent",
+"Organisation",
+"SoccerClub",
+"SportsClub"
+],
+"Rabbi": [
+"PersonFunction",
+"Profession"
+],
+"Racing_de_Veracruz": [
+"Agent",
+"Organisation",
+"SoccerClub",
+"SportsClub"
+],
+"Radio_personality": [
+"PersonFunction",
+"Profession"
+],
+"Rajasthan": [
+"Settlement"
+],
+"Raleigh,_North_Carolina": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Realism_(arts)": [],
+"Record_producer": [],
+"Regionalism_(art)": [],
+"Remix": [],
+"Renaissance_(French_political_party)": [
+"Agent",
+"Organisation",
+"PoliticalParty"
+],
+"Renford_Rejects": [
+"TelevisionShow",
+"Work"
+],
+"Republic_of_China_(1912–1949)": [
+"Country",
+"HistoricalPeriod",
+"Location",
+"Place",
+"PopulatedPlace",
+"TimePeriod"
+],
+"Republic_of_Genoa": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"Republic_of_Ireland": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"Republic_of_Venice": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"Republic_of_the_Congo": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"Research_assistant": [],
+"Researcher": [],
+"Restaurant_Makeover": [
+"TelevisionShow",
+"Work"
+],
+"Restaurateur": [
+"PersonFunction",
+"Profession"
+],
+"Revolutionary": [],
+"Reykjavík": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement",
+"Town"
+],
+"Richmond,_Virginia": [
+"City"
+],
+"Rio_de_Janeiro": [
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement",
+"Town"
+],
+"Rivalen_der_Luft": [
+"Film",
+"Work"
+],
+"Robin_Hood_(2006_TV_series)": [
+"TelevisionShow",
+"Work"
+],
+"Rochester_Lancers_(MASL)": [
+"Agent",
+"Organisation",
+"SoccerClub",
+"SportsClub"
+],
+"Rock_Steady_Crew": [
+"Agent",
+"Band",
+"Group",
+"Organisation"
+],
+"Rockdale_Ilinden_FC": [
+"Agent",
+"Organisation",
+"SoccerClub",
+"SportsClub"
+],
+"Romain_Haguenauer": [
+"Animal",
+"Athlete",
+"Eukaryote",
+"FigureSkater",
+"Person",
+"Species",
+"WinterSportPlayer"
+],
+"Romania": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"Romanticism": [],
+"Rome": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Rome_(TV_series)": [
+"TelevisionShow",
+"Work"
+],
+"Royal_Red_Cross": [
+"Award"
+],
+"Royal_Victorian_Order": [],
+"RuPaul's_Drag_Race": [
+"TelevisionShow",
+"Work"
+],
+"Rugby_School": [
+"Agent",
+"EducationalInstitution",
+"Organisation",
+"School"
+],
+"Russia": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"Russian_Empire": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"Russian_Soviet_Federative_Socialist_Republic": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"Russians": [
+"EthnicGroup"
+],
+"Ryvangen_Memorial_Park": [
+"Cemetery",
+"Location",
+"Place"
+],
+"Ryōmaden": [
+"TelevisionShow",
+"Work"
+],
+"SD_Eibar_(women)": [
+"Agent",
+"Organisation",
+"SoccerClub",
+"SportsClub"
+],
+"SHB_Da_Nang": [
+"Agent",
+"Organisation",
+"SoccerClub",
+"SportsClub"
+],
+"Saharanpur_district": [
+"AdministrativeRegion",
+"Location",
+"Place",
+"PopulatedPlace",
+"Region"
+],
+"Saint_Ann's_Bay": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement",
+"Town"
+],
+"Saitama_Prefecture": [
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Salford": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Samajwadi_Party": [
+"Agent",
+"Organisation",
+"PoliticalParty"
+],
+"Sampler_(musical_instrument)": [],
+"San_Francisco": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"San_Juan,_Puerto_Rico": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement",
+"Town"
+],
+"San_Marino_Academy_(women)": [
+"Agent",
+"Organisation",
+"SoccerClub",
+"SportsClub"
+],
+"Santiago": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Santo_Domingo": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Saregama": [
+"Agent",
+"Company",
+"Organisation",
+"RecordLabel"
+],
+"Satu_Mare": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Saudi_Arabia": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"Saving_Grace_(TV_series)": [
+"TelevisionShow",
+"Work"
+],
+"Saxophone": [],
+"School_teacher": [
+"PersonFunction",
+"Profession"
+],
+"Sciences_Po": [
+"Agent",
+"EducationalInstitution",
+"Organisation",
+"University"
+],
+"Scientist": [
+"PersonFunction",
+"Profession"
+],
+"Screenwriter": [],
+"Sculptor": [],
+"Sculpture": [],
+"Second_Chechen_War": [
+"Event",
+"MilitaryConflict",
+"SocietalEvent"
+],
+"Secretary": [
+"PersonFunction",
+"Profession"
+],
+"Secunderabad": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Seoul": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Serbia": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"Seó_Spóirt": [
+"TelevisionShow",
+"Work"
+],
+"Shameless_(British_TV_series)": [
+"TelevisionShow",
+"Work"
+],
+"Shandong": [
+"AdministrativeRegion",
+"Location",
+"Place",
+"PopulatedPlace",
+"Region"
+],
+"Shanti_Swarup_Bhatnagar_Prize_for_Science_and_Technology": [
+"Award"
+],
+"Sheffield": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Ship-owner": [
+"PersonFunction",
+"Profession"
+],
+"Shri": [],
+"Shrimati": [],
+"Shuga_(TV_series)": [
+"TelevisionShow",
+"Work"
+],
+"Silver_Medal_of_Military_Valor": [
+"Award"
+],
+"Silver_Star": [
+"Award"
+],
+"Singapore": [
+"City",
+"Country",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Singer": [],
+"Singing": [],
+"Sitara-i-Imtiaz": [],
+"Slammy_Award": [
+"Award"
+],
+"Slovakia": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"Slovenia": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"Social_Democratic_Party_of_Germany": [
+"Agent",
+"Organisation",
+"PoliticalParty"
+],
+"Social_reformer": [],
+"Social_work": [],
+"Social_worker": [
+"PersonFunction",
+"Profession"
+],
+"Socialist_Federal_Republic_of_Yugoslavia": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"Socialist_Party_(France)": [
+"Agent",
+"Organisation",
+"PoliticalParty"
+],
+"Socialist_Republic_of_Bosnia_and_Herzegovina": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"Socialist_Republic_of_Croatia": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"Sofia": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Soldier": [],
+"Solicitor": [],
+"Somalia": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"Songshan_District,_Taipei": [
+"AdministrativeRegion",
+"Location",
+"Place",
+"PopulatedPlace",
+"Region"
+],
+"Songwriter": [],
+"South_Africa": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"South_Bend,_Indiana": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"South_Korea": [
+"Agent",
+"Country",
+"GovernmentAgency",
+"Location",
+"Organisation",
+"Place",
+"PopulatedPlace"
+],
+"Southeastern_Conference": [
+"Agent",
+"Organisation",
+"SportsLeague"
+],
+"Soviet_Union": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"Soviet_atomic_bomb_project": [],
+"Soviet–Afghan_War": [
+"Event",
+"MilitaryConflict",
+"SocietalEvent"
+],
+"Spain": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"Spanish_conquest_of_the_Muisca": [
+"Event",
+"MilitaryConflict",
+"SocietalEvent"
+],
+"Spanish–American_War": [
+"Event",
+"MilitaryConflict",
+"SocietalEvent"
+],
+"Spanish–Ottoman_wars": [
+"Event",
+"MilitaryConflict",
+"SocietalEvent"
+],
+"Spokane_Zephyr_FC": [
+"Agent",
+"Organisation",
+"SoccerClub",
+"SportsClub"
+],
+"Sporting_Club_Jacksonville_(women)": [
+"Agent",
+"Organisation",
+"SoccerClub",
+"SportsClub"
+],
+"Sports_Odisha": [
+"Agent",
+"Organisation",
+"SoccerClub",
+"SportsClub"
+],
+"Sports_commentator": [
+"PersonFunction",
+"Profession"
+],
+"Sports_journalism": [],
+"Spouse_of_the_prime_minister_of_the_United_Kingdom": [],
+"Sri_Lanka": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"St._Louis": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Stanford_University": [
+"Agent",
+"EducationalInstitution",
+"Organisation",
+"University"
+],
+"Strictly_Come_Dancing": [
+"TelevisionShow",
+"Work"
+],
+"Suffolk_University_Law_School": [
+"Agent",
+"EducationalInstitution",
+"Organisation",
+"School"
+],
+"Suffragette": [
+"Agent",
+"Ideology",
+"Organisation"
+],
+"Sunflower_State_FC": [
+"Agent",
+"Organisation",
+"SoccerClub",
+"SportsClub"
+],
+"Surrealism": [],
+"Sweden": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"Switzerland": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace",
+"State"
+],
+"Sydney": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Synthesizer": [],
+"Syracuse_University": [
+"Agent",
+"EducationalInstitution",
+"Organisation",
+"University"
+],
+"Syria": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"São_Paulo": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement",
+"Town"
+],
+"São_Paulo_(state)": [
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Taejo_of_Goryeo": [
+"Animal",
+"Eukaryote",
+"Person",
+"Royalty",
+"Species"
+],
+"Taipei": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Taiwan": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"Taiwan_under_Japanese_rule": [
+"Country",
+"HistoricalPeriod",
+"Location",
+"Place",
+"PopulatedPlace",
+"TimePeriod"
+],
+"Tamil_Nadu": [
+"Settlement"
+],
+"Tampa_Bay_Sun_FC": [
+"Agent",
+"Organisation",
+"SoccerClub",
+"SportsClub"
+],
+"Tanganyika_Territory": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"Tatort": [
+"TelevisionShow",
+"Work"
+],
+"Taxonomy_(biology)": [
+"AcademicSubject"
+],
+"Tbilisi": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Tbilisi_State_University": [
+"Agent",
+"EducationalInstitution",
+"Organisation",
+"University"
+],
+"Teacher": [
+"PersonFunction",
+"Profession"
+],
+"Tehran": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Tel_Aviv": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Television_actor": [
+"PersonFunction",
+"Profession"
+],
+"Television_director": [
+"PersonFunction",
+"Profession"
+],
+"Television_personality": [],
+"Television_presenter": [],
+"Television_producer": [
+"PersonFunction",
+"Profession"
+],
+"Telugu_Desam_Party": [
+"Agent",
+"Organisation",
+"PoliticalParty"
+],
+"Ten_Years'_War": [
+"Event",
+"MilitaryConflict",
+"SocietalEvent"
+],
+"Tenchijin": [
+"TelevisionShow",
+"Work"
+],
+"Terengganu": [
+"Settlement"
+],
+"Terrorism_in_Bangladesh": [
+"Event",
+"MilitaryConflict",
+"SocietalEvent"
+],
+"Terrorism_in_France": [
+"Event",
+"MilitaryConflict",
+"SocietalEvent"
+],
+"Texas": [
+"AdministrativeRegion",
+"Location",
+"Place",
+"PopulatedPlace",
+"Region"
+],
+"Thailand": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"The_100_Scariest_Movie_Moments": [
+"TelevisionShow",
+"Work"
+],
+"The_Adventures_of_Sam": [
+"TelevisionShow",
+"Work"
+],
+"The_Americans": [
+"TelevisionShow",
+"Work"
+],
+"The_Auntie_from_Chicago": [
+"Film",
+"Work"
+],
+"The_Bahamas": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"The_Barren_Zone__The_Waste_Land__1": [
+"TelevisionShow",
+"Work"
+],
+"The_Big_Bang_Theory": [
+"TelevisionShow",
+"Work"
+],
+"The_Border_(2008_TV_series)": [
+"TelevisionShow",
+"Work"
+],
+"The_Chess_Players_(film)": [
+"Film",
+"Work"
+],
+"The_Cong-Viettel_FC": [
+"Agent",
+"Organisation",
+"SoccerClub",
+"SportsClub"
+],
+"The_Dead_(1987_film)": [
+"Film",
+"Work"
+],
+"The_Even_Stevens_Movie": [
+"TelevisionShow",
+"Work"
+],
+"The_Flight_of_the_Phoenix_(1965_film)": [
+"Film",
+"Work"
+],
+"The_Fox_and_the_Hound": [
+"Film",
+"Work"
+],
+"The_Good,_the_Bad_and_the_Ugly": [
+"Film",
+"Work"
+],
+"The_Good_Wife": [
+"TelevisionShow",
+"Work"
+],
+"The_Holocaust": [],
+"The_Lawrence_Welk_Show": [
+"TelevisionShow",
+"Work"
+],
+"The_Lost_Islands": [
+"TelevisionShow",
+"Work"
+],
+"The_Mortal_Instruments:_City_of_Bones": [
+"Film",
+"Work"
+],
+"The_Office_(American_TV_series)": [
+"TelevisionShow",
+"Work"
+],
+"The_Phantom_of_the_Opera_(1986_musical)": [
+"Musical",
+"MusicalWork",
+"Work"
+],
+"The_Republicans_(France)": [
+"Agent",
+"Organisation",
+"PoliticalParty"
+],
+"The_Thick_of_It": [
+"TelevisionShow",
+"Work"
+],
+"The_Walking_Dead_(TV_series)": [
+"TelevisionShow",
+"Work"
+],
+"The_Wire": [
+"TelevisionShow",
+"Work"
+],
+"Theatre_director": [
+"PersonFunction",
+"Profession"
+],
+"Theologian": [
+"PersonFunction",
+"Profession"
+],
+"Thirteen_Colonies": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"Thirty_Years'_War": [
+"Event",
+"MilitaryConflict",
+"SocietalEvent"
+],
+"Thomas_Howard,_1st_Earl_of_Suffolk": [
+"Animal",
+"Eukaryote",
+"Person",
+"Politician",
+"Species"
+],
+"Those_Magnificent_Men_in_Their_Flying_Machines": [
+"Film",
+"Work"
+],
+"Three_Kingdoms_(TV_series)": [
+"TelevisionShow",
+"Work"
+],
+"Thrissur_district": [
+"AdministrativeRegion",
+"Location",
+"Place",
+"PopulatedPlace",
+"Region"
+],
+"Thundering_Fleas": [
+"Film",
+"Work"
+],
+"Tibet_(1912–1951)": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"Tibetan_Buddhism": [],
+"TikTok": [
+"Agent",
+"Company",
+"Organisation",
+"Software",
+"Work"
+],
+"Time_Team": [
+"TelevisionShow",
+"Work"
+],
+"Tinsel_(TV_series)": [
+"TelevisionShow",
+"Work"
+],
+"Tirana": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Tokugawa_Ieyasu": [
+"Animal",
+"Eukaryote",
+"Person",
+"Politician",
+"Species"
+],
+"Tokyo": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Toronto": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Trade_union": [],
+"Trade_unionist": [],
+"Trailer_Park_Boys": [
+"TelevisionShow",
+"Work"
+],
+"Trinamool_Congress": [
+"Agent",
+"Organisation",
+"PoliticalParty"
+],
+"Trinity_(British_TV_series)": [
+"TelevisionShow",
+"Work"
+],
+"Trinity_College,_Cambridge": [
+"Agent",
+"EducationalInstitution",
+"Organisation",
+"University"
+],
+"Trinity_College_Dublin": [
+"Agent",
+"College",
+"EducationalInstitution",
+"Non-ProfitOrganisation",
+"Organisation"
+],
+"Trondheim_Jazz_Orchestra": [
+"Agent",
+"Band",
+"Group",
+"Organisation"
+],
+"True_Blood": [
+"TelevisionShow",
+"Work"
+],
+"Turkey": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"Turkey–Islamic_State_conflict": [
+"Event",
+"MilitaryConflict",
+"SocietalEvent"
+],
+"Turkish_Basketball_Cup": [
+"Agent",
+"Organisation",
+"SportsLeague"
+],
+"Turkish_people": [
+"EthnicGroup",
+"Population"
+],
+"Twin_Peaks": [
+"TelevisionShow",
+"Work"
+],
+"Twin_Peaks:_The_Missing_Pieces": [
+"Film",
+"Work"
+],
+"Two_Tars": [
+"Film",
+"Work"
+],
+"Typography": [],
+"Târgu_Mureș": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement",
+"Town"
+],
+"UMNO": [
+"Agent",
+"Organisation",
+"PoliticalParty"
+],
+"USSR_State_Prize": [
+"Award"
+],
+"Uganda": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"Ukraine": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"Ukrainian_Soviet_Socialist_Republic": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"Ukulele": [],
+"Ulster_Unionist_Party": [
+"Agent",
+"Organisation",
+"PoliticalParty"
+],
+"Unforgettable_(American_TV_series)": [
+"TelevisionShow",
+"Work"
+],
+"Union_for_a_Popular_Movement": [
+"Agent",
+"Organisation",
+"PoliticalParty"
+],
+"United_Kingdom": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"United_Kingdom_of_Great_Britain_and_Ireland": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"United_National_Party": [
+"Agent",
+"Organisation",
+"PoliticalParty"
+],
+"United_Russia": [
+"Agent",
+"Organisation",
+"PoliticalParty"
+],
+"United_States": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"Universiti_Malaya": [
+"Agent",
+"EducationalInstitution",
+"Organisation",
+"University"
+],
+"University_Athletic_Association_of_the_Philippines": [
+"Agent",
+"Organisation",
+"SportsLeague"
+],
+"University_College_Dublin": [
+"Agent",
+"Organisation"
+],
+"University_College_London": [
+"Agent",
+"EducationalInstitution",
+"Organisation",
+"University"
+],
+"University_at_Buffalo": [],
+"University_of_Amsterdam": [
+"Agent",
+"EducationalInstitution",
+"Organisation",
+"University"
+],
+"University_of_Belgrade": [
+"Agent",
+"EducationalInstitution",
+"Organisation",
+"University"
+],
+"University_of_Birmingham": [],
+"University_of_British_Columbia": [
+"Agent",
+"EducationalInstitution",
+"Organisation",
+"University"
+],
+"University_of_Buenos_Aires": [
+"Agent",
+"EducationalInstitution",
+"Organisation",
+"University"
+],
+"University_of_Calcutta": [
+"Agent",
+"EducationalInstitution",
+"Organisation",
+"University"
+],
+"University_of_California,_Los_Angeles": [
+"Agent",
+"EducationalInstitution",
+"Organisation",
+"University"
+],
+"University_of_California_College_of_the_Law,_San_Francisco": [
+"Agent",
+"EducationalInstitution",
+"Organisation",
+"University"
+],
+"University_of_Cambridge": [
+"Agent",
+"EducationalInstitution",
+"Organisation",
+"University"
+],
+"University_of_Chicago": [
+"University"
+],
+"University_of_Chile": [
+"Agent",
+"EducationalInstitution",
+"Organisation",
+"University"
+],
+"University_of_Connecticut": [],
+"University_of_Dhaka": [
+"Agent",
+"EducationalInstitution",
+"Organisation",
+"University"
+],
+"University_of_Edinburgh": [
+"Agent",
+"EducationalInstitution",
+"Organisation",
+"University"
+],
+"University_of_Essex": [
+"Agent",
+"EducationalInstitution",
+"Organisation",
+"University"
+],
+"University_of_Florida": [
+"University"
+],
+"University_of_Galway": [
+"Agent",
+"EducationalInstitution",
+"Non-ProfitOrganisation",
+"Organisation",
+"University"
+],
+"University_of_Ghana": [
+"Agent",
+"EducationalInstitution",
+"Organisation",
+"University"
+],
+"University_of_Glasgow": [
+"Agent",
+"EducationalInstitution",
+"Organisation",
+"University"
+],
+"University_of_Hull": [
+"Agent",
+"EducationalInstitution",
+"Organisation",
+"University"
+],
+"University_of_Ibadan": [
+"Agent",
+"EducationalInstitution",
+"Organisation",
+"University"
+],
+"University_of_Illinois_Urbana-Champaign": [
+"Agent",
+"EducationalInstitution",
+"Organisation",
+"University"
+],
+"University_of_Kashmir": [
+"Agent",
+"EducationalInstitution",
+"Organisation",
+"University"
+],
+"University_of_Lagos": [
+"Agent",
+"EducationalInstitution",
+"Organisation",
+"University"
+],
+"University_of_London": [
+"Agent",
+"EducationalInstitution",
+"Organisation",
+"University"
+],
+"University_of_Lucknow": [
+"Agent",
+"EducationalInstitution",
+"Organisation",
+"University"
+],
+"University_of_Maiduguri": [
+"Agent",
+"EducationalInstitution",
+"Organisation",
+"University"
+],
+"University_of_Manchester": [
+"Agent",
+"EducationalInstitution",
+"Organisation",
+"University"
+],
+"University_of_Maryland,_College_Park": [
+"Agent",
+"EducationalInstitution",
+"Organisation",
+"University"
+],
+"University_of_Melbourne": [
+"Agent",
+"EducationalInstitution",
+"Organisation",
+"University"
+],
+"University_of_Michigan": [
+"Agent",
+"EducationalInstitution",
+"Organisation",
+"University"
+],
+"University_of_Minnesota": [
+"Agent",
+"EducationalInstitution",
+"Organisation",
+"University"
+],
+"University_of_New_Mexico": [
+"Agent",
+"EducationalInstitution",
+"Organisation",
+"University"
+],
+"University_of_North_Carolina_at_Chapel_Hill": [
+"Agent",
+"EducationalInstitution",
+"Organisation",
+"University"
+],
+"University_of_Notre_Dame": [
+"Agent",
+"EducationalInstitution",
+"Organisation",
+"University"
+],
+"University_of_Oklahoma": [
+"Agent",
+"EducationalInstitution",
+"Organisation",
+"University"
+],
+"University_of_Oxford": [
+"Agent",
+"EducationalInstitution",
+"Organisation",
+"University"
+],
+"University_of_Pennsylvania": [
+"Agent",
+"EducationalInstitution",
+"Organisation",
+"University"
+],
+"University_of_Puerto_Rico": [
+"Agent",
+"EducationalInstitution",
+"Organisation",
+"University"
+],
+"University_of_Puerto_Rico,_Río_Piedras_Campus": [
+"Agent",
+"EducationalInstitution",
+"Organisation",
+"University"
+],
+"University_of_Queensland": [
+"Agent",
+"EducationalInstitution",
+"Organisation",
+"University"
+],
+"University_of_Rajasthan": [
+"Agent",
+"EducationalInstitution",
+"Organisation",
+"University"
+],
+"University_of_Rajshahi": [
+"Agent",
+"EducationalInstitution",
+"Organisation",
+"University"
+],
+"University_of_Reading": [
+"Agent",
+"EducationalInstitution",
+"Organisation",
+"University"
+],
+"University_of_Southern_California": [
+"Agent",
+"EducationalInstitution",
+"Organisation",
+"University"
+],
+"University_of_St_Andrews": [
+"Agent",
+"EducationalInstitution",
+"Organisation",
+"University"
+],
+"University_of_Sussex": [
+"Agent",
+"EducationalInstitution",
+"Organisation",
+"University"
+],
+"University_of_Sydney": [
+"Agent",
+"EducationalInstitution",
+"Organisation",
+"University"
+],
+"University_of_Tehran": [
+"Agent",
+"EducationalInstitution",
+"Organisation",
+"University"
+],
+"University_of_Texas_at_Austin": [
+"Agent",
+"EducationalInstitution",
+"Organisation",
+"University"
+],
+"University_of_Tokyo": [
+"Agent",
+"EducationalInstitution",
+"Organisation",
+"University"
+],
+"University_of_Toronto": [
+"Agent",
+"EducationalInstitution",
+"Organisation",
+"University"
+],
+"University_of_Virginia": [
+"Agent",
+"EducationalInstitution",
+"Organisation",
+"University"
+],
+"University_of_Virginia_School_of_Law": [
+"Agent",
+"EducationalInstitution",
+"Organisation",
+"School"
+],
+"University_of_Wisconsin–Madison": [
+"Agent",
+"EducationalInstitution",
+"Organisation",
+"University"
+],
+"University_of_Zagreb": [
+"Agent",
+"EducationalInstitution",
+"Organisation",
+"University"
+],
+"University_of_the_Witwatersrand": [
+"Agent",
+"EducationalInstitution",
+"Organisation",
+"University"
+],
+"Urdu_poetry": [],
+"Utrecht_University": [
+"Agent",
+"EducationalInstitution",
+"Organisation",
+"University"
+],
+"Uttar_Pradesh": [
+"Settlement"
+],
+"Uzbekistan": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"Vancouver": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Vassar_College": [
+"Agent",
+"EducationalInstitution",
+"Organisation",
+"University"
+],
+"Vegetarianism": [],
+"Venezuela": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"Venezuelan_War_of_Independence": [
+"Event",
+"MilitaryConflict",
+"SocietalEvent"
+],
+"Venture_capital": [],
+"Verano_de_amor": [
+"TelevisionShow",
+"Work"
+],
+"Veronica_Mars": [
+"TelevisionShow",
+"Work"
+],
+"Victoria_(state)": [
+"AdministrativeRegion",
+"Location",
+"Place",
+"PopulatedPlace",
+"Region"
+],
+"Victoria_University_of_Wellington": [
+"Agent",
+"EducationalInstitution",
+"Organisation",
+"University"
+],
+"Video_art": [],
+"Vienna": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Vietnam": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"Violin": [],
+"Virginia": [
+"AdministrativeRegion",
+"Location",
+"Place",
+"PopulatedPlace",
+"Region"
+],
+"Virginia_Theological_Seminary": [
+"Agent",
+"EducationalInstitution",
+"Organisation",
+"University"
+],
+"Visual_arts": [
+"AcademicSubject"
+],
+"Visual_arts_in_Israel": [],
+"Viza_za_budućnost": [
+"TelevisionShow",
+"Work"
+],
+"Voice_acting_in_Japan": [
+"PersonFunction",
+"Profession"
+],
+"WNBA_Finals": [
+"Convention",
+"Event",
+"SocietalEvent"
+],
+"Warsaw": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Washington,_D.C.": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Washington_University_in_St._Louis": [
+"Agent",
+"EducationalInstitution",
+"Organisation",
+"University"
+],
+"Wayne_State_University": [],
+"Ways_to_Strength_and_Beauty": [
+"Film",
+"Work"
+],
+"Wellington": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"West_Bengal": [
+"Settlement"
+],
+"West_Germany": [
+"Country",
+"HistoricalPeriod",
+"Location",
+"Place",
+"PopulatedPlace",
+"TimePeriod"
+],
+"West_Virginia_University": [
+"Agent",
+"EducationalInstitution",
+"Organisation",
+"University"
+],
+"Western_Australian_Labor_Party": [
+"Agent",
+"Organisation",
+"PoliticalParty"
+],
+"Western_philosophy": [],
+"Whig_Party_(United_States)": [
+"Agent",
+"Organisation",
+"PoliticalParty"
+],
+"Who's_Singin'_Over_There?": [],
+"Williams_College": [
+"Agent",
+"EducationalInstitution",
+"Organisation",
+"University"
+],
+"Winners_&_Losers": [
+"TelevisionShow",
+"Work"
+],
+"Winnipeg": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Women's_Basketball_Coaches_Association": [
+"Agent",
+"Organisation"
+],
+"Women's_rights": [],
+"Woodland_Hills,_Los_Angeles": [
+"CityDistrict",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Workers'_Party_of_Korea": [
+"Agent",
+"Organisation",
+"PoliticalParty"
+],
+"World_War_I": [
+"Event",
+"HistoricalPeriod",
+"MilitaryConflict",
+"SocietalEvent",
+"TimePeriod"
+],
+"World_War_II": [
+"Event",
+"HistoricalPeriod",
+"MilitaryConflict",
+"SocietalEvent",
+"TimePeriod"
+],
+"World_War_II_in_Albania": [
+"Event",
+"MilitaryConflict",
+"SocietalEvent"
+],
+"Writer": [
+"PersonFunction",
+"Profession"
+],
+"Yale_Law_School": [
+"Agent",
+"EducationalInstitution",
+"Organisation",
+"School"
+],
+"Yale_University": [
+"Agent",
+"EducationalInstitution",
+"Organisation",
+"University"
+],
+"Yangon": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Yaoundé": [
+"City",
+"Location",
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"Yirrkala": [
+"AdministrativeRegion",
+"Location",
+"Place",
+"PopulatedPlace",
+"Region",
+"Settlement",
+"Town"
+],
+"Yoga_teacher_training": [],
+"Yorkshire": [
+"AdministrativeRegion",
+"HistoricalRegion",
+"Location",
+"Place",
+"PopulatedPlace",
+"Region"
+],
+"Yoshitsune_(TV_series)": [
+"TelevisionShow",
+"Work"
+],
+"Zakon_ljubavi": [
+"TelevisionShow",
+"Work"
+],
+"Zimbabwe": [
+"Country",
+"Location",
+"Place",
+"PopulatedPlace"
+],
+"École_nationale_d'administration": [
+"Agent",
+"EducationalInstitution",
+"Organisation",
+"University"
+],
+"École_normale_supérieure_(Paris)": [
+"Agent",
+"Organisation",
+"University"
+],
+"Úrvalsdeild_karla_(basketball)": [
+"Agent",
+"Organisation",
+"SportsLeague"
+],
+"Úrvalsdeild_kvenna_(basketball)": [
+"Agent",
+"Organisation",
+"SportsLeague"
+]
+},
+"range": {
+"Artist": null,
+"BasketballPlayer": null,
+"Person": null,
+"activeYearsEndDate": null,
+"activeYearsEndYear": null,
+"activeYearsStartYear": null,
+"almaMater": "EducationalInstitution",
+"award": "Award",
+"bandMember": "Person",
+"battle": "MilitaryConflict",
+"birthDate": null,
+"birthPlace": "Place",
+"birthYear": null,
+"child": "Person",
+"coach": "Person",
+"commander": "Person",
+"country": "Country",
+"deathCause": null,
+"deathDate": null,
+"deathPlace": "Place",
+"deathYear": null,
+"education": null,
+"field": null,
+"genre": "Genre",
+"height": null,
+"hometown": "Settlement",
+"influenced": null,
+"influencedBy": null,
+"instrument": "Instrument",
+"knownFor": null,
+"league": "SportsLeague",
+"movement": null,
+"nationality": "Country",
+"occupation": "PersonFunction",
+"parent": "Person",
+"party": "PoliticalParty",
+"profession": null,
+"recordLabel": "RecordLabel",
+"region": "Place",
+"religion": null,
+"residence": "Place",
+"spouse": "Person",
+"starring": "Actor",
+"stateOfOrigin": "Country",
+"successor": null,
+"team": "SportsTeam"
+},
+"superclasses": {
+"AcademicSubject": [
+"TopicalConcept"
+],
+"Actor": [
+"Animal",
+"Artist",
+"Eukaryote",
+"Person",
+"Species"
+],
+"AdministrativeRegion": [
+"Place",
+"PopulatedPlace",
+"Region"
+],
+"Agent": [],
+"Animal": [
+"Eukaryote",
+"Species"
+],
+"ArchitecturalStructure": [],
+"Athlete": [
+"Animal",
+"Eukaryote",
+"Person",
+"Species"
+],
+"Award": [],
+"Band": [
+"Agent",
+"Group",
+"Organisation"
+],
+"BasketballLeague": [
+"Agent",
+"Organisation",
+"SportsLeague"
+],
+"Building": [
+"ArchitecturalStructure"
+],
+"Cemetery": [
+"Place"
+],
+"Church": [
+"ArchitecturalStructure",
+"Building",
+"ReligiousBuilding"
+],
+"City": [
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"CityDistrict": [
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"College": [
+"Agent",
+"EducationalInstitution",
+"Organisation"
+],
+"Company": [
+"Agent",
+"Organisation"
+],
+"Convention": [
+"Event",
+"SocietalEvent"
+],
+"Country": [
+"Place",
+"PopulatedPlace"
+],
+"CricketTeam": [
+"Agent",
+"Organisation",
+"SportsTeam"
+],
+"Disease": [],
+"Economist": [
+"Animal",
+"Eukaryote",
+"Person",
+"Species"
+],
+"EducationalInstitution": [
+"Agent",
+"Organisation"
+],
+"EthnicGroup": [],
+"Eukaryote": [
+"Species"
+],
+"Event": [],
+"FigureSkater": [
+"Animal",
+"Athlete",
+"Eukaryote",
+"Person",
+"Species",
+"WinterSportPlayer"
+],
+"Film": [
+"Work"
+],
+"Genre": [
+"TopicalConcept"
+],
+"GovernmentAgency": [
+"Agent",
+"Organisation"
+],
+"Group": [
+"Agent",
+"Organisation"
+],
+"HistoricBuilding": [
+"ArchitecturalStructure",
+"Building"
+],
+"HistoricPlace": [
+"Place"
+],
+"HistoricalPeriod": [
+"TimePeriod"
+],
+"HistoricalRegion": [
+"Place",
+"PopulatedPlace",
+"Region"
+],
+"IceHockeyLeague": [
+"Agent",
+"Organisation",
+"SportsLeague"
+],
+"Ideology": [
+"TopicalConcept"
+],
+"Infrastructure": [
+"ArchitecturalStructure"
+],
+"Instrument": [
+"Device"
+],
+"Island": [
+"Place",
+"PopulatedPlace"
+],
+"Locality": [
+"Place",
+"PopulatedPlace"
+],
+"Location": [],
+"MilitaryConflict": [
+"Event",
+"SocietalEvent"
+],
+"Monument": [
+"ArchitecturalStructure"
+],
+"Mountain": [
+"NaturalPlace",
+"Place"
+],
+"Museum": [
+"ArchitecturalStructure",
+"Building"
+],
+"MusicGenre": [
+"Genre",
+"TopicalConcept"
+],
+"Musical": [
+"MusicalWork",
+"Work"
+],
+"MusicalWork": [
+"Work"
+],
+"NaturalPlace": [
+"Place"
+],
+"Noble": [
+"Animal",
+"Eukaryote",
+"Person",
+"Species"
+],
+"Non-ProfitOrganisation": [
+"Agent",
+"Organisation"
+],
+"Organisation": [
+"Agent"
+],
+"Person": [
+"Animal",
+"Eukaryote",
+"Species"
+],
+"PersonFunction": [],
+"Philosopher": [
+"Animal",
+"Eukaryote",
+"Person",
+"Species"
+],
+"Place": [],
+"PoliticalParty": [
+"Agent",
+"Organisation"
+],
+"Politician": [
+"Animal",
+"Eukaryote",
+"Person",
+"Species"
+],
+"PopulatedPlace": [
+"Place"
+],
+"Population": [],
+"Profession": [
+"PersonFunction"
+],
+"ProtectedArea": [
+"Place"
+],
+"RadioProgram": [
+"Work"
+],
+"RecordLabel": [
+"Agent",
+"Company",
+"Organisation"
+],
+"Region": [
+"Place",
+"PopulatedPlace"
+],
+"Religious": [
+"Animal",
+"Eukaryote",
+"Person",
+"Species"
+],
+"ReligiousBuilding": [
+"ArchitecturalStructure",
+"Building"
+],
+"Road": [
+"ArchitecturalStructure",
+"Infrastructure",
+"RouteOfTransportation"
+],
+"RouteOfTransportation": [
+"ArchitecturalStructure",
+"Infrastructure"
+],
+"Royalty": [
+"Animal",
+"Eukaryote",
+"Person",
+"Species"
+],
+"School": [
+"Agent",
+"EducationalInstitution",
+"Organisation"
+],
+"Settlement": [
+"Place",
+"PopulatedPlace"
+],
+"SoccerClub": [
+"Agent",
+"Organisation",
+"SportsClub"
+],
+"SocietalEvent": [
+"Event"
+],
+"Software": [
+"Work"
+],
+"Species": [],
+"SportsClub": [
+"Agent",
+"Organisation"
+],
+"SportsLeague": [
+"Agent",
+"Organisation"
+],
+"SportsTeam": [
+"Agent",
+"Organisation"
+],
+"SportsTeamMember": [
+"Animal",
+"Eukaryote",
+"OrganisationMember",
+"Person",
+"Species"
+],
+"State": [
+"Place",
+"PopulatedPlace"
+],
+"TelevisionShow": [
+"Work"
+],
+"TimePeriod": [],
+"TopicalConcept": [],
+"Town": [
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"University": [
+"Agent",
+"EducationalInstitution",
+"Organisation"
+],
+"Village": [
+"Place",
+"PopulatedPlace",
+"Settlement"
+],
+"WinterSportPlayer": [
+"Animal",
+"Athlete",
+"Eukaryote",
+"Person",
+"Species"
+],
+"Work": []
+}
+}

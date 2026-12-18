@@ -1,0 +1,35 @@
+# DBpedia slice of base query birthplace__licata (experiments/complexity-5), fetched 2026-11-16: 12 IRIs named in 10 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbp: <http://dbpedia.org/property/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:birthDate rdfs:label "birth date"@en .
+
+dbo:birthPlace rdfs:label "birth place"@en .
+
+dbo:deathDate rdfs:label "death date"@en .
+
+dbo:deathPlace rdfs:label "death place"@en .
+
+dbo:nationality rdfs:label "nationality"@en ;
+    rdfs:domain dbo:Person .
+
+dbo:occupation rdfs:label "occupation"@en .
+
+dbr:Salvatore_Todaro_\(mobster\) a dbo:Person ;
+    rdfs:label "Salvatore Todaro (mobster)"@en ;
+    dbo:birthPlace dbr:Licata ;
+    dbo:deathPlace dbr:Cleveland ;
+    dbp:birthPlace dbr:Licata .
+
+dbr:Cleveland rdfs:label "Cleveland"@en .
+
+dbr:Italy rdfs:label "Italy"@en .
+
+dbo:Person rdfs:label "person"@en .
+
+dbr:Licata rdfs:label "Licata"@en ;
+    dbo:country dbr:Italy .
+

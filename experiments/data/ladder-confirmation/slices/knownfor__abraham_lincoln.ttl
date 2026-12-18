@@ -1,0 +1,30 @@
+# DBpedia slice of base query knownfor__abraham_lincoln (experiments/complexity-5), fetched 2026-11-16: 11 IRIs named in 8 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:birthDate rdfs:label "birth date"@en .
+
+dbo:birthYear rdfs:label "birth year"@en ;
+    rdfs:domain dbo:Person .
+
+dbo:deathDate rdfs:label "death date"@en .
+
+dbo:deathPlace rdfs:label "death place"@en .
+
+dbo:knownFor rdfs:label "known for"@en .
+
+dbo:occupation rdfs:label "occupation"@en .
+
+<http://dbpedia.org/resource/Lincoln's_New_Salem> rdfs:label "Lincoln's New Salem"@en .
+
+dbr:Ward_Hill_Lamon a dbo:Person ;
+    rdfs:label "Ward Hill Lamon"@en ;
+    dbo:knownFor dbr:Abraham_Lincoln .
+
+dbr:Abraham_Lincoln a dbo:Person ;
+    rdfs:label "Abraham Lincoln"@en .
+
+dbo:Person rdfs:label "person"@en .
+

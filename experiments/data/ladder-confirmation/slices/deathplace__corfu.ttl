@@ -1,0 +1,33 @@
+# DBpedia slice of base query deathplace__corfu (experiments/complexity-5), fetched 2026-11-16: 12 IRIs named in 10 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:birthDate rdfs:label "birth date"@en .
+
+dbo:birthPlace rdfs:label "birth place"@en .
+
+dbo:deathDate rdfs:label "death date"@en .
+
+dbo:deathPlace rdfs:label "death place"@en .
+
+dbo:nationality rdfs:label "nationality"@en ;
+    rdfs:domain dbo:Person .
+
+dbo:occupation rdfs:label "occupation"@en .
+
+dbr:Carl_Ludwig_Sprenger a dbo:Person ;
+    rdfs:label "Carl Ludwig Sprenger"@en ;
+    dbo:deathPlace dbr:Corfu .
+
+dbr:United_Kingdom rdfs:label "United Kingdom"@en .
+
+dbr:Corfu rdfs:label "Corfu"@en ;
+    dbo:country dbr:Greece ;
+    rdfs:seeAlso dbr:Greece .
+
+dbo:Person rdfs:label "person"@en .
+
+dbr:Greece rdfs:label "Greece"@en .
+

@@ -1,0 +1,30 @@
+# DBpedia slice of base query education__hebrew_university_of_jerusalem (experiments/complexity-5), fetched 2026-11-16: 9 IRIs named in 8 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbp: <http://dbpedia.org/property/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix ns1: <http://purl.org/linguistics/gold/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:birthDate rdfs:label "birth date"@en .
+
+dbo:birthPlace rdfs:label "birth place"@en .
+
+dbo:deathDate rdfs:label "death date"@en .
+
+dbo:education rdfs:label "education"@en ;
+    rdfs:domain dbo:Person .
+
+dbr:Moshe_Gueron a dbo:Person ;
+    rdfs:label "Moshe Gueron"@en ;
+    dbo:education dbr:Hebrew_University_of_Jerusalem ;
+    dbp:education dbr:Hebrew_University_of_Jerusalem .
+
+dbo:Person rdfs:label "person"@en .
+
+dbr:Hebrew_University_of_Jerusalem rdfs:label "Hebrew University of Jerusalem"@en ;
+    dbo:country dbr:Israel ;
+    ns1:hypernym dbr:Israel .
+
+dbr:Israel rdfs:label "Israel"@en .
+

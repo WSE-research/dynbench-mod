@@ -1,0 +1,33 @@
+# DBpedia slice of base query nationality__polish_people (experiments/complexity-5), fetched 2026-11-16: 10 IRIs named in 8 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbp: <http://dbpedia.org/property/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:birthDate rdfs:label "birth date"@en .
+
+dbo:birthPlace rdfs:label "birth place"@en .
+
+dbo:deathDate rdfs:label "death date"@en .
+
+dbo:nationality rdfs:label "nationality"@en ;
+    rdfs:domain dbo:Person .
+
+dbo:occupation rdfs:label "occupation"@en .
+
+dbr:Stefan_Kirtiklis a dbo:Person ;
+    rdfs:label "Stefan Kirtiklis"@en ;
+    dbo:nationality dbr:Polish_people ;
+    dbp:nationality dbr:Polish_people .
+
+dbo:Person rdfs:label "person"@en .
+
+dbr:Poland rdfs:label "Poland"@en ;
+    dbo:ethnicGroup dbr:Polish_people ;
+    dbp:demonym dbr:Polish_people .
+
+dbr:Polish_people rdfs:label "Polish people"@en ;
+    dbo:populationPlace dbr:Poland ;
+    rdfs:seeAlso dbr:Poland .
+

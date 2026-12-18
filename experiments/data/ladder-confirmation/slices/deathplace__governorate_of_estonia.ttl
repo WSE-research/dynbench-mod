@@ -1,0 +1,24 @@
+# DBpedia slice of base query deathplace__governorate_of_estonia (experiments/complexity-5), fetched 2026-11-15: 8 IRIs named in 6 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbp: <http://dbpedia.org/property/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:birthDate rdfs:label "birth date"@en .
+
+dbo:deathDate rdfs:label "death date"@en .
+
+dbo:deathPlace rdfs:label "death place"@en .
+
+dbo:occupation rdfs:label "occupation"@en .
+
+dbr:Johann_Friedrich_von_Brandt a dbo:Person ;
+    rdfs:label "Johann Friedrich von Brandt"@en ;
+    dbo:deathPlace dbr:Governorate_of_Estonia ;
+    dbp:deathPlace dbr:Governorate_of_Estonia .
+
+dbo:Person rdfs:label "person"@en .
+
+dbr:Governorate_of_Estonia rdfs:label "Governorate of Estonia"@en .
+

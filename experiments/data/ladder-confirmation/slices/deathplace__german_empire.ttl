@@ -1,0 +1,41 @@
+# DBpedia slice of base query deathplace__german_empire (experiments/complexity-5), fetched 2026-11-15: 12 IRIs named in 10 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbp: <http://dbpedia.org/property/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:birthDate rdfs:label "birth date"@en .
+
+dbo:birthPlace rdfs:label "birth place"@en .
+
+dbo:deathDate rdfs:label "death date"@en .
+
+dbo:deathPlace rdfs:label "death place"@en .
+
+dbo:nationality rdfs:label "nationality"@en ;
+    rdfs:domain dbo:Person .
+
+dbo:occupation rdfs:label "occupation"@en .
+
+dbr:Elsa_Neumann a dbo:Person ;
+    rdfs:label "Elsa Neumann"@en ;
+    dbo:birthPlace dbr:German_Empire ;
+    dbo:citizenship dbr:Germany ;
+    dbo:deathPlace dbr:German_Empire ;
+    dbo:nationality dbr:Germany ;
+    dbp:birthPlace dbr:German_Empire ;
+    dbp:citizenship dbr:Germany ;
+    dbp:deathPlace dbr:German_Empire ;
+    dbp:nationality dbr:Germany .
+
+dbr:Kingdom_of_Prussia rdfs:label "Kingdom of Prussia"@en ;
+    dbp:today dbr:Germany .
+
+dbo:Person rdfs:label "person"@en .
+
+dbr:German_Empire rdfs:label "German Empire"@en ;
+    rdfs:seeAlso dbr:Germany .
+
+dbr:Germany rdfs:label "Germany"@en .
+

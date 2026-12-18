@@ -1,0 +1,30 @@
+# DBpedia slice of base query award__sloan_research_fellowship (experiments/complexity-5), fetched 2026-11-13: 11 IRIs named in 11 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:award rdfs:label "award"@en .
+
+dbo:birthDate rdfs:label "birth date"@en .
+
+dbo:birthPlace rdfs:label "birth place"@en .
+
+dbo:deathDate rdfs:label "death date"@en .
+
+dbo:nationality rdfs:label "nationality"@en ;
+    rdfs:domain dbo:Person .
+
+dbr:China rdfs:label "China"@en .
+
+dbr:Harry_Kesten a dbo:Person ;
+    rdfs:label "Harry Kesten"@en ;
+    dbo:award dbr:Sloan_Research_Fellowship ;
+    dbo:deathPlace dbr:United_States .
+
+dbr:Sloan_Research_Fellowship rdfs:label "Sloan Research Fellowship"@en .
+
+dbr:United_States rdfs:label "United States"@en .
+
+dbo:Person rdfs:label "person"@en .
+

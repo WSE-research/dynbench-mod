@@ -1,0 +1,30 @@
+# DBpedia slice of base query award__institute_of_combinatorics_and_its_applications (experiments/complexity-5), fetched 2026-11-16: 11 IRIs named in 10 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:award rdfs:label "award"@en .
+
+dbo:birthDate rdfs:label "birth date"@en .
+
+dbo:birthPlace rdfs:label "birth place"@en .
+
+dbo:deathDate rdfs:label "death date"@en .
+
+dbo:nationality rdfs:label "nationality"@en ;
+    rdfs:domain dbo:Person .
+
+dbr:France rdfs:label "France"@en .
+
+dbr:Munich rdfs:label "Munich"@en .
+
+dbr:Peter_L._Hammer a dbo:Person ;
+    rdfs:label "Peter L. Hammer"@en ;
+    dbo:award dbr:Institute_of_Combinatorics_and_its_Applications .
+
+dbr:Institute_of_Combinatorics_and_its_Applications rdfs:label "Euler Medal"@en,
+        "Institute of Combinatorics and its Applications"@en .
+
+dbo:Person rdfs:label "person"@en .
+

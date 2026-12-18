@@ -1,0 +1,34 @@
+# DBpedia slice of base query knownfor__formula_one (experiments/complexity-5), fetched 2026-11-15: 13 IRIs named in 10 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:birthDate rdfs:label "birth date"@en .
+
+dbo:birthPlace rdfs:label "birth place"@en .
+
+dbo:birthYear rdfs:label "birth year"@en ;
+    rdfs:domain dbo:Person .
+
+dbo:deathDate rdfs:label "death date"@en .
+
+dbo:knownFor rdfs:label "known for"@en .
+
+dbo:nationality rdfs:label "nationality"@en ;
+    rdfs:domain dbo:Person .
+
+dbo:occupation rdfs:label "occupation"@en .
+
+dbr:Ashow rdfs:label "Ashow"@en .
+
+dbr:Australia rdfs:label "Australia"@en .
+
+dbr:Len_Terry a dbo:Person ;
+    rdfs:label "Len Terry"@en ;
+    dbo:knownFor dbr:Formula_One .
+
+dbr:Formula_One rdfs:label "Formula One"@en .
+
+dbo:Person rdfs:label "person"@en .
+

@@ -1,0 +1,29 @@
+# DBpedia slice of base query movement__hard_edge_painting (experiments/complexity-5), fetched 2026-11-13: 10 IRIs named in 8 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbp: <http://dbpedia.org/property/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:award rdfs:label "award"@en .
+
+dbo:birthDate rdfs:label "birth date"@en .
+
+dbo:birthPlace rdfs:label "birth place"@en .
+
+dbo:deathDate rdfs:label "death date"@en .
+
+dbo:movement rdfs:label "movement"@en .
+
+dbo:Person rdfs:label "person"@en .
+
+dbr:Chicago rdfs:label "Chicago"@en .
+
+dbr:Hard-edge_painting rdfs:label "Hard-edge painting"@en ;
+    dbp:majorfigures dbr:Helen_Lundeberg .
+
+dbr:Helen_Lundeberg a dbo:Person ;
+    rdfs:label "Helen Lundeberg"@en ;
+    dbo:birthPlace dbr:Chicago ;
+    dbo:movement dbr:Hard-edge_painting .
+

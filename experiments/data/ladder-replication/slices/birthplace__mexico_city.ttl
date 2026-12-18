@@ -1,0 +1,23 @@
+# DBpedia slice of base query birthplace__mexico_city (experiments/complexity-5), fetched 2026-11-13: 8 IRIs named in 7 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:birthDate rdfs:label "birth date"@en .
+
+dbo:birthPlace rdfs:label "birth place"@en .
+
+dbo:deathDate rdfs:label "death date"@en .
+
+dbo:team rdfs:label "team"@en .
+
+dbr:Luis_Enrique_Mercado a dbo:Person ;
+    rdfs:label "Luis Enrique Mercado"@en ;
+    dbo:birthPlace dbr:Mexico_City ;
+    dbo:deathPlace dbr:Mexico_City .
+
+dbo:Person rdfs:label "person"@en .
+
+dbr:Mexico_City rdfs:label "Mexico City"@en .
+

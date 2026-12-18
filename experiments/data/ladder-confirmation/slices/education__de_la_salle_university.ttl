@@ -1,0 +1,36 @@
+# DBpedia slice of base query education__de_la_salle_university (experiments/complexity-5), fetched 2026-11-16: 11 IRIs named in 8 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbp: <http://dbpedia.org/property/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:birthDate rdfs:label "birth date"@en .
+
+dbo:birthPlace rdfs:label "birth place"@en .
+
+dbo:deathDate rdfs:label "death date"@en .
+
+dbo:education rdfs:label "education"@en ;
+    rdfs:domain dbo:Person .
+
+dbo:nationality rdfs:label "nationality"@en ;
+    rdfs:domain dbo:Person .
+
+dbr:Jesse_Robredo a dbo:Person ;
+    rdfs:label "Jesse Robredo"@en ;
+    dbo:education dbr:De_La_Salle_University .
+
+dbr:De_La_Salle_University rdfs:label "De La Salle University"@en ;
+    rdfs:seeAlso dbr:Philippines .
+
+dbr:Manila rdfs:label "Manila"@en ;
+    dbo:country dbr:Philippines ;
+    rdfs:seeAlso dbr:Philippines .
+
+dbo:Person rdfs:label "person"@en .
+
+dbr:Philippines rdfs:label "Philippines"@en ;
+    dbo:capital dbr:Manila ;
+    dbp:capital dbr:Manila .
+

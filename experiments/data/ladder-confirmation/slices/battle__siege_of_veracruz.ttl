@@ -1,0 +1,16 @@
+# DBpedia slice of base query battle__siege_of_veracruz (experiments/complexity-5), fetched 2026-11-16: 6 IRIs named in 4 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:Person rdfs:label "person"@en .
+
+dbo:battle rdfs:label "battle"@en .
+
+dbo:occupation rdfs:label "occupation"@en .
+
+dbr:Dakota_Territory rdfs:label "Dakota Territory"@en .
+
+dbr:Siege_of_Veracruz rdfs:label "Siege of Veracruz"@en .
+

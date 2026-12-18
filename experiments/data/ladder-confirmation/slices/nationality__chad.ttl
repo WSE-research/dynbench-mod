@@ -1,0 +1,34 @@
+# DBpedia slice of base query nationality__chad (experiments/complexity-5), fetched 2026-11-16: 9 IRIs named in 8 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbp: <http://dbpedia.org/property/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:birthDate rdfs:label "birth date"@en .
+
+dbo:deathDate rdfs:label "death date"@en .
+
+dbo:deathPlace rdfs:label "death place"@en .
+
+dbo:nationality rdfs:label "nationality"@en ;
+    rdfs:domain dbo:Person .
+
+dbr:Routouang_Yoma_Golom a dbo:Person ;
+    rdfs:label "Routouang Yoma Golom"@en ;
+    dbo:deathPlace dbr:Chad,
+        <http://dbpedia.org/resource/N'Djamena> ;
+    dbo:nationality dbr:Chad ;
+    dbp:deathPlace dbr:Chad,
+        <http://dbpedia.org/resource/N'Djamena> ;
+    dbp:nationality dbr:Chad .
+
+dbo:Person rdfs:label "person"@en .
+
+<http://dbpedia.org/resource/N'Djamena> rdfs:label "N'Djamena"@en ;
+    dbo:country dbr:Chad .
+
+dbr:Chad rdfs:label "Chad"@en ;
+    dbo:capital <http://dbpedia.org/resource/N'Djamena> ;
+    dbp:capital <http://dbpedia.org/resource/N'Djamena> .
+

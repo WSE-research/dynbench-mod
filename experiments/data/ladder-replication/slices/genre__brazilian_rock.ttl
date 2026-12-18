@@ -1,0 +1,29 @@
+# DBpedia slice of base query genre__brazilian_rock (experiments/complexity-5), fetched 2026-11-13: 10 IRIs named in 9 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbp: <http://dbpedia.org/property/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:birthDate rdfs:label "birth date"@en .
+
+dbo:birthPlace rdfs:label "birth place"@en .
+
+dbo:deathDate rdfs:label "death date"@en .
+
+dbo:genre rdfs:label "genre"@en .
+
+dbo:instrument rdfs:label "instrument"@en ;
+    rdfs:domain dbo:Artist .
+
+dbr:Reginaldo_Rossi a dbo:Artist ;
+    rdfs:label "Reginaldo Rossi"@en ;
+    dbo:genre dbr:Brazilian_rock ;
+    dbp:genre dbr:Brazilian_rock .
+
+dbr:São_Paulo rdfs:label "São Paulo"@en .
+
+dbo:Artist rdfs:label "artist"@en .
+
+dbr:Brazilian_rock rdfs:label "Brazilian rock"@en .
+

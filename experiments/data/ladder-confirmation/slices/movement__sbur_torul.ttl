@@ -1,0 +1,39 @@
+# DBpedia slice of base query movement__sbur_torul (experiments/complexity-5), fetched 2026-11-16: 14 IRIs named in 8 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbp: <http://dbpedia.org/property/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:activeYearsEndYear rdfs:label "active years end year"@en .
+
+dbo:activeYearsStartYear rdfs:label "active years start year"@en .
+
+dbo:birthDate rdfs:label "birth date"@en .
+
+dbo:birthPlace rdfs:label "birth place"@en .
+
+dbo:deathDate rdfs:label "death date"@en .
+
+dbo:deathPlace rdfs:label "death place"@en .
+
+dbo:genre rdfs:label "genre"@en .
+
+dbo:movement rdfs:label "movement"@en .
+
+dbr:Kingdom_of_Romania rdfs:label "Kingdom of Romania"@en ;
+    dbp:eventEnd dbr:Socialist_Republic_of_Romania .
+
+dbr:Ludovic_Dauș a dbo:Person ;
+    rdfs:label "Ludovic Dauș"@en ;
+    dbo:deathPlace dbr:Socialist_Republic_of_Romania ;
+    dbo:movement dbr:Sburătorul ;
+    dbp:deathPlace dbr:Socialist_Republic_of_Romania ;
+    dbp:movement dbr:Sburătorul .
+
+dbo:Person rdfs:label "person"@en .
+
+dbr:Sburătorul rdfs:label "Sburătorul"@en .
+
+dbr:Socialist_Republic_of_Romania rdfs:label "Socialist Republic of Romania"@en .
+

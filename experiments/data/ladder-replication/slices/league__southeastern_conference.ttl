@@ -1,0 +1,20 @@
+# DBpedia slice of base query league__southeastern_conference (experiments/complexity-5), fetched 2026-11-13: 8 IRIs named in 8 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:Person rdfs:label "person"@en .
+
+dbo:award rdfs:label "award"@en .
+
+dbo:birthDate rdfs:label "birth date"@en .
+
+dbo:birthPlace rdfs:label "birth place"@en .
+
+dbo:league rdfs:label "league"@en .
+
+dbr:Cleveland rdfs:label "Cleveland"@en .
+
+dbr:Southeastern_Conference rdfs:label "Southeastern Conference"@en .
+

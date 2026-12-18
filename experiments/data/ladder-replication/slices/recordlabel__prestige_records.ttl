@@ -1,0 +1,33 @@
+# DBpedia slice of base query recordlabel__prestige_records (experiments/complexity-5), fetched 2026-11-13: 12 IRIs named in 9 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbp: <http://dbpedia.org/property/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:birthDate rdfs:label "birth date"@en .
+
+dbo:birthPlace rdfs:label "birth place"@en .
+
+dbo:deathDate rdfs:label "death date"@en .
+
+dbo:deathPlace rdfs:label "death place"@en .
+
+dbo:genre rdfs:label "genre"@en .
+
+dbo:recordLabel rdfs:label "record label"@en .
+
+dbr:Philadelphia rdfs:label "Philadelphia"@en .
+
+dbr:Tal_Farlow a dbo:Artist ;
+    rdfs:label "Tal Farlow"@en ;
+    dbo:recordLabel dbr:Prestige_Records ;
+    dbp:label dbr:Prestige_Records .
+
+dbo:Artist rdfs:label "artist"@en .
+
+dbr:New_York_City rdfs:label "New York City"@en .
+
+dbr:Prestige_Records rdfs:label "Prestige Records"@en ;
+    dbp:location dbr:New_York_City .
+

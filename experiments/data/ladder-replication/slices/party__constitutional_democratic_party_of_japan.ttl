@@ -1,0 +1,27 @@
+# DBpedia slice of base query party__constitutional_democratic_party_of_japan (experiments/complexity-5), fetched 2026-11-13: 9 IRIs named in 9 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbp: <http://dbpedia.org/property/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:birthDate rdfs:label "birth date"@en .
+
+dbo:birthPlace rdfs:label "birth place"@en .
+
+dbo:deathDate rdfs:label "death date"@en .
+
+dbo:party rdfs:label "party"@en .
+
+dbr:Giichi_Tsunoda a dbo:Person ;
+    rdfs:label "Giichi Tsunoda"@en ;
+    dbo:party dbr:Constitutional_Democratic_Party_of_Japan ;
+    dbp:otherparty dbr:Constitutional_Democratic_Party_of_Japan .
+
+dbr:Japan rdfs:label "Japan"@en .
+
+dbo:Person rdfs:label "person"@en .
+
+dbr:Constitutional_Democratic_Party_of_Japan rdfs:label "Constitutional Democratic Party of Japan"@en,
+        "Constitutional Democratic Party of Japan (2017)"@en .
+

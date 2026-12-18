@@ -1,0 +1,22 @@
+# DBpedia slice of base query instrument__ableton (experiments/complexity-5), fetched 2026-11-16: 9 IRIs named in 7 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:Person rdfs:label "person"@en .
+
+dbo:activeYearsStartYear rdfs:label "active years start year"@en .
+
+dbo:birthPlace rdfs:label "birth place"@en .
+
+dbo:hometown rdfs:label "home town"@en .
+
+dbo:instrument rdfs:label "instrument"@en .
+
+dbr:Ableton rdfs:label "Ableton"@en .
+
+dbr:Akure rdfs:label "Akure"@en .
+
+dbr:Los_Angeles rdfs:label "Los Angeles"@en .
+

@@ -1,0 +1,33 @@
+# DBpedia slice of base query education__sydney_girls_high_school (experiments/complexity-5), fetched 2026-11-16: 11 IRIs named in 8 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbp: <http://dbpedia.org/property/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:birthDate rdfs:label "birth date"@en .
+
+dbo:birthPlace rdfs:label "birth place"@en .
+
+dbo:deathDate rdfs:label "death date"@en .
+
+dbo:deathPlace rdfs:label "death place"@en .
+
+dbo:education rdfs:label "education"@en ;
+    rdfs:domain dbo:Person .
+
+dbr:Mildred_Muscio a dbo:Person ;
+    rdfs:label "Mildred Muscio"@en ;
+    dbo:education dbr:Sydney_Girls_High_School ;
+    dbp:education dbr:Sydney_Girls_High_School .
+
+<http://dbpedia.org/resource/Mosman,_New_South_Wales> rdfs:label "Mosman"@en,
+        "Mosman, New South Wales"@en ;
+    dbo:country dbr:Australia .
+
+dbr:Australia rdfs:label "Australia"@en .
+
+dbo:Person rdfs:label "person"@en .
+
+dbr:Sydney_Girls_High_School rdfs:label "Sydney Girls High School"@en .
+

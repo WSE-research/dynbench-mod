@@ -1,0 +1,23 @@
+# DBpedia slice of base query residence__indianapolis (experiments/complexity-5), fetched 2026-11-16: 8 IRIs named in 6 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:birthDate rdfs:label "birth date"@en .
+
+dbo:deathDate rdfs:label "death date"@en .
+
+dbo:party rdfs:label "party"@en .
+
+dbo:residence rdfs:label "residence"@en ;
+    rdfs:domain dbo:Person .
+
+dbr:Gordon_St._Angelo a dbo:Person ;
+    rdfs:label "Gordon St. Angelo"@en ;
+    dbo:residence dbr:Indianapolis .
+
+dbr:Indianapolis rdfs:label "Indianapolis"@en .
+
+dbo:Person rdfs:label "person"@en .
+

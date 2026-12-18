@@ -1,0 +1,36 @@
+# DBpedia slice of base query residence__gangtok (experiments/complexity-5), fetched 2026-11-16: 10 IRIs named in 8 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbp: <http://dbpedia.org/property/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:birthDate rdfs:label "birth date"@en .
+
+dbo:birthPlace rdfs:label "birth place"@en .
+
+dbo:deathDate rdfs:label "death date"@en .
+
+dbo:party rdfs:label "party"@en .
+
+dbo:residence rdfs:label "residence"@en ;
+    rdfs:domain dbo:Person .
+
+dbr:Nar_Bahadur_Bhandari a dbo:Person ;
+    rdfs:label "Nar Bahadur Bhandari"@en ;
+    dbo:deathPlace dbr:India ;
+    dbo:nationality dbr:India ;
+    dbo:residence dbr:Gangtok,
+        dbr:India ;
+    dbp:deathPlace dbr:India ;
+    dbp:nationality dbr:India ;
+    dbp:residence dbr:Gangtok,
+        dbr:India .
+
+dbo:Person rdfs:label "person"@en .
+
+dbr:Gangtok rdfs:label "Gangtok"@en ;
+    dbo:country dbr:India .
+
+dbr:India rdfs:label "India"@en .
+

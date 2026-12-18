@@ -1,0 +1,34 @@
+# DBpedia slice of base query field__economic_theory (experiments/complexity-5), fetched 2026-11-16: 12 IRIs named in 10 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbp: <http://dbpedia.org/property/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:award rdfs:label "award"@en .
+
+dbo:birthDate rdfs:label "birth date"@en .
+
+dbo:birthPlace rdfs:label "birth place"@en .
+
+dbo:deathDate rdfs:label "death date"@en .
+
+dbo:field rdfs:label "field"@en .
+
+dbo:nationality rdfs:label "nationality"@en ;
+    rdfs:domain dbo:Person .
+
+dbr:Dale_W._Jorgenson a dbo:Person ;
+    rdfs:label "Dale W. Jorgenson"@en ;
+    dbo:birthPlace <http://dbpedia.org/resource/Bozeman,_Montana> ;
+    dbo:field dbr:Economic_theory ;
+    dbp:field dbr:Economic_theory .
+
+dbr:Germany rdfs:label "Germany"@en .
+
+<http://dbpedia.org/resource/Bozeman,_Montana> rdfs:label "Bozeman, Montana"@en .
+
+dbo:Person rdfs:label "person"@en .
+
+dbr:Economic_theory rdfs:label "Economic theory"@en .
+

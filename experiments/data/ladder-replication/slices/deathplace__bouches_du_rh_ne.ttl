@@ -1,0 +1,25 @@
+# DBpedia slice of base query deathplace__bouches_du_rh_ne (experiments/complexity-5), fetched 2026-11-13: 9 IRIs named in 7 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:birthDate rdfs:label "birth date"@en .
+
+dbo:deathDate rdfs:label "death date"@en .
+
+dbo:deathPlace rdfs:label "death place"@en .
+
+dbo:deathYear rdfs:label "death year"@en ;
+    rdfs:domain dbo:Person .
+
+dbo:occupation rdfs:label "occupation"@en .
+
+dbr:Jean_Murat a dbo:Person ;
+    rdfs:label "Jean Murat"@en ;
+    dbo:deathPlace dbr:Bouches-du-Rhône .
+
+dbr:Bouches-du-Rhône rdfs:label "Bouches-du-Rhône"@en .
+
+dbo:Person rdfs:label "person"@en .
+

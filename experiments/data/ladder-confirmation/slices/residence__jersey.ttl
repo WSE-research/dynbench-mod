@@ -1,0 +1,32 @@
+# DBpedia slice of base query residence__jersey (experiments/complexity-5), fetched 2026-11-16: 10 IRIs named in 8 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbp: <http://dbpedia.org/property/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:birthDate rdfs:label "birth date"@en .
+
+dbo:birthPlace rdfs:label "birth place"@en .
+
+dbo:deathDate rdfs:label "death date"@en .
+
+dbo:party rdfs:label "party"@en .
+
+dbo:residence rdfs:label "residence"@en ;
+    rdfs:domain dbo:Person .
+
+dbr:Channel_Islands rdfs:label "Channel Islands"@en ;
+    dbp:country dbr:Jersey ;
+    dbp:country1CapitalAndLargestCity dbr:Jersey ;
+    dbp:majorIslands dbr:Jersey .
+
+dbr:Freddie_Cohen a dbo:Person ;
+    rdfs:label "Freddie Cohen"@en ;
+    dbo:deathPlace dbr:Jersey ;
+    dbo:residence dbr:Jersey .
+
+dbo:Person rdfs:label "person"@en .
+
+dbr:Jersey rdfs:label "Jersey"@en .
+

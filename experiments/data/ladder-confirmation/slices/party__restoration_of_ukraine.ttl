@@ -1,0 +1,18 @@
+# DBpedia slice of base query party__restoration_of_ukraine (experiments/complexity-5), fetched 2026-11-16: 7 IRIs named in 6 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:Person rdfs:label "person"@en .
+
+dbo:birthDate rdfs:label "birth date"@en .
+
+dbo:birthPlace rdfs:label "birth place"@en .
+
+dbo:party rdfs:label "party"@en .
+
+dbr:Restoration_of_Ukraine rdfs:label "Restoration of Ukraine"@en .
+
+dbr:Ukrainian_Soviet_Socialist_Republic rdfs:label "Ukrainian Soviet Socialist Republic"@en .
+

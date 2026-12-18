@@ -1,0 +1,26 @@
+# DBpedia slice of base query genre__broadway_theatre (experiments/complexity-5), fetched 2026-11-16: 10 IRIs named in 8 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:activeYearsStartYear rdfs:label "active years start year"@en .
+
+dbo:birthDate rdfs:label "birth date"@en .
+
+dbo:birthPlace rdfs:label "birth place"@en .
+
+dbo:deathDate rdfs:label "death date"@en .
+
+dbo:genre rdfs:label "genre"@en .
+
+dbr:Brooklyn rdfs:label "Brooklyn"@en .
+
+dbr:Walter_Kent a dbo:Artist ;
+    rdfs:label "Walter Kent"@en ;
+    dbo:genre dbr:Broadway_theatre .
+
+dbo:Artist rdfs:label "artist"@en .
+
+dbr:Broadway_theatre rdfs:label "Broadway theatre"@en .
+

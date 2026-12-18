@@ -1,0 +1,34 @@
+# DBpedia slice of base query profession__mechanical_engineering (experiments/complexity-5), fetched 2026-11-16: 12 IRIs named in 10 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbp: <http://dbpedia.org/property/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:birthDate rdfs:label "birth date"@en .
+
+dbo:birthPlace rdfs:label "birth place"@en .
+
+dbo:deathDate rdfs:label "death date"@en .
+
+dbo:nationality rdfs:label "nationality"@en ;
+    rdfs:domain dbo:Person .
+
+dbo:party rdfs:label "party"@en .
+
+dbo:profession rdfs:label "profession"@en ;
+    rdfs:domain dbo:Person .
+
+dbr:Rodolfo_Biazon a dbo:Person ;
+    rdfs:label "Rodolfo Biazon"@en ;
+    dbo:profession dbr:Mechanical_engineering ;
+    dbp:profession dbr:Mechanical_engineering .
+
+dbr:Russia rdfs:label "Russia"@en .
+
+dbr:Russian_Soviet_Federative_Socialist_Republic rdfs:label "Russian Soviet Federative Socialist Republic"@en .
+
+dbr:Mechanical_engineering rdfs:label "Mechanical engineering"@en .
+
+dbo:Person rdfs:label "person"@en .
+

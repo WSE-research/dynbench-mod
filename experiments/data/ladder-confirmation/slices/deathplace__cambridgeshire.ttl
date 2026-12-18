@@ -1,0 +1,22 @@
+# DBpedia slice of base query deathplace__cambridgeshire (experiments/complexity-5), fetched 2026-11-16: 8 IRIs named in 4 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:birthDate rdfs:label "birth date"@en .
+
+dbo:deathDate rdfs:label "death date"@en .
+
+dbo:deathPlace rdfs:label "death place"@en .
+
+dbo:occupation rdfs:label "occupation"@en .
+
+dbr:Michael_Hare_\(architect\) a dbo:Person ;
+    rdfs:label "Michael Hare (architect)"@en ;
+    dbo:deathPlace dbr:Cambridgeshire .
+
+dbo:Person rdfs:label "person"@en .
+
+dbr:Cambridgeshire rdfs:label "Cambridgeshire"@en .
+

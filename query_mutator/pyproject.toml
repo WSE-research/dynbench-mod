@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sparql-mutate"
+version = "0.1.0"
+description = "Mutate SPARQL queries by sequentially applying elementary transformations"
+requires-python = ">=3.10"
+dependencies = [
+    "sparql-common",
+    # transformations/conditions.py's Add*Condition transformations query a
+    # SchemaProvider (kg_provider's own interface) to pick a real, typed
+    # property/range to add a condition on.
+    "kg-provider",
+    "lark>=1.1,<2",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8,<9",
+    # test_rdflib_schema_provider.py-style real, executable C1/C2/C3 cases
+    # against kg_provider/data/dbpedia/dbpedia.ttl need the concrete SchemaProvider impl.
+    "kg-provider[data]",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]

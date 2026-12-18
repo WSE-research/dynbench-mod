@@ -1,0 +1,32 @@
+# DBpedia slice of base query deathplace__canton_of_geneva (experiments/complexity-5), fetched 2026-11-16: 10 IRIs named in 8 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbp: <http://dbpedia.org/property/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:birthDate rdfs:label "birth date"@en .
+
+dbo:birthPlace rdfs:label "birth place"@en .
+
+dbo:deathDate rdfs:label "death date"@en .
+
+dbo:deathPlace rdfs:label "death place"@en .
+
+dbo:occupation rdfs:label "occupation"@en .
+
+dbr:Charles_Bonnet a dbo:Person ;
+    rdfs:label "Charles Bonnet"@en ;
+    dbo:birthPlace dbr:Canton_of_Geneva,
+        dbr:Geneva ;
+    dbo:deathPlace dbr:Canton_of_Geneva ;
+    dbp:birthPlace dbr:Canton_of_Geneva,
+        dbr:Geneva .
+
+dbo:Person rdfs:label "person"@en .
+
+dbr:Canton_of_Geneva rdfs:label "Canton of Geneva"@en ;
+    dbp:seat dbr:Geneva .
+
+dbr:Geneva rdfs:label "Geneva"@en .
+

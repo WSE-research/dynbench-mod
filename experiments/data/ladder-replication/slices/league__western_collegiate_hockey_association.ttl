@@ -1,0 +1,22 @@
+# DBpedia slice of base query league__western_collegiate_hockey_association (experiments/complexity-5), fetched 2026-11-13: 9 IRIs named in 7 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:Person rdfs:label "person"@en .
+
+dbo:activeYearsStartYear rdfs:label "active years start year"@en .
+
+dbo:birthDate rdfs:label "birth date"@en .
+
+dbo:birthPlace rdfs:label "birth place"@en .
+
+dbo:league rdfs:label "league"@en .
+
+dbo:team rdfs:label "team"@en .
+
+<http://dbpedia.org/resource/Annapolis,_Maryland> rdfs:label "Annapolis, Maryland"@en .
+
+dbr:Western_Collegiate_Hockey_Association rdfs:label "Western Collegiate Hockey Association"@en .
+

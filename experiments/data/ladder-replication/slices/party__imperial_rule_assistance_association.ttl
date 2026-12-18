@@ -1,0 +1,38 @@
+# DBpedia slice of base query party__imperial_rule_assistance_association (experiments/complexity-5), fetched 2026-11-13: 11 IRIs named in 9 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbp: <http://dbpedia.org/property/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:birthDate rdfs:label "birth date"@en .
+
+dbo:birthPlace rdfs:label "birth place"@en .
+
+dbo:deathDate rdfs:label "death date"@en .
+
+dbo:deathPlace rdfs:label "death place"@en .
+
+dbo:party rdfs:label "party"@en .
+
+dbr:Masanori_Katsu a dbo:Person ;
+    rdfs:label "Masanori Katsu"@en ;
+    dbo:birthPlace dbr:Empire_of_Japan ;
+    dbo:party dbr:Imperial_Rule_Assistance_Association ;
+    dbp:birthPlace dbr:Empire_of_Japan ;
+    dbp:otherparty dbr:Imperial_Rule_Assistance_Association .
+
+dbo:Person rdfs:label "person"@en .
+
+dbr:Imperial_Rule_Assistance_Association rdfs:label "Imperial Rule Assistance Association"@en ;
+    dbo:headquarter dbr:Empire_of_Japan,
+        dbr:Tokyo ;
+    dbp:headquarters dbr:Empire_of_Japan,
+        dbr:Tokyo .
+
+dbr:Tokyo rdfs:label "Tokyo"@en .
+
+dbr:Empire_of_Japan rdfs:label "Empire of Japan"@en ;
+    dbo:capital dbr:Tokyo ;
+    dbp:event dbr:Imperial_Rule_Assistance_Association .
+

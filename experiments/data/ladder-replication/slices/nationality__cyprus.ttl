@@ -1,0 +1,27 @@
+# DBpedia slice of base query nationality__cyprus (experiments/complexity-5), fetched 2026-11-13: 8 IRIs named in 7 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbp: <http://dbpedia.org/property/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:birthDate rdfs:label "birth date"@en .
+
+dbo:deathDate rdfs:label "death date"@en .
+
+dbo:nationality rdfs:label "nationality"@en ;
+    rdfs:domain dbo:Person .
+
+dbo:occupation rdfs:label "occupation"@en .
+
+dbr:Polycarpos_Giorkatzis a dbo:Person ;
+    rdfs:label "Polycarpos Giorkatzis"@en ;
+    dbo:deathPlace dbr:Cyprus ;
+    dbo:nationality dbr:Cyprus ;
+    dbp:deathPlace dbr:Cyprus ;
+    dbp:nationality dbr:Cyprus .
+
+dbo:Person rdfs:label "person"@en .
+
+dbr:Cyprus rdfs:label "Cyprus"@en .
+

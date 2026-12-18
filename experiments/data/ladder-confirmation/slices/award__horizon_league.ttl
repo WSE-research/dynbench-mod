@@ -1,0 +1,20 @@
+# DBpedia slice of base query award__horizon_league (experiments/complexity-5), fetched 2026-11-16: 8 IRIs named in 7 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:Person rdfs:label "person"@en .
+
+dbo:activeYearsStartYear rdfs:label "active years start year"@en .
+
+dbo:award rdfs:label "award"@en .
+
+dbo:birthDate rdfs:label "birth date"@en .
+
+dbo:birthPlace rdfs:label "birth place"@en .
+
+dbr:Detroit rdfs:label "Detroit"@en .
+
+dbr:Horizon_League rdfs:label "Horizon League"@en .
+

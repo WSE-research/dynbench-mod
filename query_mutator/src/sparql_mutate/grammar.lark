@@ -1,0 +1,143 @@
+// Grammar for the in-scope SPARQL 1.1 subset (common/docs/PLAN.md phase 1): SELECT + ASK,
+// WHERE (BGP, OPTIONAL, UNION, FILTER, MINUS, GRAPH, BIND), solution modifiers for
+// SELECT (DISTINCT, ORDER BY, LIMIT, OFFSET, GROUP BY + COUNT, HAVING), basic property paths
+// (/, |, +, *, ?, ^).
+//
+// BIND was added in phase 3 (common/docs/JOURNAL.md), needed for the M4 transformation
+// (add BIND(expr AS ?new) and project ?new) — everything else below predates it.
+//
+// A nested `{ SELECT ... }` sub-query (sub_select_pattern) was added in phase 3
+// (common/docs/PLAN.md's "Entity resolution via nested query" item) — needed to bind a
+// fresh variable to an entity via a *different* property, joined into the outer
+// pattern by the shared variable. Only a full sub-SELECT as a graph-pattern
+// element is supported, not a sub-query anywhere an expression is expected.
+//
+// Deliberately not supported yet (see queries/seeds/README.md): SERVICE,
+// blank nodes, CONSTRUCT/DESCRIBE, aggregates other than COUNT, numeric/decimal/
+// double literals (bare), string escapes, triple-quoted long strings.
+
+start: query
+
+query: prologue (select_query | ask_query)
+
+prologue: prefix_decl*
+prefix_decl: "PREFIX"i PNAME_NS IRIREF
+
+select_query: "SELECT"i [DISTINCT] select_clause where_clause solution_modifier
+ask_query: "ASK"i where_clause
+
+DISTINCT: "DISTINCT"i
+
+select_clause: "*" -> select_all
+             | select_item+ -> select_items
+select_item: var -> select_var
+           | "(" expression "AS"i var ")" -> select_expr_as
+
+where_clause: "WHERE"i? "{" group_graph_pattern "}"
+
+group_graph_pattern: graph_pattern_elt*
+
+graph_pattern_elt: triples_block
+                  | optional_pattern
+                  | group_or_union_pattern
+                  | minus_pattern
+                  | graph_pattern
+                  | filter_pattern
+                  | bind_pattern
+                  | sub_select_pattern
+
+optional_pattern: "OPTIONAL"i "{" group_graph_pattern "}"
+group_or_union_pattern: "{" group_graph_pattern "}" ("UNION"i "{" group_graph_pattern "}")*
+minus_pattern: "MINUS"i "{" group_graph_pattern "}"
+graph_pattern: "GRAPH"i var_or_iri "{" group_graph_pattern "}"
+filter_pattern: "FILTER"i "(" expression ")"
+bind_pattern: "BIND"i "(" expression "AS"i var ")"
+sub_select_pattern: "{" select_query "}"
+
+triples_block: triples_same_subject ("." triples_same_subject)* "."?
+triples_same_subject: var_or_term property_list
+
+property_list: verb_objects (";" verb_objects?)*
+verb_objects: verb object_list
+verb: path
+    | "a" -> rdf_type_verb
+object_list: var_or_term ("," var_or_term)*
+
+// Property paths.
+path: path_alt
+path_alt: path_seq ("|" path_seq)*
+path_seq: path_elt ("/" path_elt)*
+path_elt: path_primary [path_mod]
+path_mod: "*" -> mod_star
+        | "+" -> mod_plus
+        | "?" -> mod_opt
+path_primary: "^" path_primary -> path_inverse
+            | "(" path ")" -> path_group
+            | iri -> path_iri
+
+var_or_term: var
+           | iri -> term_iri
+           | literal -> term_literal
+
+var_or_iri: var
+          | iri -> term_iri
+
+var: VAR
+
+iri: IRIREF -> iri_full
+   | PNAME -> iri_prefixed
+
+literal: STRING_LITERAL "^^" iri -> typed_literal
+       | STRING_LITERAL LANGTAG -> lang_literal
+       | STRING_LITERAL -> plain_literal
+
+// Expressions (enough for FILTER conditions and COUNT aggregate arguments).
+expression: conditional_or_expr
+conditional_or_expr: conditional_and_expr ("||" conditional_and_expr)*
+conditional_and_expr: value_expr ("&&" value_expr)*
+value_expr: additive_expr [comparison]
+comparison: COMP_OP additive_expr
+COMP_OP: "=" | "!=" | "<=" | ">=" | "<" | ">"
+// Arithmetic: + and - only (AgeCondition, 2026-11-12: YEAR(?d) - YEAR(?b)).
+additive_expr: unary_expr (ADD_OP unary_expr)*
+ADD_OP: "+" | "-"
+unary_expr: "!" primary_expr -> not_expr
+          | primary_expr
+primary_expr: built_in_call
+            | var -> var_expr
+            | literal -> literal_expr
+            | "(" expression ")" -> paren_expr
+
+built_in_call: "BOUND"i "(" var ")" -> bound_call
+             | DATE_FUNC "(" expression ")" -> func_call
+             | "COUNT"i "(" [DISTINCT] "*" ")" -> count_star_call
+             | "COUNT"i "(" [DISTINCT] expression ")" -> count_call
+
+solution_modifier: [group_clause] [having_clause] [order_clause] [limit_offset_clauses]
+// HAVING (2026-11-12, ExactlyN: HAVING(COUNT(DISTINCT ?m) = 2)): one bracketed condition.
+having_clause: "HAVING"i "(" expression ")"
+// SPARQL 1.1 allows LIMIT and OFFSET in either order (`LimitOffsetClauses`);
+// QALD-9-plus's superlatives are mostly written `OFFSET 0 LIMIT 1`.
+limit_offset_clauses: limit_clause [offset_clause] -> limit_then_offset
+                    | offset_clause [limit_clause] -> offset_then_limit
+group_clause: "GROUP"i "BY"i var+
+order_clause: "ORDER"i "BY"i order_condition+
+order_condition: "ASC"i "(" expression ")" -> asc_order
+               | "DESC"i "(" expression ")" -> desc_order
+               | expression -> plain_order
+DATE_FUNC.2: /(?i:YEAR|MONTH|DAY)(?=\s*\()/
+limit_clause: "LIMIT"i INTEGER
+offset_clause: "OFFSET"i INTEGER
+
+IRIREF: /<[^<>"{}|^`\\\x00-\x20]*>/
+PNAME_NS: /[A-Za-z][A-Za-z0-9_-]*:/
+PNAME: /[A-Za-z][A-Za-z0-9_-]*:[A-Za-z_][A-Za-z0-9_.-]*/
+VAR: /\?[A-Za-z_][A-Za-z0-9_]*/
+STRING_LITERAL: /"[^"\\\n\r]*"/ | /'[^'\\\n\r]*'/
+LANGTAG: /@[A-Za-z]+(-[A-Za-z0-9]+)*/
+INTEGER: /[0-9]+/
+
+COMMENT: /#[^\n]*/
+%import common.WS
+%ignore WS
+%ignore COMMENT

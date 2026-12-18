@@ -1,0 +1,42 @@
+# DBpedia slice of base query birthplace__pinar_del_r_o (experiments/complexity-5), fetched 2026-11-15: 12 IRIs named in 8 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbp: <http://dbpedia.org/property/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:birthDate rdfs:label "birth date"@en .
+
+dbo:birthPlace rdfs:label "birth place"@en .
+
+dbo:deathDate rdfs:label "death date"@en .
+
+dbo:deathPlace rdfs:label "death place"@en .
+
+dbo:genre rdfs:label "genre"@en .
+
+dbo:nationality rdfs:label "nationality"@en ;
+    rdfs:domain dbo:Person .
+
+dbr:Jilma_Madera a dbo:Person ;
+    rdfs:label "Jilma Madera"@en ;
+    dbo:birthPlace dbr:Cuba,
+        dbr:Pinar_del_Río ;
+    dbo:deathPlace dbr:Cuba,
+        dbr:Havana ;
+    dbp:deathPlace dbr:Cuba,
+        dbr:Havana .
+
+dbr:Pinar_del_Río rdfs:label "Pinar del Río"@en ;
+    dbo:country dbr:Cuba ;
+    dbp:subdivisionName dbr:Cuba .
+
+dbo:Person rdfs:label "person"@en .
+
+dbr:Havana rdfs:label "Havana"@en ;
+    dbo:country dbr:Cuba .
+
+dbr:Cuba rdfs:label "Cuba"@en ;
+    dbo:capital dbr:Havana ;
+    dbp:capital dbr:Havana .
+

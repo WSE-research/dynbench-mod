@@ -1,0 +1,35 @@
+# DBpedia slice of base query party__rikken_seiy_kai (experiments/complexity-5), fetched 2026-11-16: 11 IRIs named in 6 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbp: <http://dbpedia.org/property/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:birthDate rdfs:label "birth date"@en .
+
+dbo:birthPlace rdfs:label "birth place"@en .
+
+dbo:deathDate rdfs:label "death date"@en .
+
+dbo:deathPlace rdfs:label "death place"@en .
+
+dbo:party rdfs:label "party"@en .
+
+dbr:Kan_Abe a dbo:Person ;
+    rdfs:label "Kan Abe"@en ;
+    dbo:birthPlace dbr:Empire_of_Japan ;
+    dbo:deathPlace dbr:Tokyo ;
+    dbo:party dbr:Rikken_Seiyūkai ;
+    dbp:birthPlace dbr:Empire_of_Japan ;
+    dbp:deathPlace dbr:Tokyo ;
+    dbp:otherparty dbr:Rikken_Seiyūkai .
+
+dbo:Person rdfs:label "person"@en .
+
+dbr:Empire_of_Japan rdfs:label "Empire of Japan"@en ;
+    dbo:capital dbr:Tokyo .
+
+dbr:Rikken_Seiyūkai rdfs:label "Rikken Seiyūkai"@en .
+
+dbr:Tokyo rdfs:label "Tokyo"@en .
+

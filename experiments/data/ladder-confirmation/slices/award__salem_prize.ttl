@@ -1,0 +1,34 @@
+# DBpedia slice of base query award__salem_prize (experiments/complexity-5), fetched 2026-11-15: 11 IRIs named in 10 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbp: <http://dbpedia.org/property/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:award rdfs:label "award"@en .
+
+dbo:birthDate rdfs:label "birth date"@en .
+
+dbo:birthPlace rdfs:label "birth place"@en .
+
+dbo:deathDate rdfs:label "death date"@en .
+
+dbo:nationality rdfs:label "nationality"@en ;
+    rdfs:domain dbo:Person .
+
+dbr:Jean-Christophe_Yoccoz a dbo:Person ;
+    rdfs:label "Jean-Christophe Yoccoz"@en ;
+    dbo:award dbr:Salem_Prize ;
+    dbo:birthPlace dbr:Paris ;
+    dbo:deathPlace dbr:Paris ;
+    dbp:birthPlace dbr:Paris ;
+    dbp:prizes dbr:Salem_Prize .
+
+dbr:Russia rdfs:label "Russia"@en .
+
+dbo:Person rdfs:label "person"@en .
+
+dbr:Salem_Prize rdfs:label "Salem Prize"@en .
+
+dbr:Paris rdfs:label "Paris"@en .
+

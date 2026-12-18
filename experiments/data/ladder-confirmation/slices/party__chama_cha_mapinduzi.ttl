@@ -1,0 +1,28 @@
+# DBpedia slice of base query party__chama_cha_mapinduzi (experiments/complexity-5), fetched 2026-11-16: 9 IRIs named in 8 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbp: <http://dbpedia.org/property/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:birthDate rdfs:label "birth date"@en .
+
+dbo:birthPlace rdfs:label "birth place"@en .
+
+dbo:deathDate rdfs:label "death date"@en .
+
+dbo:party rdfs:label "party"@en .
+
+dbr:Stephen_Ngonyani a dbo:Person ;
+    rdfs:label "Stephen Ngonyani"@en ;
+    dbo:birthPlace dbr:Tanganyika_Territory ;
+    dbo:party dbr:Chama_Cha_Mapinduzi ;
+    dbp:birthPlace dbr:Tanganyika_Territory ;
+    dbp:party dbr:Chama_Cha_Mapinduzi .
+
+dbo:Person rdfs:label "person"@en .
+
+dbr:Chama_Cha_Mapinduzi rdfs:label "Chama Cha Mapinduzi"@en .
+
+dbr:Tanganyika_Territory rdfs:label "Tanganyika Territory"@en .
+

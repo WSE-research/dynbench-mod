@@ -1,0 +1,16 @@
+# DBpedia slice of base query hometown__baghdad (experiments/complexity-5), fetched 2026-11-13: 6 IRIs named in 6 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:Artist rdfs:label "artist"@en .
+
+dbo:activeYearsStartYear rdfs:label "active years start year"@en .
+
+dbo:genre rdfs:label "genre"@en .
+
+dbo:hometown rdfs:label "home town"@en .
+
+dbr:Baghdad rdfs:label "Baghdad"@en .
+

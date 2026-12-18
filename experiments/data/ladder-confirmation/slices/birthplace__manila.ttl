@@ -1,0 +1,34 @@
+# DBpedia slice of base query birthplace__manila (experiments/complexity-5), fetched 2026-11-16: 10 IRIs named in 8 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbp: <http://dbpedia.org/property/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:birthDate rdfs:label "birth date"@en .
+
+dbo:birthPlace rdfs:label "birth place"@en .
+
+dbo:deathDate rdfs:label "death date"@en .
+
+dbo:deathPlace rdfs:label "death place"@en .
+
+dbo:occupation rdfs:label "occupation"@en .
+
+dbr:Benjamin_Romualdez a dbo:Person ;
+    rdfs:label "Benjamin Romualdez"@en ;
+    dbo:birthPlace dbr:Manila ;
+    dbo:deathPlace dbr:Philippines ;
+    dbp:birthPlace dbr:Manila ;
+    dbp:deathPlace dbr:Philippines .
+
+dbo:Person rdfs:label "person"@en .
+
+dbr:Manila rdfs:label "Manila"@en ;
+    dbo:country dbr:Philippines ;
+    rdfs:seeAlso dbr:Philippines .
+
+dbr:Philippines rdfs:label "Philippines"@en ;
+    dbo:capital dbr:Manila ;
+    dbp:capital dbr:Manila .
+

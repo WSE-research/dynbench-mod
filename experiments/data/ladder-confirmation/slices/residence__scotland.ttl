@@ -1,0 +1,36 @@
+# DBpedia slice of base query residence__scotland (experiments/complexity-5), fetched 2026-11-15: 10 IRIs named in 8 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbp: <http://dbpedia.org/property/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix ns1: <http://purl.org/linguistics/gold/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:birthDate rdfs:label "birth date"@en .
+
+dbo:birthPlace rdfs:label "birth place"@en .
+
+dbo:deathDate rdfs:label "death date"@en .
+
+dbo:party rdfs:label "party"@en .
+
+dbo:residence rdfs:label "residence"@en ;
+    rdfs:domain dbo:Person .
+
+dbr:Aberdeen rdfs:label "Aberdeen"@en ;
+    dbo:subdivision dbr:Scotland ;
+    dbp:subdivisionName dbr:Scotland ;
+    ns1:hypernym dbr:Scotland .
+
+<http://dbpedia.org/resource/John_Fullerton,_Lord_Fullerton> a dbo:Person ;
+    rdfs:label "John Fullerton, Lord Fullerton"@en ;
+    dbo:birthPlace dbr:Scotland ;
+    dbo:deathPlace dbr:Scotland ;
+    dbo:residence dbr:Scotland ;
+    dbp:birthPlace dbr:Scotland ;
+    dbp:deathPlace dbr:Scotland .
+
+dbo:Person rdfs:label "person"@en .
+
+dbr:Scotland rdfs:label "Scotland"@en .
+

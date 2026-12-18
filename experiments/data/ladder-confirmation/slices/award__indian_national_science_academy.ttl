@@ -1,0 +1,24 @@
+# DBpedia slice of base query award__indian_national_science_academy (experiments/complexity-5), fetched 2026-11-15: 9 IRIs named in 8 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:award rdfs:label "award"@en .
+
+dbo:birthDate rdfs:label "birth date"@en .
+
+dbo:deathDate rdfs:label "death date"@en .
+
+dbo:deathPlace rdfs:label "death place"@en .
+
+dbr:Kolkata rdfs:label "Kolkata"@en .
+
+dbr:Toppur_Seethapathy_Sadasivan a dbo:Person ;
+    rdfs:label "Toppur Seethapathy Sadasivan"@en ;
+    dbo:award dbr:Indian_National_Science_Academy .
+
+dbo:Person rdfs:label "person"@en .
+
+dbr:Indian_National_Science_Academy rdfs:label "Indian National Science Academy"@en .
+

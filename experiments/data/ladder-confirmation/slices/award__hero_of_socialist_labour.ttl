@@ -1,0 +1,44 @@
+# DBpedia slice of base query award__hero_of_socialist_labour (experiments/complexity-5), fetched 2026-11-15: 13 IRIs named in 10 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbp: <http://dbpedia.org/property/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:award rdfs:label "award"@en .
+
+dbo:birthDate rdfs:label "birth date"@en .
+
+dbo:birthPlace rdfs:label "birth place"@en .
+
+dbo:deathDate rdfs:label "death date"@en .
+
+dbo:deathPlace rdfs:label "death place"@en .
+
+dbo:nationality rdfs:label "nationality"@en ;
+    rdfs:domain dbo:Person .
+
+dbr:Yakov_Zeldovich a dbo:Person ;
+    rdfs:label "Yakov Zeldovich"@en ;
+    dbo:award dbr:Hero_of_Socialist_Labour ;
+    dbo:birthPlace dbr:Russian_Empire ;
+    dbp:birthPlace dbr:Russian_Empire .
+
+dbr:Hero_of_Socialist_Labour rdfs:label "Hero of Socialist Labour"@en .
+
+dbo:Person rdfs:label "person"@en .
+
+dbr:Russia rdfs:label "Russia"@en ;
+    dbo:capital dbr:Moscow ;
+    dbp:capital dbr:Moscow ;
+    dbp:establishedEvent dbr:Russian_Empire ;
+    rdfs:seeAlso dbr:Moscow .
+
+dbr:Russian_Empire rdfs:label "Russian Empire"@en ;
+    dbo:capital dbr:Moscow ;
+    dbp:capital dbr:Moscow ;
+    rdfs:seeAlso dbr:Russia .
+
+dbr:Moscow rdfs:label "Moscow"@en ;
+    rdfs:seeAlso dbr:Russia .
+

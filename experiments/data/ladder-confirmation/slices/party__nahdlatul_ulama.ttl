@@ -1,0 +1,27 @@
+# DBpedia slice of base query party__nahdlatul_ulama (experiments/complexity-5), fetched 2026-11-16: 9 IRIs named in 8 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbp: <http://dbpedia.org/property/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:birthDate rdfs:label "birth date"@en .
+
+dbo:birthPlace rdfs:label "birth place"@en .
+
+dbo:deathDate rdfs:label "death date"@en .
+
+dbo:party rdfs:label "party"@en .
+
+dbr:Wahib_Wahab a dbo:Person ;
+    rdfs:label "Wahib Wahab"@en ;
+    dbo:birthPlace dbr:East_Java ;
+    dbo:party dbr:Nahdlatul_Ulama ;
+    dbp:party dbr:Nahdlatul_Ulama .
+
+dbo:Person rdfs:label "person"@en .
+
+dbr:East_Java rdfs:label "East Java"@en .
+
+dbr:Nahdlatul_Ulama rdfs:label "Nahdlatul Ulama"@en .
+

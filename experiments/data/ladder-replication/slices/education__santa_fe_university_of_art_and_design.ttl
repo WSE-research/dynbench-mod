@@ -1,0 +1,27 @@
+# DBpedia slice of base query education__santa_fe_university_of_art_and_design (experiments/complexity-5), fetched 2026-11-13: 9 IRIs named in 9 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbp: <http://dbpedia.org/property/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:birthDate rdfs:label "birth date"@en .
+
+dbo:birthPlace rdfs:label "birth place"@en .
+
+dbo:deathDate rdfs:label "death date"@en .
+
+dbo:education rdfs:label "education"@en ;
+    rdfs:domain dbo:Person .
+
+dbr:George_Abrán_Gonzales a dbo:Person ;
+    rdfs:label "George Abrán Gonzales"@en ;
+    dbo:education dbr:Santa_Fe_University_of_Art_and_Design ;
+    dbp:education dbr:Santa_Fe_University_of_Art_and_Design .
+
+dbr:Louisiana rdfs:label "Louisiana"@en .
+
+dbo:Person rdfs:label "person"@en .
+
+dbr:Santa_Fe_University_of_Art_and_Design rdfs:label "Santa Fe University of Art and Design"@en .
+

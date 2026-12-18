@@ -1,0 +1,39 @@
+# DBpedia slice of base query field__welfare_economics (experiments/complexity-5), fetched 2026-11-16: 14 IRIs named in 10 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbp: <http://dbpedia.org/property/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:award rdfs:label "award"@en .
+
+dbo:birthDate rdfs:label "birth date"@en .
+
+dbo:birthPlace rdfs:label "birth place"@en .
+
+dbo:deathDate rdfs:label "death date"@en .
+
+dbo:deathPlace rdfs:label "death place"@en .
+
+dbo:field rdfs:label "field"@en .
+
+dbo:nationality rdfs:label "nationality"@en ;
+    rdfs:domain dbo:Person .
+
+dbr:Canada rdfs:label "Canada"@en .
+
+dbr:James_Meade a dbo:Person ;
+    rdfs:label "James Meade"@en ;
+    dbo:deathPlace dbr:Cambridge ;
+    dbo:field dbr:Welfare_economics ;
+    dbp:deathPlace dbr:Cambridge ;
+    dbp:field dbr:Welfare_economics .
+
+dbr:South_Africa rdfs:label "South Africa"@en .
+
+dbo:Person rdfs:label "person"@en .
+
+dbr:Cambridge rdfs:label "Cambridge"@en .
+
+dbr:Welfare_economics rdfs:label "Welfare economics"@en .
+

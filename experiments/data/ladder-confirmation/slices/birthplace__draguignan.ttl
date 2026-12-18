@@ -1,0 +1,33 @@
+# DBpedia slice of base query birthplace__draguignan (experiments/complexity-5), fetched 2026-11-16: 12 IRIs named in 10 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:birthDate rdfs:label "birth date"@en .
+
+dbo:birthPlace rdfs:label "birth place"@en .
+
+dbo:deathDate rdfs:label "death date"@en .
+
+dbo:deathPlace rdfs:label "death place"@en .
+
+dbo:nationality rdfs:label "nationality"@en ;
+    rdfs:domain dbo:Person .
+
+dbo:team rdfs:label "team"@en .
+
+dbr:Dallas rdfs:label "Dallas"@en .
+
+dbr:Léonce_Laugier a dbo:Person ;
+    rdfs:label "Léonce Laugier"@en ;
+    dbo:birthPlace dbr:Draguignan ;
+    dbo:deathPlace dbr:Draguignan .
+
+dbr:France rdfs:label "France"@en .
+
+dbo:Person rdfs:label "person"@en .
+
+dbr:Draguignan rdfs:label "Draguignan"@en ;
+    dbo:country dbr:France .
+

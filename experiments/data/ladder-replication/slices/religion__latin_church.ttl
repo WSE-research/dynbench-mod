@@ -1,0 +1,28 @@
+# DBpedia slice of base query religion__latin_church (experiments/complexity-5), fetched 2026-11-13: 10 IRIs named in 8 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbp: <http://dbpedia.org/property/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:birthDate rdfs:label "birth date"@en .
+
+dbo:birthPlace rdfs:label "birth place"@en .
+
+dbo:deathDate rdfs:label "death date"@en .
+
+dbo:occupation rdfs:label "occupation"@en .
+
+dbo:religion rdfs:label "religion"@en .
+
+dbr:Captaincy_General_of_the_Philippines rdfs:label "Captaincy General of the Philippines"@en .
+
+dbr:Josep_Torras_i_Bages a dbo:Person ;
+    rdfs:label "Josep Torras i Bages"@en ;
+    dbo:religion dbr:Latin_Church ;
+    dbp:religion dbr:Latin_Church .
+
+dbo:Person rdfs:label "person"@en .
+
+dbr:Latin_Church rdfs:label "Latin Church"@en .
+

@@ -1,0 +1,32 @@
+# DBpedia slice of base query residence__india (experiments/complexity-5), fetched 2026-11-13: 10 IRIs named in 9 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbp: <http://dbpedia.org/property/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:birthDate rdfs:label "birth date"@en .
+
+dbo:deathDate rdfs:label "death date"@en .
+
+dbo:deathPlace rdfs:label "death place"@en .
+
+dbo:party rdfs:label "party"@en .
+
+dbo:residence rdfs:label "residence"@en ;
+    rdfs:domain dbo:Person .
+
+dbr:Arimbra_Bapu a dbo:Person ;
+    rdfs:label "Arimbra Bapu"@en ;
+    dbo:deathPlace dbr:India ;
+    dbo:residence dbr:India ;
+    dbp:deathPlace dbr:India .
+
+dbr:Kolkata rdfs:label "Kolkata"@en ;
+    dbo:country dbr:India ;
+    rdfs:seeAlso dbr:India .
+
+dbo:Person rdfs:label "person"@en .
+
+dbr:India rdfs:label "India"@en .
+

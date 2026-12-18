@@ -1,0 +1,22 @@
+# DBpedia slice of base query deathplace__north_riding_of_yorkshire (experiments/complexity-5), fetched 2026-11-15: 8 IRIs named in 6 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:birthDate rdfs:label "birth date"@en .
+
+dbo:deathDate rdfs:label "death date"@en .
+
+dbo:deathPlace rdfs:label "death place"@en .
+
+dbo:occupation rdfs:label "occupation"@en .
+
+dbr:William_John_Seward_Webber a dbo:Person ;
+    rdfs:label "William John Seward Webber"@en ;
+    dbo:deathPlace dbr:North_Riding_of_Yorkshire .
+
+dbo:Person rdfs:label "person"@en .
+
+dbr:North_Riding_of_Yorkshire rdfs:label "North Riding of Yorkshire"@en .
+

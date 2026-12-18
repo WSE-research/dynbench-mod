@@ -1,0 +1,28 @@
+# DBpedia slice of base query birthplace__hong_kong (experiments/complexity-5), fetched 2026-11-15: 10 IRIs named in 6 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbp: <http://dbpedia.org/property/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:birthDate rdfs:label "birth date"@en .
+
+dbo:birthPlace rdfs:label "birth place"@en .
+
+dbo:deathDate rdfs:label "death date"@en .
+
+dbo:deathPlace rdfs:label "death place"@en .
+
+dbo:team rdfs:label "team"@en .
+
+dbr:Bristol rdfs:label "Bristol"@en .
+
+dbr:James_Miskin a dbo:Person ;
+    rdfs:label "James Miskin"@en ;
+    dbo:birthPlace dbr:Hong_Kong ;
+    dbp:birthPlace dbr:Hong_Kong .
+
+dbo:Person rdfs:label "person"@en .
+
+dbr:Hong_Kong rdfs:label "Hong Kong"@en .
+

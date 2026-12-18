@@ -1,0 +1,27 @@
+# DBpedia slice of base query influencedby__charles_sanders_peirce (experiments/complexity-5), fetched 2026-11-13: 9 IRIs named in 7 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbp: <http://dbpedia.org/property/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:birthDate rdfs:label "birth date"@en .
+
+dbo:birthPlace rdfs:label "birth place"@en .
+
+dbo:deathDate rdfs:label "death date"@en .
+
+dbo:influencedBy rdfs:label "influenced by"@en .
+
+dbr:Chicago rdfs:label "Chicago"@en .
+
+dbr:Milič_Čapek a dbo:Person ;
+    rdfs:label "Milič Čapek"@en ;
+    dbo:influencedBy dbr:Charles_Sanders_Peirce ;
+    dbp:influences dbr:Charles_Sanders_Peirce .
+
+dbo:Person rdfs:label "person"@en .
+
+dbr:Charles_Sanders_Peirce a dbo:Person ;
+    rdfs:label "Charles Sanders Peirce"@en .
+

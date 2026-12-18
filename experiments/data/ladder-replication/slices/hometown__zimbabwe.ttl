@@ -1,0 +1,37 @@
+# DBpedia slice of base query hometown__zimbabwe (experiments/complexity-5), fetched 2026-11-13: 11 IRIs named in 9 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbp: <http://dbpedia.org/property/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:activeYearsStartYear rdfs:label "active years start year"@en .
+
+dbo:birthDate rdfs:label "birth date"@en .
+
+dbo:birthPlace rdfs:label "birth place"@en .
+
+dbo:deathDate rdfs:label "death date"@en .
+
+dbo:genre rdfs:label "genre"@en .
+
+dbo:hometown rdfs:label "home town"@en .
+
+dbr:Mizchif a dbo:Artist ;
+    rdfs:label "Mizchif"@en ;
+    dbo:birthPlace dbr:Harare ;
+    dbo:hometown dbr:Harare,
+        dbr:Zimbabwe ;
+    dbp:birthPlace dbr:Harare .
+
+dbo:Artist rdfs:label "artist"@en .
+
+dbr:Zimbabwe rdfs:label "Zimbabwe"@en ;
+    dbo:capital dbr:Harare ;
+    dbo:largestCity dbr:Harare ;
+    dbp:capital dbr:Harare .
+
+dbr:Harare rdfs:label "Harare"@en ;
+    dbo:country dbr:Zimbabwe ;
+    dbp:subdivisionName dbr:Zimbabwe .
+

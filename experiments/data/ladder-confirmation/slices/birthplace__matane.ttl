@@ -1,0 +1,22 @@
+# DBpedia slice of base query birthplace__matane (experiments/complexity-5), fetched 2026-11-16: 7 IRIs named in 5 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbp: <http://dbpedia.org/property/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:birthDate rdfs:label "birth date"@en .
+
+dbo:birthPlace rdfs:label "birth place"@en .
+
+dbo:deathDate rdfs:label "death date"@en .
+
+dbr:Joseph_Rouleau a dbo:Person ;
+    rdfs:label "Joseph Rouleau"@en ;
+    dbo:birthPlace dbr:Matane ;
+    dbp:birthPlace dbr:Matane .
+
+dbo:Person rdfs:label "person"@en .
+
+dbr:Matane rdfs:label "Matane"@en .
+

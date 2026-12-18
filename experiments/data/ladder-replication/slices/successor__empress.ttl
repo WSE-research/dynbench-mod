@@ -1,0 +1,20 @@
+# DBpedia slice of base query successor__empress (experiments/complexity-5), fetched 2026-11-13: 6 IRIs named in 4 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:child rdfs:label "child"@en ;
+    rdfs:domain dbo:Person ;
+    rdfs:range dbo:Person .
+
+dbo:spouse rdfs:label "spouse"@en ;
+    rdfs:domain dbo:Person ;
+    rdfs:range dbo:Person .
+
+dbo:successor rdfs:label "successor"@en .
+
+dbr:Empress rdfs:label "Empress"@en .
+
+dbo:Person rdfs:label "person"@en .
+

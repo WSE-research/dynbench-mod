@@ -1,0 +1,47 @@
+# DBpedia slice of base query birthplace__ardabil (experiments/complexity-5), fetched 2026-11-16: 12 IRIs named in 10 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbp: <http://dbpedia.org/property/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:birthDate rdfs:label "birth date"@en .
+
+dbo:birthPlace rdfs:label "birth place"@en .
+
+dbo:deathDate rdfs:label "death date"@en .
+
+dbo:deathPlace rdfs:label "death place"@en .
+
+dbo:nationality rdfs:label "nationality"@en ;
+    rdfs:domain dbo:Person .
+
+dbo:team rdfs:label "team"@en .
+
+dbr:Abdul-Karim_Mousavi_Ardebili a dbo:Person ;
+    rdfs:label "Abdul-Karim Mousavi Ardebili"@en ;
+    dbo:birthPlace dbr:Ardabil ;
+    dbo:deathPlace dbr:Iran,
+        dbr:Tehran ;
+    dbo:nationality dbr:Iran ;
+    dbp:birthPlace dbr:Ardabil ;
+    dbp:deathPlace dbr:Iran,
+        dbr:Tehran .
+
+dbo:Person rdfs:label "person"@en .
+
+dbr:Ardabil rdfs:label "Ardabil"@en ;
+    dbo:country dbr:Iran ;
+    dbp:subdivisionName dbr:Iran .
+
+dbr:Tehran rdfs:label "Tehran"@en ;
+    dbo:country dbr:Iran ;
+    dbp:subdivisionName dbr:Iran ;
+    rdfs:seeAlso dbr:Iran .
+
+dbr:Iran rdfs:label "Iran"@en ;
+    dbo:capital dbr:Tehran ;
+    dbo:largestCity dbr:Tehran ;
+    dbp:capital dbr:Tehran ;
+    dbp:largestCity dbr:Tehran .
+

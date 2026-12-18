@@ -1,0 +1,34 @@
+# DBpedia slice of base query party__federalist_party (experiments/complexity-5), fetched 2026-11-16: 11 IRIs named in 8 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbp: <http://dbpedia.org/property/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:birthDate rdfs:label "birth date"@en .
+
+dbo:birthPlace rdfs:label "birth place"@en .
+
+dbo:deathDate rdfs:label "death date"@en .
+
+dbo:deathPlace rdfs:label "death place"@en .
+
+dbo:party rdfs:label "party"@en .
+
+dbr:James_Sheafe a dbo:Person ;
+    rdfs:label "James Sheafe"@en ;
+    dbo:birthPlace dbr:British_America ;
+    dbo:deathPlace dbr:United_States ;
+    dbo:party dbr:Federalist_Party ;
+    dbp:birthPlace dbr:British_America ;
+    dbp:deathPlace dbr:United_States ;
+    dbp:party dbr:Federalist_Party .
+
+dbo:Person rdfs:label "person"@en .
+
+dbr:British_America rdfs:label "British America"@en .
+
+dbr:Federalist_Party rdfs:label "Federalist Party"@en .
+
+dbr:United_States rdfs:label "United States"@en .
+

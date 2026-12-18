@@ -1,0 +1,33 @@
+# DBpedia slice of base query nationality__demographics_of_uganda (experiments/complexity-5), fetched 2026-11-16: 10 IRIs named in 8 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbp: <http://dbpedia.org/property/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:birthDate rdfs:label "birth date"@en .
+
+dbo:birthPlace rdfs:label "birth place"@en .
+
+dbo:deathDate rdfs:label "death date"@en .
+
+dbo:nationality rdfs:label "nationality"@en ;
+    rdfs:domain dbo:Person .
+
+dbo:occupation rdfs:label "occupation"@en .
+
+dbr:Philly_Lutaaya a dbo:Person ;
+    rdfs:label "Philly Lutaaya"@en ;
+    dbo:citizenship dbr:Demographics_of_Uganda ;
+    dbo:nationality dbr:Demographics_of_Uganda ;
+    dbo:stateOfOrigin dbr:Demographics_of_Uganda .
+
+dbr:Uganda rdfs:label "Uganda"@en ;
+    dbo:ethnicGroup dbr:Demographics_of_Uganda ;
+    dbp:demonym dbr:Demographics_of_Uganda .
+
+dbo:Person rdfs:label "person"@en .
+
+dbr:Demographics_of_Uganda rdfs:label "Demographics of Uganda"@en ;
+    dbp:place dbr:Uganda .
+

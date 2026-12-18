@@ -1,0 +1,27 @@
+# DBpedia slice of base query party__democratic_union_of_catalonia (experiments/complexity-5), fetched 2026-11-16: 9 IRIs named in 8 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbp: <http://dbpedia.org/property/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:birthDate rdfs:label "birth date"@en .
+
+dbo:birthPlace rdfs:label "birth place"@en .
+
+dbo:deathDate rdfs:label "death date"@en .
+
+dbo:party rdfs:label "party"@en .
+
+dbr:Concepció_Tarruella a dbo:Person ;
+    rdfs:label "Concepció Tarruella"@en ;
+    dbo:party dbr:Democratic_Union_of_Catalonia ;
+    dbp:party dbr:Democratic_Union_of_Catalonia .
+
+dbo:Person rdfs:label "person"@en .
+
+dbr:Barcelona rdfs:label "Barcelona"@en .
+
+dbr:Democratic_Union_of_Catalonia rdfs:label "Democratic Union of Catalonia"@en ;
+    dbo:headquarter dbr:Barcelona .
+

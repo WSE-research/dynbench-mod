@@ -1,0 +1,33 @@
+# DBpedia slice of base query party__alberta_new_democratic_party (experiments/complexity-5), fetched 2026-11-16: 10 IRIs named in 8 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbp: <http://dbpedia.org/property/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:birthDate rdfs:label "birth date"@en .
+
+dbo:birthPlace rdfs:label "birth place"@en .
+
+dbo:deathDate rdfs:label "death date"@en .
+
+dbo:party rdfs:label "party"@en .
+
+dbo:residence rdfs:label "residence"@en ;
+    rdfs:domain dbo:Person .
+
+dbr:Pam_Barrett a dbo:Person ;
+    rdfs:label "Pam Barrett"@en ;
+    dbo:deathPlace dbr:Edmonton ;
+    dbo:party dbr:Alberta_New_Democratic_Party ;
+    dbp:office dbr:Alberta_New_Democratic_Party ;
+    dbp:party dbr:Alberta_New_Democratic_Party .
+
+dbo:Person rdfs:label "person"@en .
+
+dbr:Alberta_New_Democratic_Party rdfs:label "Alberta New Democratic Party"@en ;
+    dbo:headquarter dbr:Edmonton ;
+    dbp:headquarters dbr:Edmonton .
+
+dbr:Edmonton rdfs:label "Edmonton"@en .
+

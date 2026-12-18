@@ -1,0 +1,14 @@
+# DBpedia slice of base query battle__suakin_expedition (experiments/complexity-5), fetched 2026-11-16: 5 IRIs named in 3 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:Person rdfs:label "person"@en .
+
+dbo:award rdfs:label "award"@en .
+
+dbo:battle rdfs:label "battle"@en .
+
+dbr:Suakin_Expedition rdfs:label "Suakin Expedition"@en .
+

@@ -1,0 +1,25 @@
+# DBpedia slice of base query residence__belfast (experiments/complexity-5), fetched 2026-11-16: 8 IRIs named in 7 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbp: <http://dbpedia.org/property/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:birthDate rdfs:label "birth date"@en .
+
+dbo:nationality rdfs:label "nationality"@en ;
+    rdfs:domain dbo:Person .
+
+dbo:party rdfs:label "party"@en .
+
+dbo:residence rdfs:label "residence"@en ;
+    rdfs:domain dbo:Person .
+
+dbr:Belfast rdfs:label "Belfast"@en ;
+    dbo:country dbr:United_Kingdom ;
+    dbp:subdivisionName dbr:United_Kingdom .
+
+dbo:Person rdfs:label "person"@en .
+
+dbr:United_Kingdom rdfs:label "United Kingdom"@en .
+

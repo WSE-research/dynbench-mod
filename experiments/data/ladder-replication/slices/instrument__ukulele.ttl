@@ -1,0 +1,27 @@
+# DBpedia slice of base query instrument__ukulele (experiments/complexity-5), fetched 2026-11-13: 10 IRIs named in 9 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:activeYearsStartYear rdfs:label "active years start year"@en .
+
+dbo:birthDate rdfs:label "birth date"@en .
+
+dbo:birthPlace rdfs:label "birth place"@en .
+
+dbo:deathDate rdfs:label "death date"@en .
+
+dbo:instrument rdfs:label "instrument"@en .
+
+dbr:John_Kameaaloha_Almeida a dbo:Person ;
+    rdfs:label "John Kameaaloha Almeida"@en ;
+    dbo:birthPlace dbr:Oahu ;
+    dbo:instrument dbr:Ukulele .
+
+dbo:Person rdfs:label "person"@en .
+
+dbr:Oahu rdfs:label "Oahu"@en .
+
+dbr:Ukulele rdfs:label "Ukulele"@en .
+

@@ -1,0 +1,40 @@
+# DBpedia slice of base query field__wood_engraving (experiments/complexity-5), fetched 2026-11-13: 12 IRIs named in 10 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbp: <http://dbpedia.org/property/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:award rdfs:label "award"@en .
+
+dbo:birthDate rdfs:label "birth date"@en .
+
+dbo:birthPlace rdfs:label "birth place"@en .
+
+dbo:deathDate rdfs:label "death date"@en .
+
+dbo:field rdfs:label "field"@en .
+
+dbo:nationality rdfs:label "nationality"@en ;
+    rdfs:domain dbo:Person .
+
+dbr:Margaret_Pilkington a dbo:Person ;
+    rdfs:label "Margaret Pilkington"@en ;
+    dbo:field dbr:Wood_engraving ;
+    dbo:nationality dbr:United_Kingdom ;
+    dbp:field dbr:Wood_engraving ;
+    dbp:nationality dbr:United_Kingdom .
+
+dbo:Person rdfs:label "person"@en .
+
+dbr:London rdfs:label "London"@en ;
+    dbo:country dbr:United_Kingdom ;
+    dbp:subdivisionName dbr:United_Kingdom ;
+    rdfs:seeAlso dbr:United_Kingdom .
+
+dbr:Wood_engraving rdfs:label "Wood engraving"@en .
+
+dbr:United_Kingdom rdfs:label "United Kingdom"@en ;
+    dbo:capital dbr:London ;
+    dbp:capital dbr:London .
+

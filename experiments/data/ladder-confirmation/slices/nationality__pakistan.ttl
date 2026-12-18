@@ -1,0 +1,32 @@
+# DBpedia slice of base query nationality__pakistan (experiments/complexity-5), fetched 2026-11-16: 10 IRIs named in 6 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbp: <http://dbpedia.org/property/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:birthDate rdfs:label "birth date"@en .
+
+dbo:deathDate rdfs:label "death date"@en .
+
+dbo:nationality rdfs:label "nationality"@en ;
+    rdfs:domain dbo:Person .
+
+dbo:occupation rdfs:label "occupation"@en .
+
+dbo:residence rdfs:label "residence"@en ;
+    rdfs:domain dbo:Person .
+
+dbr:Abdul_Rashid_Ghazi a dbo:Person ;
+    rdfs:label "Abdul Rashid Ghazi"@en ;
+    dbo:deathPlace dbr:Pakistan ;
+    dbo:nationality dbr:Pakistan .
+
+dbr:Dominion_of_Pakistan rdfs:label "Dominion of Pakistan"@en ;
+    dbp:today dbr:Pakistan .
+
+dbo:Person rdfs:label "person"@en .
+
+dbr:Pakistan rdfs:label "Pakistan"@en ;
+    dbp:establishedEvent dbr:Dominion_of_Pakistan .
+

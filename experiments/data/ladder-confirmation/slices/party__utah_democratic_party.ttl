@@ -1,0 +1,34 @@
+# DBpedia slice of base query party__utah_democratic_party (experiments/complexity-5), fetched 2026-11-16: 11 IRIs named in 8 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbp: <http://dbpedia.org/property/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:birthDate rdfs:label "birth date"@en .
+
+dbo:birthPlace rdfs:label "birth place"@en .
+
+dbo:deathDate rdfs:label "death date"@en .
+
+dbo:occupation rdfs:label "occupation"@en .
+
+dbo:party rdfs:label "party"@en .
+
+dbo:residence rdfs:label "residence"@en ;
+    rdfs:domain dbo:Person .
+
+dbr:Carl_W._Duckworth a dbo:Person ;
+    rdfs:label "Carl W. Duckworth"@en ;
+    dbo:birthPlace dbr:Salt_Lake_City ;
+    dbo:party dbr:Utah_Democratic_Party ;
+    dbp:party dbr:Utah_Democratic_Party .
+
+dbo:Person rdfs:label "person"@en .
+
+dbr:Utah_Democratic_Party rdfs:label "Utah Democratic Party"@en ;
+    dbo:headquarter dbr:Salt_Lake_City ;
+    dbp:headquarters dbr:Salt_Lake_City .
+
+dbr:Salt_Lake_City rdfs:label "Salt Lake City"@en .
+

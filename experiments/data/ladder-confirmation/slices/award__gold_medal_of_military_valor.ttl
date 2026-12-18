@@ -1,0 +1,26 @@
+# DBpedia slice of base query award__gold_medal_of_military_valor (experiments/complexity-5), fetched 2026-11-16: 9 IRIs named in 8 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbp: <http://dbpedia.org/property/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:award rdfs:label "award"@en .
+
+dbo:birthDate rdfs:label "birth date"@en .
+
+dbo:birthPlace rdfs:label "birth place"@en .
+
+dbo:deathDate rdfs:label "death date"@en .
+
+dbr:Duchy_of_Parma_and_Piacenza rdfs:label "Duchy of Parma and Piacenza"@en .
+
+dbr:Iris_Versari a dbo:Person ;
+    rdfs:label "Iris Versari"@en ;
+    dbo:award dbr:Gold_Medal_of_Military_Valor ;
+    dbp:awards dbr:Gold_Medal_of_Military_Valor .
+
+dbo:Person rdfs:label "person"@en .
+
+dbr:Gold_Medal_of_Military_Valor rdfs:label "Gold Medal of Military Valor"@en .
+

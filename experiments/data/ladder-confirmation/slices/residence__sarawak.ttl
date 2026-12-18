@@ -1,0 +1,45 @@
+# DBpedia slice of base query residence__sarawak (experiments/complexity-5), fetched 2026-11-16: 12 IRIs named in 10 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbp: <http://dbpedia.org/property/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:birthDate rdfs:label "birth date"@en .
+
+dbo:birthPlace rdfs:label "birth place"@en .
+
+dbo:deathDate rdfs:label "death date"@en .
+
+dbo:nationality rdfs:label "nationality"@en ;
+    rdfs:domain dbo:Person .
+
+dbo:party rdfs:label "party"@en .
+
+dbo:residence rdfs:label "residence"@en ;
+    rdfs:domain dbo:Person .
+
+dbr:Wong_Ho_Leng a dbo:Person ;
+    rdfs:label "Wong Ho Leng"@en ;
+    dbo:birthPlace dbr:Crown_Colony_of_Sarawak ;
+    dbo:deathPlace dbr:Malaysia,
+        dbr:Sarawak ;
+    dbo:residence dbr:Malaysia,
+        dbr:Sarawak ;
+    dbp:birthPlace dbr:Crown_Colony_of_Sarawak ;
+    dbp:deathPlace dbr:Malaysia,
+        dbr:Sarawak .
+
+dbo:Person rdfs:label "person"@en .
+
+dbr:Crown_Colony_of_Sarawak rdfs:label "Crown Colony of Sarawak"@en ;
+    dbp:today dbr:Malaysia .
+
+dbr:Sarawak rdfs:label "Sarawak"@en ;
+    dbo:country dbr:Malaysia ;
+    dbp:establishedTitle dbr:Crown_Colony_of_Sarawak ;
+    rdfs:seeAlso dbr:Malaysia .
+
+dbr:Malaysia rdfs:label "Malaysia"@en ;
+    dbo:ethnicGroup dbr:Sarawak .
+

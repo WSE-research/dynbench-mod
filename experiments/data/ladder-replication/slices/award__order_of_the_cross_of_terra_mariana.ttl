@@ -1,0 +1,29 @@
+# DBpedia slice of base query award__order_of_the_cross_of_terra_mariana (experiments/complexity-5), fetched 2026-11-13: 9 IRIs named in 9 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbp: <http://dbpedia.org/property/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:award rdfs:label "award"@en .
+
+dbo:birthDate rdfs:label "birth date"@en .
+
+dbo:birthPlace rdfs:label "birth place"@en .
+
+dbo:deathDate rdfs:label "death date"@en .
+
+dbr:Lyudmila_Alexeyeva a dbo:Person ;
+    rdfs:label "Lyudmila Alexeyeva"@en ;
+    dbo:award dbr:Order_of_the_Cross_of_Terra_Mariana ;
+    dbo:birthPlace dbr:Soviet_Union ;
+    dbo:citizenship dbr:Soviet_Union ;
+    dbp:awards dbr:Order_of_the_Cross_of_Terra_Mariana ;
+    dbp:citizenship dbr:Soviet_Union .
+
+dbo:Person rdfs:label "person"@en .
+
+dbr:Order_of_the_Cross_of_Terra_Mariana rdfs:label "Order of the Cross of Terra Mariana"@en .
+
+dbr:Soviet_Union rdfs:label "Soviet Union"@en .
+

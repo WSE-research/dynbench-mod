@@ -1,0 +1,39 @@
+# DBpedia slice of base query instrument__piano (experiments/complexity-5), fetched 2026-11-13: 11 IRIs named in 9 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbp: <http://dbpedia.org/property/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:birthDate rdfs:label "birth date"@en .
+
+dbo:birthPlace rdfs:label "birth place"@en .
+
+dbo:deathDate rdfs:label "death date"@en .
+
+dbo:deathPlace rdfs:label "death place"@en .
+
+dbo:instrument rdfs:label "instrument"@en .
+
+dbr:Gene_Page a dbo:Person ;
+    rdfs:label "Gene Page"@en ;
+    dbo:birthPlace dbr:California,
+        dbr:Los_Angeles ;
+    dbo:deathPlace dbr:California,
+        dbr:Los_Angeles ;
+    dbo:instrument dbr:Piano ;
+    dbp:instrument dbr:Piano .
+
+dbo:Person rdfs:label "person"@en .
+
+dbr:Piano rdfs:label "Piano"@en .
+
+dbr:Los_Angeles rdfs:label "Los Angeles"@en ;
+    dbo:subdivision dbr:California ;
+    dbp:subdivisionName dbr:California ;
+    rdfs:seeAlso dbr:California .
+
+dbr:California rdfs:label "California"@en ;
+    dbo:largestCity dbr:Los_Angeles ;
+    dbp:largestcity dbr:Los_Angeles .
+

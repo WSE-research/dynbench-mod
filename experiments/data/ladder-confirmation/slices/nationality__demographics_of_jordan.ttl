@@ -1,0 +1,31 @@
+# DBpedia slice of base query nationality__demographics_of_jordan (experiments/complexity-5), fetched 2026-11-16: 10 IRIs named in 8 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbp: <http://dbpedia.org/property/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:birthDate rdfs:label "birth date"@en .
+
+dbo:birthPlace rdfs:label "birth place"@en .
+
+dbo:deathDate rdfs:label "death date"@en .
+
+dbo:nationality rdfs:label "nationality"@en ;
+    rdfs:domain dbo:Person .
+
+dbo:occupation rdfs:label "occupation"@en .
+
+dbr:Jamal_Naji a dbo:Person ;
+    rdfs:label "Jamal Naji"@en ;
+    dbo:deathPlace dbr:Amman ;
+    dbo:nationality dbr:Demographics_of_Jordan ;
+    dbp:deathPlace dbr:Amman ;
+    dbp:nationality dbr:Demographics_of_Jordan .
+
+dbo:Person rdfs:label "person"@en .
+
+dbr:Amman rdfs:label "Amman"@en .
+
+dbr:Demographics_of_Jordan rdfs:label "Demographics of Jordan"@en .
+

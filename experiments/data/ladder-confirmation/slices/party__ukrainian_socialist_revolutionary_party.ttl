@@ -1,0 +1,40 @@
+# DBpedia slice of base query party__ukrainian_socialist_revolutionary_party (experiments/complexity-5), fetched 2026-11-16: 13 IRIs named in 10 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbp: <http://dbpedia.org/property/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:birthDate rdfs:label "birth date"@en .
+
+dbo:birthPlace rdfs:label "birth place"@en .
+
+dbo:deathDate rdfs:label "death date"@en .
+
+dbo:deathPlace rdfs:label "death place"@en .
+
+dbo:nationality rdfs:label "nationality"@en ;
+    rdfs:domain dbo:Person .
+
+dbo:party rdfs:label "party"@en .
+
+dbr:Russian_Empire rdfs:label "Russian Empire"@en .
+
+dbr:Ukraine rdfs:label "Ukraine"@en .
+
+dbr:Vsevolod_Holubovych a dbo:Person ;
+    rdfs:label "Vsevolod Holubovych"@en ;
+    dbo:birthPlace dbr:Russian_Empire,
+        dbr:Ukraine ;
+    dbo:deathPlace dbr:Soviet_Union ;
+    dbo:party dbr:Ukrainian_Socialist-Revolutionary_Party ;
+    dbp:deathPlace dbr:Soviet_Union ;
+    dbp:party dbr:Ukrainian_Socialist-Revolutionary_Party .
+
+dbo:Person rdfs:label "person"@en .
+
+dbr:Soviet_Union rdfs:label "Soviet Union"@en .
+
+dbr:Ukrainian_Socialist-Revolutionary_Party rdfs:label "Ukrainian Socialist-Revolutionary Party"@en ;
+    dbp:leader dbr:Vsevolod_Holubovych .
+

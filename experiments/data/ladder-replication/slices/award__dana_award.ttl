@@ -1,0 +1,19 @@
+# DBpedia slice of base query award__dana_award (experiments/complexity-5), fetched 2026-11-13: 7 IRIs named in 6 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:award rdfs:label "award"@en .
+
+dbo:birthPlace rdfs:label "birth place"@en .
+
+dbo:education rdfs:label "education"@en ;
+    rdfs:domain dbo:Person .
+
+dbr:Dana_Award rdfs:label "Dana Award"@en .
+
+<http://dbpedia.org/resource/Portland,_Oregon> rdfs:label "Portland, Oregon"@en .
+
+dbo:Person rdfs:label "person"@en .
+

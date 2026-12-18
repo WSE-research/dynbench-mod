@@ -1,0 +1,35 @@
+# DBpedia slice of base query genre__non_fiction (experiments/complexity-5), fetched 2026-11-13: 11 IRIs named in 11 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbp: <http://dbpedia.org/property/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:birthDate rdfs:label "birth date"@en .
+
+dbo:birthPlace rdfs:label "birth place"@en .
+
+dbo:deathDate rdfs:label "death date"@en .
+
+dbo:genre rdfs:label "genre"@en .
+
+dbo:nationality rdfs:label "nationality"@en ;
+    rdfs:domain dbo:Person .
+
+dbr:David_Foster_Wallace a dbo:Person ;
+    rdfs:label "David Foster Wallace"@en ;
+    dbo:genre dbr:Non-fiction ;
+    dbp:genre dbr:Non-fiction .
+
+dbr:United_States rdfs:label "United States"@en ;
+    dbo:largestCity dbr:New_York_City ;
+    dbp:largestCity dbr:New_York_City .
+
+dbo:Person rdfs:label "person"@en .
+
+dbr:New_York_City rdfs:label "New York City"@en ;
+    dbo:country dbr:United_States .
+
+dbr:Non-fiction rdfs:label "Non-fiction"@en,
+        "Nonfiction literature"@en .
+

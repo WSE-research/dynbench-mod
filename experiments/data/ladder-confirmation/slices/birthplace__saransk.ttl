@@ -1,0 +1,23 @@
+# DBpedia slice of base query birthplace__saransk (experiments/complexity-5), fetched 2026-11-16: 8 IRIs named in 7 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:birthDate rdfs:label "birth date"@en .
+
+dbo:birthPlace rdfs:label "birth place"@en .
+
+dbo:nationality rdfs:label "nationality"@en ;
+    rdfs:domain dbo:Person .
+
+dbo:team rdfs:label "team"@en .
+
+dbr:Saransk rdfs:label "Saransk"@en ;
+    dbo:country dbr:Russia ;
+    rdfs:seeAlso dbr:Russia .
+
+dbo:Person rdfs:label "person"@en .
+
+dbr:Russia rdfs:label "Russia"@en .
+

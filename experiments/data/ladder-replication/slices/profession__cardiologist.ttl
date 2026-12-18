@@ -1,0 +1,34 @@
+# DBpedia slice of base query profession__cardiologist (experiments/complexity-5), fetched 2026-11-13: 12 IRIs named in 11 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix ns1: <http://purl.org/linguistics/gold/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:birthDate rdfs:label "birth date"@en .
+
+dbo:birthPlace rdfs:label "birth place"@en .
+
+dbo:deathDate rdfs:label "death date"@en .
+
+dbo:nationality rdfs:label "nationality"@en ;
+    rdfs:domain dbo:Person .
+
+dbo:party rdfs:label "party"@en .
+
+dbo:profession rdfs:label "profession"@en ;
+    rdfs:domain dbo:Person .
+
+dbr:Dixie_Tan a dbo:Person ;
+    rdfs:label "Dixie Tan"@en ;
+    dbo:profession dbr:Cardiologist ;
+    ns1:hypernym dbr:Cardiologist .
+
+dbr:Dublin rdfs:label "Dublin"@en .
+
+dbr:France rdfs:label "France"@en .
+
+dbr:Cardiologist rdfs:label "Cardiologist"@en .
+
+dbo:Person rdfs:label "person"@en .
+

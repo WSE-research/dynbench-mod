@@ -1,0 +1,34 @@
+# DBpedia slice of base query residence__south_africa (experiments/complexity-5), fetched 2026-11-16: 10 IRIs named in 6 queries, their English labels
+# and the triples between two of them.
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dbp: <http://dbpedia.org/property/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:birthDate rdfs:label "birth date"@en .
+
+dbo:deathDate rdfs:label "death date"@en .
+
+dbo:deathPlace rdfs:label "death place"@en .
+
+dbo:party rdfs:label "party"@en .
+
+dbo:residence rdfs:label "residence"@en ;
+    rdfs:domain dbo:Person .
+
+dbr:Winnie_Mandela a dbo:Person ;
+    rdfs:label "Winnie Mandela"@en ;
+    dbo:birthPlace dbr:South_Africa ;
+    dbo:deathPlace dbr:Johannesburg,
+        dbr:South_Africa ;
+    dbo:residence dbr:South_Africa .
+
+dbo:Person rdfs:label "person"@en .
+
+dbr:Johannesburg rdfs:label "Johannesburg"@en ;
+    dbo:country dbr:South_Africa .
+
+dbr:South_Africa rdfs:label "South Africa"@en ;
+    dbo:largestCity dbr:Johannesburg ;
+    dbp:largestCity dbr:Johannesburg .
+
